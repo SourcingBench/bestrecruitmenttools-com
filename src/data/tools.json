@@ -4824,5 +4824,215 @@
       "workstream",
       "higherme"
     ]
-  }
+  },
+ {
+  "slug": "fiverr",
+  "name": "Fiverr",
+  "website": "https://www.fiverr.com/",
+  "category": "Freelance marketplace",
+  "rating": 4.1,
+  "priceTier": "$",
+  "startingPrice": 0,
+  "priceNote": "Free to browse; you pay the price set on each gig or custom offer, and Fiverr Pro adds vetted talent",
+  "bestFor": "Small teams buying defined projects such as design, video and copy",
+  "teamSize": "Any",
+  "trial": "Free to sign up",
+  "useCases": [
+   "upwork-alternatives"
+  ],
+  "verdict": "Fiverr works best when the deliverable can be described up front and bought like a product.",
+  "standout": "Fixed scope gigs with prices shown before you buy",
+  "weakness": "Harder to use for open ended or long term roles",
+  "overview": "Fiverr is a marketplace where freelancers and agencies list services as packaged gigs, and buyers can also request custom offers or hourly contracts.\n\nFiverr Pro is the business tier. Its site says Pro talent is vetted, that buyers get dedicated hiring experts, a money back guarantee, shared budgets for teams, and optional background checks and worker classification audits.",
+  "pros": [
+   "Clear packaged pricing",
+   "Huge range of creative services",
+   "Pro tier adds vetting and admin controls"
+  ],
+  "cons": [
+   "Quality varies outside Pro",
+   "Gig format can box in complex work",
+   "Scope changes need new offers"
+  ],
+  "alternatives": [
+   "toptal",
+   "contra",
+   "freelancer"
+  ]
+ },
+ {
+  "slug": "toptal",
+  "name": "Toptal",
+  "website": "https://www.toptal.com/",
+  "category": "Vetted freelance network",
+  "rating": 4.3,
+  "priceTier": "$$$",
+  "startingPrice": 0,
+  "priceNote": "Rates quoted per engagement after a call",
+  "bestFor": "Companies that need senior developers, designers, finance or product experts quickly",
+  "teamSize": "Mid market and enterprise",
+  "trial": "No",
+  "useCases": [
+   "upwork-alternatives"
+  ],
+  "verdict": "Toptal trades browsing for a matched shortlist of senior talent, at a higher price.",
+  "standout": "Screens freelancers and says it accepts the top 3%",
+  "weakness": "Expensive for small or junior tasks",
+  "overview": "Toptal is a curated network rather than an open marketplace. Clients describe the need and Toptal proposes candidates from its pool of developers, designers, finance experts such as fractional CFOs, product managers and project managers.\n\nIts homepage now promotes Toptal AI alongside the matching team.",
+  "pros": [
+   "Pre screened senior talent",
+   "Fast matching for technical roles",
+   "Covers finance and product as well as engineering"
+  ],
+  "cons": [
+   "Rates are not published",
+   "Less suited to small one off gigs",
+   "Fewer creative specialties than open marketplaces"
+  ],
+  "alternatives": [
+   "braintrust",
+   "malt",
+   "fiverr"
+  ]
+ },
+ {
+  "slug": "contra",
+  "name": "Contra",
+  "website": "https://contra.com/",
+  "category": "Commission free freelance network",
+  "rating": 4.0,
+  "priceTier": "$",
+  "startingPrice": 0,
+  "priceNote": "Free plan adds a client payment fee of $15, or $29 on payments over $500; Pro is $29 a month or $199 a year",
+  "bestFor": "Startups hiring independent designers, developers and marketers who keep 100% of their rate",
+  "teamSize": "Small teams",
+  "trial": "Free plan",
+  "useCases": [
+   "upwork-alternatives"
+  ],
+  "verdict": "Contra suits buyers who want to find creatives through portfolios and avoid percentage commissions.",
+  "standout": "No commission taken from freelancers",
+  "weakness": "Smaller pool for enterprise or regulated work",
+  "overview": "Contra is a professional network for independent work. Its pricing page says it is commission free for creatives, so the freelancer keeps their full rate.\n\nOn the free plan, clients pay a flat fee per payment: $15, rising to $29 for payments over $500. A Pro subscription at $29 a month or $199 a year removes those fees.",
+  "pros": [
+   "Flat fees instead of percentages",
+   "Portfolio first profiles",
+   "Freelancers keep their full rate"
+  ],
+  "cons": [
+   "Smaller talent pool",
+   "Fewer enterprise controls",
+   "Mostly creative and tech roles"
+  ],
+  "alternatives": [
+   "fiverr",
+   "freelancer",
+   "malt"
+  ]
+ },
+ {
+  "slug": "freelancer",
+  "name": "Freelancer.com",
+  "website": "https://www.freelancer.com/",
+  "category": "Bid based freelance marketplace",
+  "rating": 3.8,
+  "priceTier": "$",
+  "startingPrice": 0,
+  "priceNote": "Free to post; employers pay 3% or $3 on fixed price projects and 3% on hourly payments",
+  "bestFor": "Budget projects where you want many bids and can screen them yourself",
+  "teamSize": "Any",
+  "trial": "Free to post",
+  "useCases": [
+   "upwork-alternatives"
+  ],
+  "verdict": "Freelancer.com gives you the most bids for the least fee, and leaves the filtering to you.",
+  "standout": "Contests let you pay only for a chosen design",
+  "weakness": "Screening a high volume of bids takes time",
+  "overview": "Freelancer.com lets employers post a project for free and receive bids. Its fees page lists a 3% or $3 project fee on fixed price work, whichever is greater, and 3% on each hourly payment.\n\nContests are another format: employers post a brief, receive entries and pay the winner. The fees page says there is no employer fee on contests.",
+  "pros": [
+   "Low employer fees",
+   "Contests for design work",
+   "Free to post"
+  ],
+  "cons": [
+   "Many low quality bids",
+   "Little vetting by default",
+   "Dated interface"
+  ],
+  "alternatives": [
+   "fiverr",
+   "contra",
+   "toptal"
+  ]
+ },
+ {
+  "slug": "malt",
+  "name": "Malt",
+  "website": "https://www.malt.com/",
+  "category": "Freelance management system",
+  "rating": 4.1,
+  "priceTier": "$$",
+  "startingPrice": 0,
+  "priceNote": "Pricing on request for companies",
+  "bestFor": "European companies hiring freelance consultants, developers and interim managers",
+  "teamSize": "Mid market and enterprise",
+  "trial": "No",
+  "useCases": [
+   "upwork-alternatives"
+  ],
+  "verdict": "Malt is the European choice for companies that want freelancer sourcing and compliance in one system.",
+  "standout": "More than 1,000,000 freelancers, with projects insured by Hiscox",
+  "weakness": "Strongest in Europe, thinner elsewhere",
+  "overview": "Malt presents itself as a freelance management system. Its site says it has more than 1,000,000 freelancers, including about 25,000 management consultants and interim executives, and that projects are insured by Hiscox.\n\nMalt also claims it cuts time to staff a project from 30 days to 6, a company figure rather than an audited one.",
+  "pros": [
+   "Large European talent pool",
+   "Insurance included on projects",
+   "Tools for managing many freelancers"
+  ],
+  "cons": [
+   "Pricing not public",
+   "Less coverage in the U.S.",
+   "Interface centered on European markets"
+  ],
+  "alternatives": [
+   "braintrust",
+   "toptal",
+   "deel"
+  ]
+ },
+ {
+  "slug": "braintrust",
+  "name": "Braintrust",
+  "website": "https://www.usebraintrust.com/",
+  "category": "AI matched talent network",
+  "rating": 4.0,
+  "priceTier": "$$",
+  "startingPrice": 0,
+  "priceNote": "Client pricing through sales; talent pays no platform fee",
+  "bestFor": "Enterprises hiring vetted technical and design contractors",
+  "teamSize": "Mid market and enterprise",
+  "trial": "No",
+  "useCases": [
+   "upwork-alternatives"
+  ],
+  "verdict": "Braintrust fits companies that want vetted contractors matched quickly without a recruiter markup.",
+  "standout": "Says it matches clients with vetted talent in under 48 hours",
+  "weakness": "Built for larger clients, not one off small tasks",
+  "overview": "Braintrust describes its Talent Marketplace as a network of more than 2 million vetted professionals with AI matching in under 48 hours. Talent keeps all of its rate because there is no platform fee on that side.\n\nIt also sells AIR, an AI interviewing product. Its pricing page claims 30% to 70% savings versus agencies, which is the company's estimate.",
+  "pros": [
+   "No fee taken from talent",
+   "Fast AI matching",
+   "Also offers AI interviews"
+  ],
+  "cons": [
+   "Pricing through sales only",
+   "Focused on larger clients",
+   "Smaller creative pool"
+  ],
+  "alternatives": [
+   "toptal",
+   "malt",
+   "contra"
+  ]
+ }
 ]
