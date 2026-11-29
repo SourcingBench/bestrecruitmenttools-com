@@ -5034,5 +5034,110 @@
    "malt",
    "contra"
   ]
+ },
+ {
+  "slug": "upwork",
+  "name": "Upwork",
+  "website": "https://www.upwork.com/",
+  "category": "Open freelance marketplace",
+  "rating": 4.2,
+  "priceTier": "$$",
+  "startingPrice": 0,
+  "priceNote": "Free to post a job; Upwork's help center says freelancers pay a service fee of 0% to 15% per contract, and client fees vary by plan",
+  "bestFor": "Companies hiring freelancers for ongoing hourly or milestone work across many skills",
+  "teamSize": "All sizes",
+  "trial": "Free to post",
+  "useCases": [
+   "fiverr-alternatives"
+  ],
+  "verdict": "Upwork suits buyers who want to describe a job, compare proposals and hire someone for weeks or months.",
+  "standout": "Hourly contracts with time tracking next to fixed price milestones",
+  "weakness": "Proposal volume takes real time to sort",
+  "overview": "Upwork is a large open marketplace where clients post jobs and freelancers send proposals, or clients invite freelancers directly.\n\nIts help center says the freelancer service fee ranges from 0% to 15% per contract, is shown before a proposal is sent and stays fixed once the contract begins.",
+  "pros": [
+   "Hourly and fixed price contracts",
+   "Very wide range of skills",
+   "Fee shown up front on each contract"
+  ],
+  "cons": [
+   "Many proposals to screen",
+   "Freelancer fee can push quoted rates up",
+   "Quality varies widely"
+  ],
+  "alternatives": [
+   "fiverr",
+   "peopleperhour",
+   "freelancer"
+  ]
+ },
+ {
+  "slug": "peopleperhour",
+  "name": "PeoplePerHour",
+  "website": "https://www.peopleperhour.com/",
+  "category": "Freelance marketplace with fixed price offers",
+  "rating": 3.9,
+  "priceTier": "$",
+  "startingPrice": 0,
+  "priceNote": "Free to browse offers and request proposals; fees are shown at checkout",
+  "bestFor": "UK and European small businesses buying web, design and marketing work",
+  "teamSize": "Small teams",
+  "trial": "Free to join",
+  "useCases": [
+   "fiverr-alternatives"
+  ],
+  "verdict": "PeoplePerHour suits buyers who like Fiverr's buy now offers but also want to post a project and collect quotes.",
+  "standout": "Buy fixed price offers or request proposals in the same marketplace",
+  "weakness": "Smaller pool than the largest global marketplaces",
+  "overview": "PeoplePerHour started in 2007 and says it has connected over 1 million clients and freelancers and paid more than £100 million to freelancers.\n\nBuyers can search ready made offers to buy now or post a project and request proposals. Its homepage also points buyers to Toptal's vetted network for more senior work.",
+  "pros": [
+   "Offers and proposals in one place",
+   "Strong UK freelancer base",
+   "Simple project posting"
+  ],
+  "cons": [
+   "Smaller pool outside the UK and Europe",
+   "Fee details only at checkout",
+   "Mixed quality on low price offers"
+  ],
+  "alternatives": [
+   "fiverr",
+   "upwork",
+   "freelancer"
+  ]
+ },
+ {
+  "slug": "99designs",
+  "name": "99designs",
+  "website": "https://99designs.com/",
+  "category": "Design contests and 1 to 1 design projects",
+  "rating": 4.1,
+  "priceTier": "$$",
+  "startingPrice": 249,
+  "priceNote": "Contest packages: Bronze US$249, Silver US$399, Gold US$799, Platinum US$1,050, excluding sales tax",
+  "bestFor": "Businesses that want several logo or packaging concepts before choosing one designer",
+  "teamSize": "Small teams",
+  "trial": "100% money back guarantee on contests",
+  "useCases": [
+   "fiverr-alternatives"
+  ],
+  "verdict": "99designs suits design buyers who would rather compare many finished concepts than pick a seller from a profile.",
+  "standout": "Fixed price contests with dozens of concepts and full copyright transfer",
+  "weakness": "Design only, so not useful for development or writing",
+  "overview": "99designs, now 99designs by Vista, runs design contests where many designers submit concepts against one brief, and 1 to 1 projects with a single designer.\n\nIts pricing page lists four contest packages from US$249 to US$1,050, with roughly 30 to 90 concepts depending on tier, a money back guarantee and full copyright ownership.",
+  "pros": [
+   "Many concepts for one fixed price",
+   "Money back guarantee on contests",
+   "Full copyright ownership"
+  ],
+  "cons": [
+   "Design categories only",
+   "Higher entry price than a single gig",
+   "Contest model takes days to run"
+  ],
+  "alternatives": [
+   "fiverr",
+   "contra",
+   "upwork"
+  ]
  }
 ]
