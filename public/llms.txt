@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 145 tools rated 1–5; 59 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 154 tools rated 1–5; 61 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -76,6 +76,8 @@
 - [Best Paychex alternatives](https://bestrecruitmenttools.com/best-for/paychex-alternatives/): 1. Patriot Payroll, 2. Square Payroll, 3. Rippling, 4. Paycom, 5. HiBob, 6. Dayforce
 - [Best Monster alternatives](https://bestrecruitmenttools.com/best-for/monster-alternatives/): 1. Indeed, 2. Dice, 3. LinkedIn Jobs, 4. Snagajob, 5. Wellfound, 6. Handshake
 - [Best Upwork alternatives](https://bestrecruitmenttools.com/best-for/upwork-alternatives/): 1. Fiverr, 2. Toptal, 3. Contra, 4. Freelancer.com, 5. Malt, 6. Braintrust
+- [Best Fiverr alternatives](https://bestrecruitmenttools.com/best-for/fiverr-alternatives/): 1. Upwork, 2. PeoplePerHour, 3. 99designs, 4. Contra, 5. Toptal, 6. Malt
+- [Best Lattice alternatives](https://bestrecruitmenttools.com/best-for/lattice-alternatives/): 1. 15Five, 2. Small Improvements, 3. Leapsome, 4. Culture Amp, 5. Betterworks
 
 ## Comparisons
 
@@ -102,7 +104,9 @@
 ## All reviews
 
 - [12twenty](https://bestrecruitmenttools.com/reviews/12twenty/): Early career recruiting, 3.8/5, $, best for law firms, banks and consultancies recruiting from MBA programs and law schools.
+- [15Five](https://bestrecruitmenttools.com/reviews/15five/): Performance management and manager development, 4.4/5, $$, best for Companies that want reviews plus manager coaching.
 - [7shifts](https://bestrecruitmenttools.com/reviews/7shifts/): Restaurant scheduling and hiring, 4.3/5, $, best for independent restaurants and small groups that schedule in 7shifts.
+- [99designs](https://bestrecruitmenttools.com/reviews/99designs/): Design contests and 1 to 1 design projects, 4.1/5, $$, best for Businesses that want several logo or packaging concepts before choosing one designer.
 - [Adaface](https://bestrecruitmenttools.com/reviews/adaface/): Skills assessment, 3.9/5, $, best for small teams that want published per credit pricing and short tests.
 - [Alex](https://bestrecruitmenttools.com/reviews/alex/): AI interviews, 4.4/5, $$$, best for high-volume teams that want an AI recruiter to phone every applicant and run the first screen.
 - [Apollo.io](https://bestrecruitmenttools.com/reviews/apollo/): Contact data & outreach, 3.7/5, $, best for recruiters who want cheap verified emails and sequences.
@@ -111,6 +115,7 @@
 - [Avature](https://bestrecruitmenttools.com/reviews/avature/): Talent CRM, 4.2/5, $$$$, best for global employers that need configurable CRM, events and campus workflows.
 - [Beamery](https://bestrecruitmenttools.com/reviews/beamery/): Talent CRM, 4.1/5, $$$$, best for large employers that nurture passive talent pools against skills data.
 - [Beeline](https://bestrecruitmenttools.com/reviews/beeline/): Vendor management system, 4.4/5, $$$, best for enterprises and mid sized companies that want separate products for complex programs, frontline shifts and independent contractors.
+- [Betterworks](https://bestrecruitmenttools.com/reviews/betterworks/): Continuous performance management, 4.2/5, $$$, best for Enterprises moving from annual reviews to continuous performance data.
 - [Boon](https://bestrecruitmenttools.com/reviews/boon/): Employee referrals, 4.5/5, $$, best for referral programs employees actually use, inside Slack.
 - [Braintrust](https://bestrecruitmenttools.com/reviews/braintrust/): AI matched talent network, 4.0/5, $$, best for Enterprises hiring vetted technical and design contractors.
 - [Breezy HR](https://bestrecruitmenttools.com/reviews/breezy-hr/): Applicant tracking, 4.0/5, $, best for small teams that need a free ATS.
@@ -130,6 +135,7 @@
 - [Crelate](https://bestrecruitmenttools.com/reviews/crelate/): Staffing & agency software, 4.1/5, $$, best for search firms and small agencies that want an ATS and CRM in one record per contact.
 - [Criteria](https://bestrecruitmenttools.com/reviews/criteria/): Skills assessment, 4.2/5, $$, best for validated cognitive aptitude and personality testing for professional and hourly roles.
 - [Crosschq](https://bestrecruitmenttools.com/reviews/crosschq/): Reference checking, 4.4/5, $$$, best for Mid market and enterprise teams that want reference data tied to quality of hire reporting.
+- [Culture Amp](https://bestrecruitmenttools.com/reviews/culture-amp/): Engagement surveys and performance management, 4.5/5, $$$, best for HR teams that lead with engagement research and benchmarks.
 - [Datapeople](https://bestrecruitmenttools.com/reviews/datapeople/): Job description management, 4.2/5, $$$, best for enterprise TA and compensation teams that need compliant job content inside the ATS.
 - [Dayforce](https://bestrecruitmenttools.com/reviews/dayforce/): Enterprise HCM suite with recruiting, 4.2/5, $$$, best for large employers with hourly and frontline staff that want pay, time and hiring on one data model.
 - [Deel](https://bestrecruitmenttools.com/reviews/deel/): Global hiring & payroll, 4.3/5, $$, best for hiring and paying remote staff in countries where you have no entity.
@@ -171,6 +177,8 @@
 - [Juicebox](https://bestrecruitmenttools.com/reviews/juicebox/): AI search & sourcing, 4.3/5, $$, best for recruiters who want natural-language search with self-serve pricing.
 - [Justworks](https://bestrecruitmenttools.com/reviews/justworks/): PEO and payroll with built in ATS, 4.2/5, $$, best for US small businesses that want benefits, compliance and an applicant tracker in one PEO.
 - [Kaspr](https://bestrecruitmenttools.com/reviews/kaspr/): Contact data & outreach, 3.9/5, $, best for recruiters hiring in Europe who need contact details from profile pages.
+- [Lattice](https://bestrecruitmenttools.com/reviews/lattice/): Performance management and engagement, 4.4/5, $$, best for Mid sized companies that want reviews, goals and engagement in one suite.
+- [Leapsome](https://bestrecruitmenttools.com/reviews/leapsome/): Performance management and HRIS, 4.4/5, $$, best for Teams that want to buy one talent module now and add HRIS later.
 - [Lever](https://bestrecruitmenttools.com/reviews/lever/): Applicant tracking, 4.1/5, $$$, best for teams that want ATS and CRM in one record.
 - [LinkedIn Jobs](https://bestrecruitmenttools.com/reviews/linkedin-jobs/): Job boards & advertising, 4.0/5, $$, best for professional and knowledge-worker roles.
 - [LinkedIn Recruiter](https://bestrecruitmenttools.com/reviews/linkedin-recruiter/): Talent search, 3.9/5, $$$, best for teams whose candidates are only reachable on LinkedIn.
@@ -195,6 +203,7 @@
 - [Paycom](https://bestrecruitmenttools.com/reviews/paycom/): HR and payroll suite, 4.1/5, $$, best for Companies of 50 to several thousand that want employees to check their own paychecks.
 - [Paycor](https://bestrecruitmenttools.com/reviews/paycor/): HR platform with built in ATS, 4.1/5, $$, best for US small and midsize businesses that hire hourly and frontline staff.
 - [Pebl](https://bestrecruitmenttools.com/reviews/pebl/): Global hiring & payroll, 4.0/5, $$, best for companies hiring a few people abroad that want a low flat EOR fee.
+- [PeoplePerHour](https://bestrecruitmenttools.com/reviews/peopleperhour/): Freelance marketplace with fixed price offers, 3.9/5, $, best for UK and European small businesses buying web, design and marketing work.
 - [Phenom](https://bestrecruitmenttools.com/reviews/phenom/): Talent CRM, 4.2/5, $$$$, best for enterprises whose CRM is fed mainly by the career site.
 - [Pindrop](https://bestrecruitmenttools.com/reviews/pindrop/): Deepfake & identity fraud detection, 4.0/5, $$$$, best for large employers already using voice security who now see fake applicants.
 - [Pinpoint](https://bestrecruitmenttools.com/reviews/pinpoint/): Applicant tracking, 4.1/5, $$, best for in-house teams that want enterprise ATS features with hands-on support.
@@ -220,6 +229,7 @@
 - [SimplifyVMS](https://bestrecruitmenttools.com/reviews/simplifyvms/): Vendor management system, 4.2/5, $$$, best for multi country enterprises that want a modern VMS with direct sourcing, healthcare credentialing and strong reporting.
 - [SkillSurvey](https://bestrecruitmenttools.com/reviews/skillsurvey/): Reference checking, 4.2/5, $$$, best for iCIMS customers and healthcare or enterprise employers with structured reference programs.
 - [Skuad (Payoneer Workforce Management)](https://bestrecruitmenttools.com/reviews/skuad/): Global hiring & payroll, 3.9/5, $, best for cost sensitive teams hiring in many countries that also need visas or equipment.
+- [Small Improvements](https://bestrecruitmenttools.com/reviews/small-improvements/): Performance reviews and feedback, 4.3/5, $, best for Lean teams that want a simple review process.
 - [SmartJobBoard](https://bestrecruitmenttools.com/reviews/smartjobboard/): Job board software, 4.2/5, $$, best for Professional and trade associations that want non dues revenue without upfront software fees.
 - [Snagajob](https://bestrecruitmenttools.com/reviews/snagajob/): Hourly hiring platform, 4.0/5, $, best for Restaurants, retailers, grocers and warehouses hiring hourly staff.
 - [Square Payroll](https://bestrecruitmenttools.com/reviews/square-payroll/): Payroll for hourly teams, 3.9/5, $, best for Restaurants and retailers already running Square point of sale.
@@ -232,6 +242,7 @@
 - [TestGorilla](https://bestrecruitmenttools.com/reviews/testgorilla/): Skills assessment, 4.0/5, $, best for non-technical skills and cognitive tests for small businesses.
 - [Textio](https://bestrecruitmenttools.com/reviews/textio/): Job description and recruiting content software, 4.4/5, $$$, best for talent teams that want scored, inclusive job posts and a shared library of approved descriptions.
 - [Toptal](https://bestrecruitmenttools.com/reviews/toptal/): Vetted freelance network, 4.3/5, $$$, best for Companies that need senior developers, designers, finance or product experts quickly.
+- [Upwork](https://bestrecruitmenttools.com/reviews/upwork/): Open freelance marketplace, 4.2/5, $$, best for Companies hiring freelancers for ongoing hourly or milestone work across many skills.
 - [Vervoe](https://bestrecruitmenttools.com/reviews/vervoe/): Skills assessment, 4.0/5, $$, best for job simulations that show how a candidate would do the actual work.
 - [Vitay](https://bestrecruitmenttools.com/reviews/vitay/): Reference checking, 4.0/5, $$, best for Staffing agencies and healthcare staffing firms checking references at volume.
 - [VONQ](https://bestrecruitmenttools.com/reviews/vonq/): Programmatic job advertising, 4.0/5, $$, best for European employers and ATS vendors that want job marketing embedded in their workflow.
