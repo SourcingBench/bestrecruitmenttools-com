@@ -5139,5 +5139,215 @@
    "contra",
    "upwork"
   ]
+ },
+ {
+  "slug": "lattice",
+  "name": "Lattice",
+  "website": "https://lattice.com/",
+  "category": "Performance management and engagement",
+  "rating": 4.4,
+  "priceTier": "$$",
+  "startingPrice": 4,
+  "priceNote": "Performance US$10, Goals US$8, Engagement US$4 per seat per month; US$4,000 minimum annual agreement",
+  "bestFor": "Mid sized companies that want reviews, goals and engagement in one suite",
+  "teamSize": "Mid market",
+  "trial": "Demo on request",
+  "useCases": [
+   "lattice-alternatives"
+  ],
+  "verdict": "Lattice is a strong all in one performance suite once you are big enough to clear its minimum.",
+  "standout": "Reviews, calibration, goals and engagement sold as modules on one platform",
+  "weakness": "US$4,000 minimum annual agreement",
+  "overview": "Lattice sells performance management, goals and OKRs, and engagement surveys as separate base products, each including meetings, weekly updates and feedback.\n\nIts pricing page lists add ons for compensation and career growth and an AI agent for HR, and bills in US dollars only.",
+  "pros": [
+   "Modular pricing per seat",
+   "Calibration, promotions and PIPs in the performance product",
+   "Analytics included with every base product"
+  ],
+  "cons": [
+   "US$4,000 minimum spend",
+   "Costs stack as modules are added",
+   "No free plan"
+  ],
+  "alternatives": [
+   "15five",
+   "culture-amp",
+   "leapsome"
+  ]
+ },
+ {
+  "slug": "15five",
+  "name": "15Five",
+  "website": "https://www.15five.com/",
+  "category": "Performance management and manager development",
+  "rating": 4.4,
+  "priceTier": "$$",
+  "startingPrice": 4,
+  "priceNote": "Engage US$4 per user per month, Total Platform US$16 per user per month, billed annually",
+  "bestFor": "Companies that want reviews plus manager coaching",
+  "teamSize": "Small to mid market",
+  "trial": "Demo on request",
+  "useCases": [
+   "lattice-alternatives"
+  ],
+  "verdict": "15Five pairs performance reviews with manager training, which few rivals bundle.",
+  "standout": "AI assisted reviews and manager microlearning in one bundle",
+  "weakness": "Coaching packages cost extra per manager",
+  "overview": "15Five offers Engage, Perform and a Total Platform bundle. Perform covers AI assisted performance reviews, OKRs, 360 feedback, a talent matrix and career paths.\n\nIts pricing page lists Engage at US$4 and the Total Platform at US$16 per user per month billed annually, with manager coaching from US$49 per manager per month.",
+  "pros": [
+   "Low entry price for engagement",
+   "AI assisted performance reviews",
+   "Manager training in the top bundle"
+  ],
+  "cons": [
+   "Best features sit in the bundle",
+   "Coaching priced separately",
+   "Annual billing"
+  ],
+  "alternatives": [
+   "lattice",
+   "culture-amp",
+   "small-improvements"
+  ]
+ },
+ {
+  "slug": "culture-amp",
+  "name": "Culture Amp",
+  "website": "https://www.cultureamp.com/",
+  "category": "Engagement surveys and performance management",
+  "rating": 4.5,
+  "priceTier": "$$$",
+  "startingPrice": null,
+  "priceNote": "Quote based pricing for Engage, Perform and enterprise plans",
+  "bestFor": "HR teams that lead with engagement research and benchmarks",
+  "teamSize": "Mid market and enterprise",
+  "trial": "Demo on request",
+  "useCases": [
+   "lattice-alternatives"
+  ],
+  "verdict": "Culture Amp is the strongest pick when survey depth matters as much as reviews.",
+  "standout": "AI Coach built into every module, with survey benchmarks and action plans",
+  "weakness": "No public pricing",
+  "overview": "Culture Amp sells Engage for surveys and Perform for reviews, calibration, 1:1s, goals and development plans.\n\nIts plans page says every plan includes AI Coach, a multilingual platform, SSO, HRIS integrations and Slack and Microsoft Teams integrations.",
+  "pros": [
+   "Deep survey library and benchmarks",
+   "AI comment summaries",
+   "Strong integrations"
+  ],
+  "cons": [
+   "Quote only pricing",
+   "More than a small team needs",
+   "Setup takes planning"
+  ],
+  "alternatives": [
+   "lattice",
+   "15five",
+   "leapsome"
+  ]
+ },
+ {
+  "slug": "leapsome",
+  "name": "Leapsome",
+  "website": "https://www.leapsome.com/",
+  "category": "Performance management and HRIS",
+  "rating": 4.4,
+  "priceTier": "$$",
+  "startingPrice": null,
+  "priceNote": "Performance Reviews module €7 per employee per month; no setup fee",
+  "bestFor": "Teams that want to buy one talent module now and add HRIS later",
+  "teamSize": "Small to mid market",
+  "trial": "14 day free trial",
+  "useCases": [
+   "lattice-alternatives"
+  ],
+  "verdict": "Leapsome's module pricing makes it easy to start with reviews only.",
+  "standout": "Per module pricing with calibration and cross cycle analytics",
+  "weakness": "Prices shown in euros by default",
+  "overview": "Leapsome combines an HRIS foundation with a talent suite covering performance reviews, engagement surveys, goals, learning and compensation.\n\nIts pricing page lists Performance Reviews at €7 per employee per month, a 14 day free trial and no setup fee.",
+  "pros": [
+   "Buy modules individually",
+   "14 day free trial",
+   "No setup fee"
+  ],
+  "cons": [
+   "Full suite cost climbs quickly",
+   "Euro first pricing",
+   "Many modules to configure"
+  ],
+  "alternatives": [
+   "lattice",
+   "culture-amp",
+   "15five"
+  ]
+ },
+ {
+  "slug": "small-improvements",
+  "name": "Small Improvements",
+  "website": "https://www.small-improvements.com/",
+  "category": "Performance reviews and feedback",
+  "rating": 4.3,
+  "priceTier": "$",
+  "startingPrice": 3,
+  "priceNote": "Launch US$3, Grow US$6, Elevate US$9 per user per month billed annually; US$3,000 yearly minimum",
+  "bestFor": "Lean teams that want a simple review process",
+  "teamSize": "Small business",
+  "trial": "30 day free trial",
+  "useCases": [
+   "lattice-alternatives"
+  ],
+  "verdict": "Small Improvements is the simplest way to run reviews without a big platform.",
+  "standout": "Low per user price with a 30 day free trial",
+  "weakness": "US$3,000 yearly minimum",
+  "overview": "Small Improvements offers three plans: Launch for essential reviews and praise, Grow for 360 feedback, objectives, 1:1s and pulse surveys, and Elevate with all features and integrations.\n\nIts pricing page lists US$3, US$6 and US$9 per user per month billed annually, each with a US$3,000 minimum.",
+  "pros": [
+   "Low price per user",
+   "30 day free trial",
+   "Easy to run"
+  ],
+  "cons": [
+   "Yearly minimum applies",
+   "Lighter analytics",
+   "Fewer AI features"
+  ],
+  "alternatives": [
+   "15five",
+   "lattice",
+   "leapsome"
+  ]
+ },
+ {
+  "slug": "betterworks",
+  "name": "Betterworks",
+  "website": "https://www.betterworks.com/",
+  "category": "Continuous performance management",
+  "rating": 4.2,
+  "priceTier": "$$$",
+  "startingPrice": null,
+  "priceNote": "Quote based pricing",
+  "bestFor": "Enterprises moving from annual reviews to continuous performance data",
+  "teamSize": "Enterprise",
+  "trial": "Demo on request",
+  "useCases": [
+   "lattice-alternatives"
+  ],
+  "verdict": "Betterworks suits large companies that want goals, feedback and skills data in one flow.",
+  "standout": "AI summaries from 1:1s and skills inferred from work signals",
+  "weakness": "No public pricing and an enterprise sales process",
+  "overview": "Betterworks connects goals, feedback, skills and talent intelligence. Its site describes cascading company priorities into goals, AI goal recommendations and AI summaries from 1:1s, feedback and check ins.\n\nIt also infers skills from goals and feedback, combined with manager validation.",
+  "pros": [
+   "Real time performance signals",
+   "Goal alignment to strategy",
+   "Skills intelligence"
+  ],
+  "cons": [
+   "Quote only pricing",
+   "Built for enterprises",
+   "Longer rollout"
+  ],
+  "alternatives": [
+   "lattice",
+   "culture-amp",
+   "15five"
+  ]
  }
 ]

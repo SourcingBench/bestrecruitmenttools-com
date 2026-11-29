@@ -5111,5 +5111,82 @@
     "a": "By the job each platform handles better than Fiverr, using each company's own pricing, fee or about page read on November 29, 2026. No platform paid for placement."
    }
   ]
+ },
+ {
+  "slug": "lattice-alternatives",
+  "updated": "2026-11-29",
+  "title": "Best Lattice alternatives",
+  "short": "Lattice alternatives",
+  "seoTitle": "Lattice Alternatives (2026): 5 Performance Tools Ranked",
+  "h1": "Lattice alternatives: 5 performance management tools for lower minimums, deeper surveys or real time feedback",
+  "description": "Five Lattice alternatives ranked by the reason teams leave: the $4,000 minimum, survey depth, module pricing, a lighter review cycle or a push toward continuous performance data. Prices taken from each vendor's own page.",
+  "intro": "Lattice sells performance reviews at $10 a seat a month, goals at $8 and engagement at $4, with a $4,000 minimum annual agreement on its pricing page. That works for a few hundred employees who want the whole suite. It is a harder sell for a 60 person company that only needs a clean review cycle, or for an HR team whose real priority is engagement research. We ranked five alternatives by the specific gap each one fills.",
+  "ranked": [
+   {
+    "slug": "15five",
+    "why": "15Five is the closest like for like swap. Its pricing page lists Engage at $4 per user per month and a Total Platform bundle at $16, billed annually, and the Perform side includes AI assisted performance reviews, 360 feedback, OKRs and a 9 box talent matrix. Manager training and microlearning come in the top bundle, which suits teams that see weak managers as the real performance problem.",
+    "ai": "AI assisted review drafting, synthesized open text feedback and the AMAYA AI thought partner",
+    "human": "Calibrating ratings and coaching managers through hard conversations"
+   },
+   {
+    "slug": "small-improvements",
+    "why": "Small Improvements is the pick for a lean company that wants reviews without a platform project. Plans run $3, $6 and $9 per user per month billed annually, each with a $3,000 yearly minimum, and there is a 30 day free trial. The Grow plan adds 360 and anytime feedback, objectives, 1:1 meetings and pulse surveys.",
+    "ai": "Light automation of review cycles and reminders",
+    "human": "Writing the review questions and running calibration"
+   },
+   {
+    "slug": "leapsome",
+    "why": "Leapsome lets you buy only the module you need. Its pricing page lists Performance Reviews at €7 per employee per month with best practice questions, review automations, calibration and cross cycle analytics, plus a 14 day free trial and no setup fee. It can also become an HRIS if you want to consolidate later.",
+    "ai": "AI agents and review automations across the talent suite",
+    "human": "Choosing competencies and deciding promotion outcomes"
+   },
+   {
+    "slug": "culture-amp",
+    "why": "Culture Amp is the better fit when engagement research matters as much as reviews. Its Engage and Perform products are quoted rather than priced publicly, and every plan includes AI Coach, SSO, HRIS integrations and Slack and Microsoft Teams integrations. Teams that run large surveys and want benchmarks and action plans usually prefer it to Lattice's lighter engagement module.",
+    "ai": "AI Coach for review writing and AI comment summaries on surveys",
+    "human": "Interpreting results and owning the action plan"
+   },
+   {
+    "slug": "betterworks",
+    "why": "Betterworks is for enterprises that want to replace annual cycles with continuous performance data. Its site describes goals tied to company priorities, AI summaries built from 1:1s, feedback and check ins, and skills inferred from real work. Pricing is not published, so expect a sales led process.",
+    "ai": "AI goal recommendations, 1:1 summaries and skills inference",
+    "human": "Validating inferred skills and making talent decisions"
+   }
+  ],
+  "aiTableTitle": "What each Lattice alternative automates, and what managers still decide",
+  "sections": [
+   {
+    "h": "Why teams look past Lattice",
+    "p": [
+     "The most common reasons are cost floor and scope. A $4,000 minimum is significant for a small company, and buying performance, goals and engagement separately adds up quickly as headcount grows. Others leave because they want deeper survey science, or because they want reviews generated from ongoing work rather than a twice yearly form.",
+     "If you are also replacing your HR system of record, compare these with the suites in our <a href='/best-for/bamboohr-alternatives/'>BambooHR alternatives</a> and <a href='/best-for/rippling-alternatives/'>Rippling alternatives</a> rankings, since some include performance modules."
+    ]
+   },
+   {
+    "h": "How to run a switch without losing review history",
+    "p": [
+     "Export past review cycles, goals and feedback before your Lattice contract ends, and decide which history managers truly need. Most teams import the last two cycles and archive the rest as PDFs.",
+     "Pilot the new tool with one department for a single cycle. If you are growing quickly and hiring at the same time, our <a href='/best-for/startups/'>recruiting tools for startups</a> page covers the hiring side of the stack."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the cheapest Lattice alternative?",
+    "a": "Small Improvements, at $3 per user per month billed annually, though its $3,000 yearly minimum applies. 15Five's Engage plan starts at $4 per user per month."
+   },
+   {
+    "q": "Which Lattice alternative is best for engagement surveys?",
+    "a": "Culture Amp, because its Engage product is built around survey science, benchmarks and action planning, with AI comment summaries."
+   },
+   {
+    "q": "Does Lattice have a minimum contract?",
+    "a": "Yes. Lattice's pricing page says the minimum annual agreement is $4,000."
+   },
+   {
+    "q": "How did you rank these tools?",
+    "a": "By the reason a team leaves Lattice and which product fixes it, using each vendor's own pricing or product page read on November 29, 2026. No vendor paid for placement."
+   }
+  ]
  }
 ]
