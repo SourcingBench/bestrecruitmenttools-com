@@ -5153,7 +5153,8 @@
   "teamSize": "Mid market",
   "trial": "Demo on request",
   "useCases": [
-   "lattice-alternatives"
+   "lattice-alternatives",
+   "culture-amp-alternatives"
   ],
   "verdict": "Lattice is a strong all in one performance suite once you are big enough to clear its minimum.",
   "standout": "Reviews, calibration, goals and engagement sold as modules on one platform",
@@ -5188,7 +5189,8 @@
   "teamSize": "Small to mid market",
   "trial": "Demo on request",
   "useCases": [
-   "lattice-alternatives"
+   "lattice-alternatives",
+   "culture-amp-alternatives"
   ],
   "verdict": "15Five pairs performance reviews with manager training, which few rivals bundle.",
   "standout": "AI assisted reviews and manager microlearning in one bundle",
@@ -5223,7 +5225,8 @@
   "teamSize": "Mid market and enterprise",
   "trial": "Demo on request",
   "useCases": [
-   "lattice-alternatives"
+   "lattice-alternatives",
+   "culture-amp-alternatives"
   ],
   "verdict": "Culture Amp is the strongest pick when survey depth matters as much as reviews.",
   "standout": "AI Coach built into every module, with survey benchmarks and action plans",
@@ -5258,7 +5261,8 @@
   "teamSize": "Small to mid market",
   "trial": "14 day free trial",
   "useCases": [
-   "lattice-alternatives"
+   "lattice-alternatives",
+   "culture-amp-alternatives"
   ],
   "verdict": "Leapsome's module pricing makes it easy to start with reviews only.",
   "standout": "Per module pricing with calibration and cross cycle analytics",
@@ -5416,6 +5420,111 @@
   "alternatives": [
    "rippling",
    "gusto"
+  ]
+ },
+ {
+  "slug": "workleap",
+  "name": "Workleap",
+  "website": "https://workleap.com/",
+  "category": "Employee engagement and performance",
+  "rating": 4.5,
+  "priceTier": "$$",
+  "startingPrice": null,
+  "priceNote": "Standard from US$4,999 a year, Pro from US$11,999 a year; Enterprise quoted for 250+ employees",
+  "bestFor": "Survey led teams that want managers to act on pulse results",
+  "teamSize": "Small and midsize businesses",
+  "trial": "Demo on request",
+  "useCases": [
+   "culture-amp-alternatives"
+  ],
+  "verdict": "Workleap turns pulse surveys into team level actions with a price you can see before the demo.",
+  "standout": "Team health reports and recognition built around frequent pulse surveys",
+  "weakness": "Annual plans start near US$5,000, which is steep for very small teams",
+  "overview": "Workleap, the company behind Officevibe, sells an employee experience platform with pulse and engagement surveys, team health reports, Good Vibes recognition and performance tools.\n\nIts pricing page lists Standard and Pro plans with starting annual prices and a quoted Enterprise plan for 250 or more employees.",
+  "pros": [
+   "Published starting prices",
+   "Manager friendly team reports",
+   "Recognition included"
+  ],
+  "cons": [
+   "Annual contracts",
+   "Less depth in formal review calibration",
+   "Enterprise tier needs a quote"
+  ],
+  "alternatives": [
+   "culture-amp",
+   "15five",
+   "quantum-workplace"
+  ]
+ },
+ {
+  "slug": "qualtrics",
+  "name": "Qualtrics EmployeeXM",
+  "website": "https://www.qualtrics.com/employee-experience/",
+  "category": "Enterprise employee experience surveys",
+  "rating": 4.4,
+  "priceTier": "$$$",
+  "startingPrice": null,
+  "priceNote": "Quote based enterprise pricing",
+  "bestFor": "Large employers running research grade engagement and lifecycle surveys",
+  "teamSize": "Enterprise",
+  "trial": "Demo on request",
+  "useCases": [
+   "culture-amp-alternatives"
+  ],
+  "verdict": "Qualtrics is the survey heavyweight for enterprises that want benchmarks and analysis depth above all else.",
+  "standout": "Large benchmark library and advanced survey analytics",
+  "weakness": "Quote only pricing and a heavier implementation",
+  "overview": "Qualtrics EmployeeXM covers engagement, pulse and lifecycle surveys from onboarding to exit, with benchmarks and analytics drawn from the same platform Qualtrics uses for customer research.\n\nPricing is by quote and implementations usually involve a services team.",
+  "pros": [
+   "Deep survey design and analytics",
+   "Extensive benchmarks",
+   "Covers the full employee lifecycle"
+  ],
+  "cons": [
+   "No public price",
+   "Longer rollout",
+   "Performance reviews are not its core"
+  ],
+  "alternatives": [
+   "culture-amp",
+   "quantum-workplace",
+   "leapsome"
+  ]
+ },
+ {
+  "slug": "quantum-workplace",
+  "name": "Quantum Workplace",
+  "website": "https://www.quantumworkplace.com/",
+  "category": "Engagement, performance and recognition",
+  "rating": 4.4,
+  "priceTier": "$$",
+  "startingPrice": null,
+  "priceNote": "Pricing by demo",
+  "bestFor": "Midsize US employers wanting surveys, recognition and reviews from one vendor",
+  "teamSize": "Midsize and enterprise",
+  "trial": "Demo on request",
+  "useCases": [
+   "culture-amp-alternatives"
+  ],
+  "verdict": "Quantum Workplace bundles engagement surveys, recognition and performance for midsize US employers.",
+  "standout": "Retention Radar and Best Places to Work program",
+  "weakness": "No published pricing",
+  "overview": "Quantum Workplace offers engagement, lifecycle and pulse surveys with action planning and a Retention Radar, plus goals, 1:1s, feedback, performance reviews, talent reviews, succession planning, recognition and rewards.\n\nIt also runs Best Places to Work programs with local publications.",
+  "pros": [
+   "Broad suite in one contract",
+   "Retention risk insights",
+   "Recognition and rewards modules"
+  ],
+  "cons": [
+   "Quote based pricing",
+   "Interface can feel busy",
+   "US focused"
+  ],
+  "alternatives": [
+   "culture-amp",
+   "workleap",
+   "lattice"
   ]
  }
 ]

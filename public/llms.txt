@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 156 tools rated 1–5; 62 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 159 tools rated 1–5; 63 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -79,6 +79,7 @@
 - [Best Fiverr alternatives](https://bestrecruitmenttools.com/best-for/fiverr-alternatives/): 1. Upwork, 2. PeoplePerHour, 3. 99designs, 4. Contra, 5. Toptal, 6. Malt
 - [Best Lattice alternatives](https://bestrecruitmenttools.com/best-for/lattice-alternatives/): 1. 15Five, 2. Small Improvements, 3. Leapsome, 4. Culture Amp, 5. Betterworks
 - [Best HR software for small business](https://bestrecruitmenttools.com/best-for/hr-software-for-small-business/): 1. Gusto, 2. Justworks, 3. BambooHR, 4. Rippling, 5. Homebase, 6. Patriot Payroll, 7. RUN Powered by ADP
+- [Best Culture Amp alternatives](https://bestrecruitmenttools.com/best-for/culture-amp-alternatives/): 1. Lattice, 2. Workleap, 3. 15Five, 4. Leapsome, 5. Qualtrics EmployeeXM, 6. Quantum Workplace
 
 ## Comparisons
 
@@ -210,6 +211,8 @@
 - [Phenom](https://bestrecruitmenttools.com/reviews/phenom/): Talent CRM, 4.2/5, $$$$, best for enterprises whose CRM is fed mainly by the career site.
 - [Pindrop](https://bestrecruitmenttools.com/reviews/pindrop/): Deepfake & identity fraud detection, 4.0/5, $$$$, best for large employers already using voice security who now see fake applicants.
 - [Pinpoint](https://bestrecruitmenttools.com/reviews/pinpoint/): Applicant tracking, 4.1/5, $$, best for in-house teams that want enterprise ATS features with hands-on support.
+- [Qualtrics EmployeeXM](https://bestrecruitmenttools.com/reviews/qualtrics/): Enterprise employee experience surveys, 4.4/5, $$$, best for Large employers running research grade engagement and lifecycle surveys.
+- [Quantum Workplace](https://bestrecruitmenttools.com/reviews/quantum-workplace/): Engagement, performance and recognition, 4.4/5, $$, best for Midsize US employers wanting surveys, recognition and reviews from one vendor.
 - [Radancy](https://bestrecruitmenttools.com/reviews/radancy/): Talent acquisition platform, 4.2/5, $$$$, best for enterprises that want referrals inside a full talent acquisition suite.
 - [Reclaim.ai](https://bestrecruitmenttools.com/reviews/reclaim-ai/): Calendar automation, 4.5/5, $, best for recruiters who need to protect sourcing time on a crowded calendar.
 - [Recruit CRM](https://bestrecruitmenttools.com/reviews/recruit-crm/): Staffing & agency software, 4.1/5, $, best for small agencies on a budget.
@@ -254,6 +257,7 @@
 - [Wonderkind](https://bestrecruitmenttools.com/reviews/wonderkind/): Social recruitment advertising, 4.0/5, $$, best for teams that need passive candidates from Meta, TikTok and Snap rather than job board traffic.
 - [Workable](https://bestrecruitmenttools.com/reviews/workable/): Applicant tracking, 4.2/5, $$, best for small businesses that want publishing + ATS fast.
 - [Workday VNDLY](https://bestrecruitmenttools.com/reviews/workday-vndly/): Vendor management system, 4.4/5, $$$$, best for Workday HCM customers that want contingent workers in the same system as employees.
+- [Workleap](https://bestrecruitmenttools.com/reviews/workleap/): Employee engagement and performance, 4.5/5, $$, best for Survey led teams that want managers to act on pulse results.
 - [Workstream](https://bestrecruitmenttools.com/reviews/workstream/): Hourly hiring platform, 4.2/5, $$, best for multi-unit restaurant and quick service operators.
 - [WP Job Manager](https://bestrecruitmenttools.com/reviews/wp-job-manager/): Job board plugin, 3.9/5, $, best for Teams that already run a WordPress site and want a job board without a new platform.
 - [Xref](https://bestrecruitmenttools.com/reviews/xref/): Reference checking, 4.2/5, $$, best for Small and mid sized employers that want published monthly plans.

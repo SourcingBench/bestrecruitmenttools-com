@@ -5276,5 +5276,94 @@
     "a": "By fit for companies under 100 employees, published price, payroll depth and HR coverage, using each vendor's own pricing or product page read on November 30, 2026. No vendor paid for placement."
    }
   ]
+ },
+ {
+  "slug": "culture-amp-alternatives",
+  "updated": "2026-11-30",
+  "title": "Best Culture Amp alternatives",
+  "short": "Culture Amp alternatives",
+  "seoTitle": "Culture Amp Alternatives (2026): 6 Engagement Platforms Ranked",
+  "h1": "Culture Amp alternatives: 6 engagement and performance platforms ranked for teams leaving the survey giant",
+  "description": "Six Culture Amp alternatives ranked by survey depth, performance features and whether the price is published. Lattice, Workleap, 15Five, Leapsome, Qualtrics and Quantum Workplace, read from each vendor's site on November 30, 2026.",
+  "intro": "Why do people go looking for a Culture Amp alternative? In the threads and buying calls we see, it is rarely the surveys. Culture Amp's Engage product still carries ready made surveys, benchmarking, retention insights and an AI Coach that summarizes comments. The friction is elsewhere: no public price, a platform sold as Engage plus Perform plus coaching, and a sales cycle that feels long for a 150 person company. So we ranked six replacements on three questions. Can it match Culture Amp's survey science? Does it handle reviews and goals as well? And can you see the price before the demo? Everything below comes from vendor websites we read on November 30, 2026.",
+  "ranked": [
+   {
+    "slug": "lattice",
+    "why": "Lattice is the closest like for like swap when you use Culture Amp for both engagement and reviews. Engagement is sold at US$4 per seat a month and Performance at US$10, so a 200 person company buying both lands near US$33,600 a year before add ons, comfortably over the US$4,000 floor Lattice sets for any annual agreement. Calibration, goals and 1:1 meetings live in the same record."
+   },
+   {
+    "slug": "workleap",
+    "why": "Workleap, the company formerly known for Officevibe, is the pick for teams that mainly ran pulse surveys and want managers to act on them. Its pricing page lists a Standard plan starting at US$4,999 a year and Pro from US$11,999, with Enterprise quoted for 250 or more employees. Team health reports, Good Vibes recognition and an AI agent sit across the plans."
+   },
+   {
+    "slug": "15five",
+    "why": "15Five suits companies whose real goal is better managers rather than bigger surveys. Engage alone is US$4 per user a month, Perform US$11 and the Total Platform US$16, all billed annually, and Kona, its AI meeting coach for managers, is priced separately per manager. Weekly check ins and manager coaching are where it beats Culture Amp."
+   },
+   {
+    "slug": "leapsome",
+    "why": "Leapsome is the modular choice for European and fast growing teams. Engagement Surveys cost €4 per employee a month and Performance Reviews €7, with learning and recruiting modules on the same platform and no setup fees. Benchmarks and turnover analysis come with the survey module, which covers most of what Culture Amp customers rely on."
+   },
+   {
+    "slug": "qualtrics",
+    "why": "Qualtrics EmployeeXM is the answer when survey science is the whole point and the budget is enterprise sized. Qualtrics says it holds the largest set of employee experience benchmarks, and it runs engagement, pulse and lifecycle surveys alongside its customer research tools. Expect a quote, a longer setup and a dedicated analyst on your side."
+   },
+   {
+    "slug": "quantum-workplace",
+    "why": "Quantum Workplace fits midsize US employers that want engagement, recognition and performance from one vendor. Its platform lists engagement, lifecycle and pulse surveys, action planning, a Retention Radar, goals, 1:1s and talent reviews, and it runs the Best Places to Work program with local publications. Pricing is by demo."
+   }
+  ],
+  "sections": [
+   {
+    "h": "Match the replacement to what you used Culture Amp for",
+    "p": [
+     "Most Culture Amp accounts lean one of three ways, and the right switch follows that lean."
+    ],
+    "list": [
+     "<b>Mostly engagement surveys:</b> Workleap, Qualtrics or Quantum Workplace.",
+     "<b>Surveys plus formal review cycles:</b> Lattice or Leapsome.",
+     "<b>Manager habits and weekly check ins:</b> 15Five."
+    ]
+   },
+   {
+    "h": "What the published prices look like at 200 employees",
+    "p": [
+     "Only three of the six publish per person rates, so here is the yearly arithmetic for 200 people buying engagement and performance together, before discounts and add ons.",
+     "Lattice: US$4 plus US$10 per seat a month is about US$33,600. 15Five Total Platform at US$16 is about US$38,400. Leapsome engagement plus reviews at €11 is about €26,400. Workleap Pro starts at US$11,999 for its bundle, while Qualtrics and Quantum Workplace need a quote. Ask Culture Amp for its renewal number in writing before any of these calls so you are comparing like for like."
+    ]
+   },
+   {
+    "h": "Moving your survey history",
+    "p": [
+     "The part most teams underestimate is trend data. Export every past survey with question wording, response counts and demographic cuts before your Culture Amp contract ends, and ask the new vendor to load at least two cycles so your first results have something to compare against.",
+     "If you also run hiring tools from the same budget, see our <a href='/best-for/lattice-alternatives/'>Lattice alternatives</a> and <a href='/best-for/hr-software-for-small-business/'>HR software for small business</a> rankings, and the full <a href='/reviews/culture-amp/'>Culture Amp profile</a>."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the best Culture Amp alternative?",
+    "a": "Lattice for teams replacing both surveys and reviews, Workleap for survey led teams that want a published starting price, and Qualtrics for enterprise survey programs."
+   },
+   {
+    "q": "Is there a cheaper alternative to Culture Amp?",
+    "a": "Culture Amp does not publish prices. Among published rates, 15Five Engage and Lattice Engagement both start at US$4 per person a month, and Leapsome surveys at €4."
+   },
+   {
+    "q": "Which Culture Amp alternative has benchmarks?",
+    "a": "Qualtrics, Leapsome and Quantum Workplace all advertise benchmark data. Check that the benchmark covers your industry and company size."
+   },
+   {
+    "q": "Can I keep Culture Amp for surveys and use another tool for reviews?",
+    "a": "Yes, and many teams do. Pair Culture Amp Engage with a review tool such as Lattice Performance, and make sure both read the same employee list from your HR system."
+   },
+   {
+    "q": "How long does switching take?",
+    "a": "Plan on six to ten weeks: contract and export, HR system integration, rebuilding surveys and review templates, then a pilot cycle with a few teams."
+   },
+   {
+    "q": "Do these tools include AI?",
+    "a": "Most now do. Culture Amp has AI Coach, Workleap lists an AI agent, 15Five sells Kona for managers, and Lattice offers an AI agent for HR."
+   }
+  ]
  }
 ]
