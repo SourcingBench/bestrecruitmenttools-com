@@ -5349,5 +5349,73 @@
    "culture-amp",
    "15five"
   ]
+ },
+ {
+  "slug": "gusto",
+  "name": "Gusto",
+  "website": "https://gusto.com",
+  "category": "Small business payroll and HR",
+  "rating": 4.5,
+  "priceTier": "$",
+  "startingPrice": 49,
+  "priceNote": "Simple $49/mo + $6 per person; Plus $80/mo + $12; Premium $180/mo + $22",
+  "bestFor": "US small businesses that want payroll, benefits and basic HR without a sales call",
+  "teamSize": "Small and midsize US businesses",
+  "trial": "Self serve signup; cancel any time",
+  "useCases": [
+   "hr-software-for-small-business"
+  ],
+  "verdict": "Gusto is the default first HR system for a small US company: published prices, full service payroll tax filing and enough HR tooling to cover the first few dozen hires.",
+  "standout": "Transparent three tier pricing with tax filings included in every plan",
+  "weakness": "HR features thin out once you need performance reviews or deep reporting",
+  "overview": "Gusto sells payroll first and layers HR on top. Its pricing page lists Simple at $49 a month plus $6 per person for payroll in one state, Plus at $80 a month plus $12 per person with time tracking, scheduling and multi state payroll, and Premium at $180 a month plus $22 per person with a named advisor, HR guidance and compliance tools.\n\nAdd ons are priced individually, including remote I-9 verification at $20 per submission and global contractor payments to more than 120 countries.",
+  "pros": [
+   "Published prices on every tier",
+   "Tax filings and payments included",
+   "Fast self serve setup"
+  ],
+  "cons": [
+   "Multi state payroll needs the Plus plan",
+   "Performance management is basic",
+   "Phone support priority costs extra on lower tiers"
+  ],
+  "alternatives": [
+   "justworks",
+   "rippling"
+  ]
+ },
+ {
+  "slug": "bamboohr",
+  "name": "BambooHR",
+  "website": "https://www.bamboohr.com",
+  "category": "HR platform with built in ATS",
+  "rating": 4.4,
+  "priceTier": "$$",
+  "startingPrice": null,
+  "priceNote": "Core $10, Pro $17, Elite $25 per employee/mo (quoted, volume discounts)",
+  "bestFor": "Small and midsize companies that want a clean employee record, onboarding and reviews",
+  "teamSize": "Small and midsize businesses",
+  "trial": "Demo and quote",
+  "useCases": [
+   "hr-software-for-small-business"
+  ],
+  "verdict": "BambooHR is the HR system people actually enjoy using: strong employee records, onboarding and, on higher tiers, performance and compensation tools.",
+  "standout": "Employee records, reporting and an applicant tracker in one friendly interface",
+  "weakness": "Per employee pricing climbs fast, and payroll is a separate decision",
+  "overview": "BambooHR prices per employee per month with automatic volume discounts. Its pricing page lists Core at $10, covering HR data, reporting and employee records, Pro at $17, adding performance management, 360 review cycles and the Ask BambooHR assistant, and Elite at $25, adding compensation planning and benchmarks.\n\nThe figures are starting points shown next to a Get Quote button, so the final price depends on headcount and add ons.",
+  "pros": [
+   "Very approachable for non HR founders",
+   "Strong onboarding and employee records",
+   "Performance and compensation on upper tiers"
+  ],
+  "cons": [
+   "Quote based final price",
+   "Per employee cost adds up past 50 people",
+   "Advanced payroll needs careful evaluation"
+  ],
+  "alternatives": [
+   "rippling",
+   "gusto"
+  ]
  }
 ]
