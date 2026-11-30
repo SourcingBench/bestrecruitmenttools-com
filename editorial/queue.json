@@ -508,6 +508,48 @@
     "status": "published",
     "slug": "hr-software-for-small-business",
     "date": "2026-11-30"
+  },
+  {
+   "id": "brt-054",
+   "family": "ranked-use-case",
+   "keyword": "culture amp alternatives",
+   "volume": 70,
+   "noon_target": null,
+   "status": "published",
+   "slug": "culture-amp-alternatives",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "brt-055",
+   "family": "ranked-use-case",
+   "keyword": "workable alternatives",
+   "volume": 30,
+   "noon_target": null,
+   "status": "queued"
+  },
+  {
+   "id": "brt-056",
+   "family": "ranked-use-case",
+   "keyword": "hirevue alternatives",
+   "volume": 40,
+   "noon_target": null,
+   "status": "queued"
+  },
+  {
+   "id": "brt-057",
+   "family": "ranked-use-case",
+   "keyword": "testgorilla alternatives",
+   "volume": 40,
+   "noon_target": null,
+   "status": "queued"
+  },
+  {
+   "id": "brt-058",
+   "family": "ranked-use-case",
+   "keyword": "paylocity alternatives",
+   "volume": 40,
+   "noon_target": null,
+   "status": "queued"
   }
-]
+ ]
 }
