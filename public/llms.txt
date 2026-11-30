@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 154 tools rated 1–5; 61 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 156 tools rated 1–5; 62 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -78,6 +78,7 @@
 - [Best Upwork alternatives](https://bestrecruitmenttools.com/best-for/upwork-alternatives/): 1. Fiverr, 2. Toptal, 3. Contra, 4. Freelancer.com, 5. Malt, 6. Braintrust
 - [Best Fiverr alternatives](https://bestrecruitmenttools.com/best-for/fiverr-alternatives/): 1. Upwork, 2. PeoplePerHour, 3. 99designs, 4. Contra, 5. Toptal, 6. Malt
 - [Best Lattice alternatives](https://bestrecruitmenttools.com/best-for/lattice-alternatives/): 1. 15Five, 2. Small Improvements, 3. Leapsome, 4. Culture Amp, 5. Betterworks
+- [Best HR software for small business](https://bestrecruitmenttools.com/best-for/hr-software-for-small-business/): 1. Gusto, 2. Justworks, 3. BambooHR, 4. Rippling, 5. Homebase, 6. Patriot Payroll, 7. RUN Powered by ADP
 
 ## Comparisons
 
@@ -113,6 +114,7 @@
 - [Appcast](https://bestrecruitmenttools.com/reviews/appcast/): Programmatic job advertising, 4.5/5, $$$, best for enterprise and high volume employers that judge job ads on hires, not clicks.
 - [Ashby](https://bestrecruitmenttools.com/reviews/ashby/): Applicant tracking, 4.7/5, $$, best for scaling startups.
 - [Avature](https://bestrecruitmenttools.com/reviews/avature/): Talent CRM, 4.2/5, $$$$, best for global employers that need configurable CRM, events and campus workflows.
+- [BambooHR](https://bestrecruitmenttools.com/reviews/bamboohr/): HR platform with built in ATS, 4.4/5, $$, best for Small and midsize companies that want a clean employee record, onboarding and reviews.
 - [Beamery](https://bestrecruitmenttools.com/reviews/beamery/): Talent CRM, 4.1/5, $$$$, best for large employers that nurture passive talent pools against skills data.
 - [Beeline](https://bestrecruitmenttools.com/reviews/beeline/): Vendor management system, 4.4/5, $$$, best for enterprises and mid sized companies that want separate products for complex programs, frontline shifts and independent contractors.
 - [Betterworks](https://bestrecruitmenttools.com/reviews/betterworks/): Continuous performance management, 4.2/5, $$$, best for Enterprises moving from annual reviews to continuous performance data.
@@ -156,6 +158,7 @@
 - [Getro](https://bestrecruitmenttools.com/reviews/getro/): Job board software, 4.0/5, $$$, best for Venture capital firms, accelerators and networks that run a job board across portfolio companies.
 - [GoodTime](https://bestrecruitmenttools.com/reviews/goodtime/): Interview scheduling, 4.3/5, $$$, best for coordinating complex interview loops at scale.
 - [Greenhouse](https://bestrecruitmenttools.com/reviews/greenhouse/): Applicant tracking, 4.5/5, $$$, best for mid-market structured hiring.
+- [Gusto](https://bestrecruitmenttools.com/reviews/gusto/): Small business payroll and HR, 4.5/5, $, best for US small businesses that want payroll, benefits and basic HR without a sales call.
 - [HackerRank](https://bestrecruitmenttools.com/reviews/hackerrank/): Skills assessment, 4.1/5, $$, best for technical screening with a self-serve entry point.
 - [Handshake](https://bestrecruitmenttools.com/reviews/handshake/): Early career recruiting, 4.3/5, $$, best for employers recruiting students and recent graduates across many US campuses.
 - [Harri](https://bestrecruitmenttools.com/reviews/harri/): Hospitality workforce platform, 4.1/5, $$$, best for restaurant groups and hotel brands with a corporate HR team.

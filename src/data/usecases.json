@@ -5188,5 +5188,93 @@
     "a": "By the reason a team leaves Lattice and which product fixes it, using each vendor's own pricing or product page read on November 29, 2026. No vendor paid for placement."
    }
   ]
+ },
+ {
+  "slug": "hr-software-for-small-business",
+  "updated": "2026-11-30",
+  "title": "Best HR software for small business",
+  "short": "HR software for small business",
+  "seoTitle": "HR Software for Small Business (2026): 7 Tools Ranked by Cost",
+  "h1": "HR software for small business: 7 tools ranked by what you pay at 10, 25 and 50 employees",
+  "description": "Seven HR software options for small businesses ranked by published price, payroll depth and how much HR work they take off an owner's plate. Prices come from each vendor's own pricing page, read November 30, 2026.",
+  "intro": "Our verdict first: most US companies under 50 people should start with Gusto, and switch to Justworks only if health benefits are the real headache. That is the short version. The longer one depends on three questions. Do you need payroll, or HR records, or both? Are your people salaried or on hourly shifts? And are you willing to sit through a sales call to get a price? We read every vendor's pricing page on November 30, 2026 and ranked seven tools on those questions, with the hourly math in the sections below.",
+  "ranked": [
+   {
+    "slug": "gusto",
+    "why": "Gusto covers payroll, tax filing, onboarding and basic HR for a published price. At 10 people the Simple plan works out to $109 a month ($49 plus $6 per person), and the Plus plan adds scheduling, time tracking and multi state payroll for $80 plus $12 per person. Few small business tools are this easy to buy without talking to sales."
+   },
+   {
+    "slug": "justworks",
+    "why": "Justworks is the pick when benefits matter more than software. Its PEO Basic plan costs $79 per employee per month with payroll, HR tools, 401(k) access, 24/7 support and an applicant tracking system, and PEO Plus at $124 adds medical, dental and vision administration. Owners who want payroll only can pay $8 per employee plus a $50 base fee."
+   },
+   {
+    "slug": "bamboohr",
+    "why": "BambooHR is the strongest pure HR system on this list. Core starts at $10 per employee per month for records and reporting, Pro at $17 adds performance management and 360 reviews, and Elite at $25 adds compensation planning. Pick it when the problem is people data and reviews rather than running payroll."
+   },
+   {
+    "slug": "rippling",
+    "why": "Rippling fits the small company that expects to grow fast or already manages laptops and app access for every hire. HR, payroll, IT and recruiting share one employee record. Pricing is quote only and modular, so get a written quote for the exact modules before comparing it with the published prices above."
+   },
+   {
+    "slug": "homebase",
+    "why": "Homebase is built for hourly teams in restaurants, retail and local services. The Basic plan is free for one location with up to 10 employees, Essentials costs $30 per location per month, and All in One at $120 adds onboarding and HR compliance. Payroll is an add on at $49 a month plus $6 per employee after a promotional free period."
+   },
+   {
+    "slug": "patriot-payroll",
+    "why": "Patriot is the lowest published price for owners who mainly need payroll. Basic Payroll is $17 a month plus $4 per worker, Full Service Payroll with tax filings is $37 plus $5, and an HR software add on costs $6 a month plus $2 per employee. It is a budget choice, not a full HR suite."
+   },
+   {
+    "slug": "adp-run",
+    "why": "RUN Powered by ADP suits owners who want a large payroll provider and a phone number to call. It covers payroll and HR for businesses with 1 to 49 employees, but prices are quoted rather than published, which makes it the hardest option here to compare on cost."
+   }
+  ],
+  "sections": [
+   {
+    "h": "What the published prices mean at real headcounts",
+    "p": [
+     "List prices hide how quickly per person fees grow, so we did the arithmetic for three company sizes using only the base and per person fees each vendor publishes, before promotions, add ons and taxes."
+    ],
+    "list": [
+     "<b>10 people:</b> Patriot Full Service $87, Gusto Simple $109, Justworks Payroll $130, Gusto Plus $200, BambooHR Core about $100 before payroll.",
+     "<b>25 people:</b> Patriot Full Service $162, Gusto Simple $199, Justworks Payroll $250, Gusto Plus $380, Justworks PEO Basic $1,975.",
+     "<b>50 people:</b> Patriot Full Service $287, Gusto Simple $349, Justworks Payroll $450, Gusto Plus $680, BambooHR Pro about $850 before payroll."
+    ]
+   },
+   {
+    "h": "Payroll first or HR first?",
+    "p": [
+     "Most owners buy payroll first because it is legally required and time sensitive. Gusto, Patriot and Homebase are payroll led, and they add HR features as you climb tiers. BambooHR is HR led, built around the employee record, onboarding and reviews. A PEO such as Justworks is a third model: it becomes the co employer, which is how small teams get large group health plans.",
+     "If your bigger gap is hiring rather than HR, start with our ranking of <a href='/best-for/small-business/'>recruitment tools for small businesses</a> instead. Teams leaving one of these vendors can compare <a href='/best-for/gusto-alternatives/'>Gusto alternatives</a>, <a href='/best-for/bamboohr-alternatives/'>BambooHR alternatives</a> and <a href='/best-for/adp-alternatives/'>ADP alternatives</a>."
+    ]
+   },
+   {
+    "h": "Questions to ask before you sign",
+    "p": [
+     "Ask which state tax registrations and filings are included, what a mid year switch costs, whether contractors count toward per person fees and how you export payroll history if you leave. For quote based vendors, ask for the price at your headcount in 12 months, not only today."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the best HR software for a small business?",
+    "a": "For most US companies under 50 employees, Gusto, because it combines payroll, tax filing and basic HR at published prices. Justworks is better when you want PEO health benefits, and BambooHR when HR records and reviews matter most."
+   },
+   {
+    "q": "What is the cheapest HR software for small business?",
+    "a": "Homebase's Basic plan is free for one location with up to 10 employees, though payroll costs extra. For payroll with tax filing, Patriot Full Service at $37 a month plus $5 per worker is the lowest published price here."
+   },
+   {
+    "q": "Do I need a PEO?",
+    "a": "Only if you want a partner to share employer responsibilities and give you access to large group benefits. Justworks PEO Basic starts at $79 per employee per month, which is far more than payroll software alone."
+   },
+   {
+    "q": "Does HR software include hiring tools?",
+    "a": "Some do. Justworks PEO Basic includes an applicant tracking system, BambooHR includes one, and Homebase offers free hiring tools for hourly roles. Payroll first tools such as Patriot do not."
+   },
+   {
+    "q": "How did you rank these tools?",
+    "a": "By fit for companies under 100 employees, published price, payroll depth and HR coverage, using each vendor's own pricing or product page read on November 30, 2026. No vendor paid for placement."
+   }
+  ]
  }
 ]
