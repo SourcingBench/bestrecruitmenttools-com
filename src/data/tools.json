@@ -5526,5 +5526,141 @@
    "workleap",
    "lattice"
   ]
+ },
+ {
+  "slug": "spark-hire",
+  "name": "Spark Hire",
+  "website": "https://www.sparkhire.com",
+  "category": "Video interviewing",
+  "rating": 4.4,
+  "priceTier": "$$",
+  "startingPrice": 249,
+  "priceNote": "Video interviews from $249/month, month-to-month or annual, unlimited interviews",
+  "bestFor": "small and midsize teams that want recorded video interviews at a published monthly price",
+  "teamSize": "Small to midsize",
+  "trial": "Ask vendor",
+  "useCases": [
+   "hirevue-alternatives"
+  ],
+  "verdict": "Spark Hire publishes its video interviewing price and allows month-to-month billing, which makes it an easy way to replace HireVue's recorded interviews without a long contract.",
+  "standout": "Unlimited video interviews from $249/month",
+  "weakness": "Assessments and ATS are priced as separate products",
+  "overview": "Spark Hire sells video interviewing with unlimited interviews, starting at $249/month on month-to-month or annual terms. A predictive behavioral assessment is available separately from $249/month.\n\nThe company also offers an ATS, with Recruit Pro at $335/month and Growth at $499/month billed annually, for companies with up to 50 employees. Teams can start with video and add hiring workflow tools later.",
+  "pros": [
+   "Published starting price",
+   "Month-to-month billing option",
+   "Unlimited video interviews"
+  ],
+  "cons": [
+   "Add-on products raise total cost",
+   "ATS plans aimed at companies up to 50 employees",
+   "No validated assessment library comparable to HireVue's claims"
+  ],
+  "alternatives": [
+   "hireflix",
+   "vidcruiter"
+  ]
+ },
+ {
+  "slug": "vidcruiter",
+  "name": "VidCruiter",
+  "website": "https://vidcruiter.com",
+  "category": "Video interviewing",
+  "rating": 4.3,
+  "priceTier": "$$$",
+  "startingPrice": null,
+  "priceNote": "Pricing provided after submitting a form",
+  "bestFor": "teams that want recorded, live and structured interviews plus scheduling and an ATS in one platform",
+  "teamSize": "Mid-market to enterprise",
+  "trial": "Contact sales",
+  "useCases": [
+   "hirevue-alternatives"
+  ],
+  "verdict": "VidCruiter covers more interview formats than most rivals, from pre-recorded and live video to proctored skills tests and references. Its AI Interviewer is still listed as coming soon.",
+  "standout": "AI screening that scores answers against your own rubrics",
+  "weakness": "Quote-only pricing and AI Interviewer not yet available",
+  "overview": "VidCruiter offers pre-recorded video, live video, scheduling, structured interviews, automated references, virtual hiring events, skills testing, video proctoring and an ATS.\n\nAI candidate screening scores responses against rubrics, and AI notes and transcripts cover live interviews, which can run through Zoom or Microsoft Teams. Pricing is requested through a form on the vendor's site.",
+  "pros": [
+   "Wide range of interview formats",
+   "Rubric-based AI scoring",
+   "Zoom and Teams integration"
+  ],
+  "cons": [
+   "No published price",
+   "AI Interviewer marked coming soon",
+   "Breadth can mean longer setup"
+  ],
+  "alternatives": [
+   "spark-hire",
+   "talview"
+  ]
+ },
+ {
+  "slug": "harver",
+  "name": "Harver",
+  "website": "https://harver.com",
+  "category": "Assessments and volume hiring",
+  "rating": 4.2,
+  "priceTier": "$$$",
+  "startingPrice": null,
+  "priceNote": "Pricing not listed in our sources; contact vendor",
+  "bestFor": "high-volume employers that want assessments, video interviews and reference checks from one vendor",
+  "teamSize": "Mid-market to enterprise",
+  "trial": "Contact sales",
+  "useCases": [
+   "hirevue-alternatives"
+  ],
+  "verdict": "Harver is the best fit for teams whose HireVue use centers on assessments, combining its own tests with pymetrics games and Checkster reference checks.",
+  "standout": "pymetrics game-based assessments alongside Harver Assessments",
+  "weakness": "No published pricing",
+  "overview": "Harver's product line includes Harver for Volume Hiring, Harver Assessments, Harver for Video Interview, pymetrics game-based assessments and Checkster reference checking.\n\nIt serves hourly, campus and professional hiring, with a focus on BPO and contact centers and retail. That mix suits employers screening large applicant pools who want assessment results and references to sit alongside video answers.",
+  "pros": [
+   "Deep assessment options",
+   "Reference checking included in the lineup",
+   "Built for volume hiring"
+  ],
+  "cons": [
+   "Quote-based pricing",
+   "More than a small team needs",
+   "Video is one module among several"
+  ],
+  "alternatives": [
+   "paradox",
+   "testgorilla"
+  ]
+ },
+ {
+  "slug": "hireflix",
+  "name": "Hireflix",
+  "website": "https://hireflix.com",
+  "category": "Video interviewing",
+  "rating": 4.5,
+  "priceTier": "$",
+  "startingPrice": 75,
+  "priceNote": "Small (under 50 employees) $75/month billed yearly; Medium (50 to 250) $150/month billed yearly",
+  "bestFor": "teams that only need one-way recorded interviews at a low published price",
+  "teamSize": "Small to midsize",
+  "trial": "One-month free trial",
+  "useCases": [
+   "hirevue-alternatives"
+  ],
+  "verdict": "Hireflix focuses entirely on one-way interviews and prices them lower than anything else in this comparison, with unlimited seats, positions and responses.",
+  "standout": "Unlimited seats, positions and responses from $75/month billed yearly",
+  "weakness": "One-way interviews only, no live video",
+  "overview": "Hireflix runs one-way recorded video interviews. The Small plan for companies under 50 employees costs $75/month billed yearly, and the Medium plan for 50 to 250 employees costs $150/month billed yearly.\n\nBoth include unlimited seats, positions and responses. Annual billing saves 50% compared with monthly, a one-month free trial is available, and corporate or high-volume plans are custom quoted.",
+  "pros": [
+   "Lowest published price here",
+   "Unlimited seats and responses",
+   "One-month free trial"
+  ],
+  "cons": [
+   "No live interviews",
+   "Monthly billing costs more",
+   "Custom pricing for large companies"
+  ],
+  "alternatives": [
+   "spark-hire",
+   "vidcruiter"
+  ]
  }
 ]

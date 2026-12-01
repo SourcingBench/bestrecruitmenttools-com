@@ -5464,5 +5464,112 @@
         "a": "Workable and Zoho Recruit both offer 15-day free trials, and Zoho Recruit adds a 45-day money-back guarantee on paid plans. Ashby and Greenhouse typically start with a sales demo, so ask about trial access during the quote process."
       }
     ]
-  }
+  },
+ {
+  "slug": "hirevue-alternatives",
+  "updated": "2026-12-01",
+  "title": "Best HireVue alternatives",
+  "short": "HireVue alternatives",
+  "seoTitle": "HireVue Alternatives (2026): 6 Interview Platforms Compared",
+  "h1": "HireVue alternatives: 6 video, assessment and conversational screening tools compared on price clarity and fit",
+  "description": "Compare 6 HireVue alternatives for 2026: Spark Hire, VidCruiter, Harver, Hireflix, Talview and Paradox, with published prices, interview formats and a migration checklist.",
+  "intro": "HireVue does not publish a price. Its pricing page sends you to sales, and the quote covers a broad enterprise suite: an AI Interviewer, Assessment Builder, Video Interviewing, Automation & Scheduling, and Cheating + Fraud Mitigation, according to <a href='https://www.hirevue.com/pricing'>HireVue's pricing page</a>. That bundle fits a global employer screening tens of thousands of applicants a year. It is a harder sell for a team that needs recorded interviews for a couple dozen open roles, or for a talent leader who wants a number before booking a demo. Those are the two reasons teams most often start looking elsewhere: nothing to budget against, and paying for modules nobody on the team will touch. We compared six alternatives on three questions. How clearly do they price? Which interview format do they handle best: one-way recorded, live video, or conversational chat? And how much of HireVue's assessment and fraud tooling do they actually replace? Two of the six publish starting prices you can check today. The other four quote, but they differ sharply in what you get for that sales call.",
+  "ranked": [
+   {
+    "slug": "spark-hire",
+    "why": "Spark Hire is the most direct swap for teams that bought HireVue mainly for recorded interviews. <a href='https://www.sparkhire.com/pricing/'>Spark Hire's pricing page</a> lists video interviews from $249/month with unlimited interviews, on month-to-month or annual terms, so you are not locked into a long contract to test it. A predictive behavioral assessment is sold as a separate product, also from $249/month. If your applicant tracking is weak too, Spark Hire sells an ATS: Recruit Pro at $335/month and Growth at $499/month, billed annually, for companies with up to 50 employees. It suits small and midsize teams that want a known monthly cost. Setup notes and screenshots are in our <a href='/reviews/spark-hire/'>Spark Hire review</a>."
+   },
+   {
+    "slug": "vidcruiter",
+    "why": "VidCruiter covers the widest spread of interview formats here: pre-recorded video, live video, scheduling, structured interviews, automated references, virtual hiring events, skills testing, video proctoring and a built-in ATS, per <a href='https://vidcruiter.com/pricing/'>VidCruiter's pricing page</a>. Its AI screening scores candidate answers against rubrics you define, and it produces AI notes and transcripts. Live interviews can run through Zoom or Microsoft Teams. Pricing comes through a form, so expect a sales conversation. One gap to note: its AI Interviewer is listed as coming soon, so teams that rely on HireVue's fully AI-led interviews today should confirm timing. More in the <a href='/reviews/vidcruiter/'>VidCruiter review</a>."
+   },
+   {
+    "slug": "harver",
+    "why": "Harver is the strongest choice if assessments, not video, are why you bought HireVue. <a href='https://harver.com/'>Harver's site</a> lists Harver for Volume Hiring, Harver Assessments, Harver for Video Interview, pymetrics game-based assessments and Checkster reference checking. It targets hourly, campus and professional hiring, with a clear lean toward BPO and contact centers and retail. That makes it a good fit for employers who screen large applicant pools and want assessment, video and references from one vendor. Pricing is not listed in our sources. See the <a href='/reviews/harver/'>Harver review</a> for how the modules fit together."
+   },
+   {
+    "slug": "hireflix",
+    "why": "Hireflix does one thing: one-way recorded interviews. In exchange you get the lowest published price on this list. <a href='https://hireflix.com/pricing'>Hireflix's pricing page</a> shows Small (under 50 employees) at $75/month and Medium (50 to 250 employees) at $150/month, both billed yearly, with unlimited seats, positions and responses. Annual billing saves 50% compared with monthly, and there is a one-month free trial. Corporate and high-volume plans are custom. Pick it if you want to replace HireVue's recorded screens cheaply and run live interviews in tools you already have. Our <a href='/reviews/hireflix/'>Hireflix review</a> covers the candidate experience."
+   },
+   {
+    "slug": "talview",
+    "why": "Talview pairs AI interviewing with proctoring and ID verification, which makes it the closest replacement for HireVue's Cheating + Fraud Mitigation module. <a href='https://www.talview.com/en/pricing'>Talview's pricing page</a> describes unit-based pricing, notes that pilots above 10 candidates may cost money, and mentions a minimum commitment of roughly 150 to 200 candidates. That floor suits mid-market and enterprise teams better than small ones. If proxy interviews are your main worry, also compare options in our <a href='/best-for/candidate-fraud-detection-tools/'>candidate fraud detection tools</a> guide and read the <a href='/reviews/talview/'>Talview review</a>."
+   },
+   {
+    "slug": "paradox",
+    "why": "Paradox replaces the screening step with conversation instead of video. <a href='https://www.paradox.ai/'>Paradox's site</a> lists conversational apply, conversational scheduling, events, CRM and onboarding, aimed at retail, restaurant, franchise, healthcare, logistics and trucking, and manufacturing employers. For hourly roles where candidates apply from a phone and want an interview slot the same day, a chat flow often beats asking them to record video answers. It does not aim to match HireVue's validated assessments. Compare it with similar products in our <a href='/best-for/recruiting-chatbots/'>recruiting chatbots</a> roundup and the <a href='/reviews/paradox/'>Paradox review</a>."
+   }
+  ],
+  "sections": [
+   {
+    "h": "Who should stay on HireVue",
+    "p": [
+     "Leaving is not always the right call. HireVue says it has more than 1,300 validation studies behind its assessments, per <a href='https://www.hirevue.com/pricing'>HireVue's site</a>. If your organization hires into regulated roles, faces frequent adverse impact audits, or has an industrial and organizational psychology team that signed off on HireVue's models, that documentation has real value. Rebuilding equivalent evidence with a new vendor takes time, and your legal team will want it before any AI-scored assessment goes live.",
+     "Teams that use only part of the suite have more room to move. If you mainly need skills tests with published pricing, <a href='https://www.testgorilla.com/pricing/'>TestGorilla's pricing page</a> lists a free Assessments tier with 10 credits a month, Core from $215/month and Plus from $520/month billed annually. Our <a href='/best-for/pre-employment-testing-tools/'>pre-employment testing tools</a> guide compares more options, and large employers can review the wider field in <a href='/best-for/enterprise/'>enterprise recruitment tools</a>."
+    ],
+    "list": [
+     "Stay if validated, defensible assessments drive most of your screening decisions.",
+     "Stay if you use the AI Interviewer, assessments, scheduling and fraud tools together and replacing them would mean three or four vendors.",
+     "Consider leaving if you use HireVue mostly for recorded video interviews, where Spark Hire and Hireflix publish prices.",
+     "Consider leaving if hourly applicants abandon video steps and a chat flow like Paradox would fit better."
+    ]
+   },
+   {
+    "h": "One-way, live video and conversational screening: which format fits",
+    "p": [
+     "One-way interviews send candidates a set of questions they answer on camera, on their own schedule. Reviewers watch later and score against a rubric. This format saves the most recruiter time when you screen many candidates for the same role, and it suits teams spread across time zones. Hireflix does only this. Spark Hire and VidCruiter offer it alongside other formats.",
+     "Live video is a scheduled call, usually with a hiring manager, often run through Zoom or Teams. It is slower but better for senior roles, sales roles and anything that depends on back-and-forth. VidCruiter adds structured interview guides and AI notes on top of live calls. If you want transcripts without changing platforms, see our <a href='/best-for/interview-note-takers/'>interview note takers</a> guide.",
+     "Conversational screening replaces both with a text or chat exchange that asks knockout questions and books an interview. Paradox is built around this approach. It works best for hourly hiring where speed matters more than depth. For a broader view of AI-led formats, compare tools in our <a href='/best-for/ai-interview-tools/'>AI interview tools</a> and <a href='/best-for/high-volume-hiring/'>high-volume hiring</a> guides."
+    ],
+    "list": [
+     "One-way video: best for screening many applicants for the same role across time zones.",
+     "Live video: best for later rounds, senior hires and roles that depend on conversation.",
+     "Conversational chat: best for hourly roles where candidates apply from a phone and want fast scheduling."
+    ]
+   },
+   {
+    "h": "Price transparency compared",
+    "p": [
+     "Here is what each vendor shows publicly, based only on the sources linked above. Quote-based does not mean expensive. It does mean you cannot compare costs until you have sat through a demo.",
+     "<table><thead><tr><th>Tool</th><th>Published price?</th><th>Starting figure</th><th>Notes</th></tr></thead><tbody><tr><td>HireVue</td><td>No</td><td>Contact sales</td><td>Suite includes AI Interviewer, assessments, scheduling, fraud mitigation</td></tr><tr><td>Spark Hire</td><td>Yes</td><td>$249/month</td><td>Unlimited video interviews, monthly or annual</td></tr><tr><td>Hireflix</td><td>Yes</td><td>$75/month billed yearly</td><td>One-way only, unlimited seats, one-month free trial</td></tr><tr><td>VidCruiter</td><td>No</td><td>Pricing via form</td><td>Many formats plus ATS</td></tr><tr><td>Harver</td><td>None listed in our sources</td><td>Contact vendor</td><td>Assessments, video, references</td></tr><tr><td>Talview</td><td>No</td><td>Unit based</td><td>Minimum roughly 150 to 200 candidates</td></tr><tr><td>Paradox</td><td>None listed in our sources</td><td>Contact vendor</td><td>Conversational apply and scheduling</td></tr></tbody></table>"
+    ],
+    "list": [
+     "Lowest published entry price: Hireflix Small at $75/month billed yearly.",
+     "Most flexible terms: Spark Hire, with month-to-month billing available.",
+     "Watch minimums: Talview's commitment of roughly 150 to 200 candidates matters for small teams."
+    ]
+   },
+   {
+    "h": "HireVue migration checklist",
+    "p": [
+     "Start this work at least a full quarter before your HireVue renewal. Recorded interviews and scores are often the hardest data to move, and you may need them later for audits or candidate requests. Ask HireVue in writing what export formats it supports for video files, transcripts and scores, and how long recordings stay available after the contract ends. Then decide what you actually need to keep, based on your retention policy, rather than moving everything by default."
+    ],
+    "list": [
+     "Export interview recordings, transcripts and scores, and confirm file formats and the post-contract access window in writing.",
+     "Rebuild rubrics in the new tool instead of copying HireVue's scoring. Write clear criteria per question so human reviewers and any AI scoring use the same standard.",
+     "Update candidate notices. Tell candidates when AI evaluates their answers, collect consent where required, and offer an alternative process. Illinois and New York City both regulate aspects of AI in hiring, so have counsel review your wording.",
+     "Test the ATS integration with a pilot requisition: check that interview links, status changes and scores sync both ways before you switch every open role.",
+     "Retire HireVue links in email templates, career pages and scheduling flows so no candidate receives a dead invitation."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much does HireVue cost?",
+    "a": "HireVue does not publish pricing. Its pricing page asks you to contact sales, and the quote depends on which modules you need, such as the AI Interviewer, Assessment Builder, Video Interviewing, scheduling and fraud mitigation."
+   },
+   {
+    "q": "What is the cheapest HireVue alternative?",
+    "a": "Hireflix has the lowest published price in this comparison: $75/month billed yearly for companies under 50 employees, with a one-month free trial. Spark Hire starts at $249/month for unlimited video interviews."
+   },
+   {
+    "q": "Which HireVue alternative is best for assessments?",
+    "a": "Harver is the closest match, with its own assessments plus pymetrics game-based assessments and Checkster reference checks. Teams that need standalone skills tests with published prices can also look at TestGorilla."
+   },
+   {
+    "q": "Do I need to tell candidates if AI scores their interview?",
+    "a": "It is good practice everywhere and a legal requirement in some places, including rules in Illinois and New York City. Explain how AI is used, get consent where required, offer an alternative, and have counsel review your notice."
+   }
+  ]
+ }
 ]

@@ -535,7 +535,9 @@
    "keyword": "hirevue alternatives",
    "volume": 40,
    "noon_target": null,
-   "status": "queued"
+   "status": "published",
+   "slug": "hirevue-alternatives",
+   "date": "2026-12-01"
   },
   {
    "id": "brt-057",
