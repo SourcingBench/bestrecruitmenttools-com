@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 159 tools rated 1–5; 63 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 159 tools rated 1–5; 64 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -80,6 +80,7 @@
 - [Best Lattice alternatives](https://bestrecruitmenttools.com/best-for/lattice-alternatives/): 1. 15Five, 2. Small Improvements, 3. Leapsome, 4. Culture Amp, 5. Betterworks
 - [Best HR software for small business](https://bestrecruitmenttools.com/best-for/hr-software-for-small-business/): 1. Gusto, 2. Justworks, 3. BambooHR, 4. Rippling, 5. Homebase, 6. Patriot Payroll, 7. RUN Powered by ADP
 - [Best Culture Amp alternatives](https://bestrecruitmenttools.com/best-for/culture-amp-alternatives/): 1. Lattice, 2. Workleap, 3. 15Five, 4. Leapsome, 5. Qualtrics EmployeeXM, 6. Quantum Workplace
+- [Best Workable alternatives](https://bestrecruitmenttools.com/best-for/workable-alternatives/): 1. Ashby, 2. Greenhouse, 3. JazzHR, 4. Manatal, 5. Zoho Recruit, 6. BambooHR
 
 ## Comparisons
 

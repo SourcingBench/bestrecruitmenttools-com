@@ -520,12 +520,14 @@
    "date": "2026-11-30"
   },
   {
-   "id": "brt-055",
-   "family": "ranked-use-case",
-   "keyword": "workable alternatives",
-   "volume": 30,
-   "noon_target": null,
-   "status": "queued"
+    "id": "brt-055",
+    "family": "ranked-use-case",
+    "keyword": "workable alternatives",
+    "volume": 30,
+    "noon_target": null,
+    "status": "published",
+    "slug": "workable-alternatives",
+    "date": "2026-12-01"
   },
   {
    "id": "brt-056",
