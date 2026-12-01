@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 159 tools rated 1–5; 64 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 163 tools rated 1–5; 65 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -81,6 +81,7 @@
 - [Best HR software for small business](https://bestrecruitmenttools.com/best-for/hr-software-for-small-business/): 1. Gusto, 2. Justworks, 3. BambooHR, 4. Rippling, 5. Homebase, 6. Patriot Payroll, 7. RUN Powered by ADP
 - [Best Culture Amp alternatives](https://bestrecruitmenttools.com/best-for/culture-amp-alternatives/): 1. Lattice, 2. Workleap, 3. 15Five, 4. Leapsome, 5. Qualtrics EmployeeXM, 6. Quantum Workplace
 - [Best Workable alternatives](https://bestrecruitmenttools.com/best-for/workable-alternatives/): 1. Ashby, 2. Greenhouse, 3. JazzHR, 4. Manatal, 5. Zoho Recruit, 6. BambooHR
+- [Best HireVue alternatives](https://bestrecruitmenttools.com/best-for/hirevue-alternatives/): 1. Spark Hire, 2. VidCruiter, 3. Harver, 4. Hireflix, 5. Talview, 6. Paradox
 
 ## Comparisons
 
@@ -164,9 +165,11 @@
 - [HackerRank](https://bestrecruitmenttools.com/reviews/hackerrank/): Skills assessment, 4.1/5, $$, best for technical screening with a self-serve entry point.
 - [Handshake](https://bestrecruitmenttools.com/reviews/handshake/): Early career recruiting, 4.3/5, $$, best for employers recruiting students and recent graduates across many US campuses.
 - [Harri](https://bestrecruitmenttools.com/reviews/harri/): Hospitality workforce platform, 4.1/5, $$$, best for restaurant groups and hotel brands with a corporate HR team.
+- [Harver](https://bestrecruitmenttools.com/reviews/harver/): Assessments and volume hiring, 4.2/5, $$$, best for high-volume employers that want assessments, video interviews and reference checks from one vendor.
 - [HiBob](https://bestrecruitmenttools.com/reviews/hibob/): HR platform with built in ATS, 4.3/5, $$, best for mid market companies with staff in several countries that care about employee experience.
 - [HigherMe](https://bestrecruitmenttools.com/reviews/higherme/): Hourly hiring platform, 4.0/5, $$, best for franchise restaurants hiring crew members every week.
 - [hireEZ](https://bestrecruitmenttools.com/reviews/hireez/): Talent search, 4.0/5, $$$, best for agencies and enterprise sourcers who want AI search plus CRM.
+- [Hireflix](https://bestrecruitmenttools.com/reviews/hireflix/): Video interviewing, 4.5/5, $, best for teams that only need one-way recorded interviews at a low published price.
 - [HireLogic](https://bestrecruitmenttools.com/reviews/hirelogic/): Interview intelligence, 4.0/5, $, best for staffing firms and HR teams that want interview notes plus intake call analysis.
 - [Hireology](https://bestrecruitmenttools.com/reviews/hireology/): Applicant tracking, 4.0/5, $$, best for small and multi location businesses that want referrals inside their ATS.
 - [HireVue](https://bestrecruitmenttools.com/reviews/hirevue/): Video interviews & assessments, 4.0/5, $$$$, best for large employers running structured video interviews and assessments at volume.
@@ -239,6 +242,7 @@
 - [Small Improvements](https://bestrecruitmenttools.com/reviews/small-improvements/): Performance reviews and feedback, 4.3/5, $, best for Lean teams that want a simple review process.
 - [SmartJobBoard](https://bestrecruitmenttools.com/reviews/smartjobboard/): Job board software, 4.2/5, $$, best for Professional and trade associations that want non dues revenue without upfront software fees.
 - [Snagajob](https://bestrecruitmenttools.com/reviews/snagajob/): Hourly hiring platform, 4.0/5, $, best for Restaurants, retailers, grocers and warehouses hiring hourly staff.
+- [Spark Hire](https://bestrecruitmenttools.com/reviews/spark-hire/): Video interviewing, 4.4/5, $$, best for small and midsize teams that want recorded video interviews at a published monthly price.
 - [Square Payroll](https://bestrecruitmenttools.com/reviews/square-payroll/): Payroll for hourly teams, 3.9/5, $, best for Restaurants and retailers already running Square point of sale.
 - [Symplicity Recruit](https://bestrecruitmenttools.com/reviews/symplicity/): Early career recruiting, 3.9/5, $, best for employers that want to post to university career centers that run on Symplicity.
 - [Talkpush](https://bestrecruitmenttools.com/reviews/talkpush/): Conversational AI, 4.0/5, $$$, best for BPO, contact center and multilingual high-volume hiring.
@@ -251,6 +255,7 @@
 - [Toptal](https://bestrecruitmenttools.com/reviews/toptal/): Vetted freelance network, 4.3/5, $$$, best for Companies that need senior developers, designers, finance or product experts quickly.
 - [Upwork](https://bestrecruitmenttools.com/reviews/upwork/): Open freelance marketplace, 4.2/5, $$, best for Companies hiring freelancers for ongoing hourly or milestone work across many skills.
 - [Vervoe](https://bestrecruitmenttools.com/reviews/vervoe/): Skills assessment, 4.0/5, $$, best for job simulations that show how a candidate would do the actual work.
+- [VidCruiter](https://bestrecruitmenttools.com/reviews/vidcruiter/): Video interviewing, 4.3/5, $$$, best for teams that want recorded, live and structured interviews plus scheduling and an ATS in one platform.
 - [Vitay](https://bestrecruitmenttools.com/reviews/vitay/): Reference checking, 4.0/5, $$, best for Staffing agencies and healthcare staffing firms checking references at volume.
 - [VONQ](https://bestrecruitmenttools.com/reviews/vonq/): Programmatic job advertising, 4.0/5, $$, best for European employers and ATS vendors that want job marketing embedded in their workflow.
 - [Wellfound](https://bestrecruitmenttools.com/reviews/wellfound/): Job boards & advertising, 3.9/5, $, best for startups hiring candidates who want to work at startups.
