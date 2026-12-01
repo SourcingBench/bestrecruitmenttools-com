@@ -5365,5 +5365,104 @@
     "a": "Most now do. Culture Amp has AI Coach, Workleap lists an AI agent, 15Five sells Kona for managers, and Lattice offers an AI agent for HR."
    }
   ]
- }
+ },
+  {
+    "slug": "workable-alternatives",
+    "updated": "2026-12-01",
+    "title": "Best Workable alternatives",
+    "short": "Workable alternatives",
+    "seoTitle": "Workable Alternatives (2026): 6 ATS Platforms Ranked",
+    "h1": "Workable alternatives: 6 applicant tracking systems ranked by price transparency, reporting and hiring scale",
+    "description": "Compare 6 Workable alternatives for 2026: Ashby, Greenhouse, JazzHR, Manatal, Zoho Recruit and BambooHR, ranked by pricing clarity, reporting depth and scale.",
+    "intro": "When does Workable's $299-a-month starting price stop feeling like a bargain? For many teams, it happens when headcount grows, when AI credits run out, or when reporting needs outpace what the plan includes. As of December 1, 2026, Workable lists Standard at $299/month ($3,588/year), Premier at $599/month ($7,188/year) and Enterprise at $719/month ($8,628/year) for companies with 1 to 20 employees. All three prices rise as your company headcount rises. Paid accounts get 3,000 free AI credits, then credit packs cost $600 for 5,000, $1,000 for 10,000 and $4,750 for 50,000. Workable offers a 15-day free trial, so you can test it against any option below before signing. We ranked six alternatives on three criteria: price transparency (published prices versus custom quotes and how costs scale), reporting and analytics depth (what you can measure without exporting to spreadsheets), and hiring scale (how well the tool fits a team posting 3 jobs a month versus 300).",
+    "ranked": [
+      {
+        "slug": "ashby",
+        "why": "Ashby combines ATS, analytics, interview scheduling and candidate CRM in one product, which makes it the strongest pick for teams that have outgrown Workable's reporting. Its core tiers (Foundations, Plus and Enterprise) are custom quoted, but it publishes add-on prices, including $90 per 1,000 SMS or WhatsApp messages and $100/month for SCIM directory sync. Funnel, source and recruiter performance reports are built in rather than bolted on. It fits data-driven startups and mid-market teams that want to answer pipeline questions without a separate BI tool."
+      },
+      {
+        "slug": "greenhouse",
+        "why": "Greenhouse is the default choice for structured hiring at mid-market and enterprise scale. It offers Core, Plus and Pro tiers, all quote-based, so expect a sales process rather than a self-serve checkout. Its strengths are structured interview kits, scorecards that force consistent evaluation, and one of the largest integration ecosystems among ATS vendors. Choose it when interview consistency and integrations with your HRIS, assessment and background check tools matter more than price transparency."
+      },
+      {
+        "slug": "jazzhr",
+        "why": "JazzHR publishes flat annual pricing with no headcount tiers: Hero at $1,000/year (starting at 3 job postings a month), Plus at $3,480/year (up to 20 jobs) and Pro at $5,508/year (adds offers and e-signatures). Its entry plan costs less than a third of Workable Standard's $3,588/year. Your bill is tied to job volume, not company size, so growing headcount does not raise your price. It suits budget-conscious small businesses that hire steadily but in modest volume."
+      },
+      {
+        "slug": "manatal",
+        "why": "Manatal charges per recruiter seat instead of per company employee. Professional is $15/user/month billed annually ($19 monthly) with up to 15 jobs, Enterprise is $35/user/month ($39 monthly) with unlimited jobs, and Enterprise Plus is $55/user/month ($59 monthly). A three-person team on Professional pays $540/year on annual billing. AI candidate recommendations are included, which makes it a practical fit for small in-house teams and recruiting agencies."
+      },
+      {
+        "slug": "zoho-recruit",
+        "why": "Zoho Recruit has a Forever Free plan limited to 1 active job, the only true free tier on this list. Paid Standard and Enterprise plans come with a 15-day free trial and a 45-day money-back guarantee, which lowers the risk of switching. It connects natively with other Zoho apps such as CRM, People and Analytics. Pick it if you hire occasionally or already run your business on Zoho."
+      },
+      {
+        "slug": "bamboohr",
+        "why": "BambooHR is an HRIS first, with an applicant tracking system built in. Pricing is published per employee: Core at $10/employee/month, Pro at $17 and Elite at $25. A 20-person company on Core would pay $200/month, before any extras. It is the better fit for small and mid-size businesses that were considering Workable's HR bundle and want onboarding, employee records and time off managed in the same system as hiring."
+      }
+    ],
+    "sections": [
+      {
+        "h": "How Workable's pricing compares to the six alternatives",
+        "p": [
+          "Workable's price is tied to your total company headcount, not to how many people recruit or how many jobs you post. That means a 60-person company hiring twice a year can pay more than a 15-person company hiring every month. Three alternatives publish prices that scale on different units: JazzHR on job volume, Manatal on recruiter seats and BambooHR on employees. Ashby and Greenhouse require quotes, so budget time for sales calls and negotiation. If you are a small team, start with our guide to <a href='/best-for/small-business/'>small business recruiting tools</a>, and if you want hiring and HR in one system, compare options in <a href='/best-for/hr-software-for-small-business/'>HR software for small business</a>."
+        ],
+        "list": [
+          "Lowest published entry cost: Zoho Recruit Forever Free (1 active job), then Manatal Professional at $15/user/month billed annually.",
+          "Flat annual pricing: JazzHR Hero at $1,000/year versus Workable Standard at $3,588/year for 1 to 20 employees.",
+          "Per-employee HRIS pricing: BambooHR Core at $10/employee/month includes HR records alongside the ATS.",
+          "Quote-only: Ashby and Greenhouse, though Ashby publishes add-on prices such as $100/month for SCIM directory sync."
+        ]
+      },
+      {
+        "h": "Why teams leave Workable in 2026",
+        "p": [
+          "The most common trigger is a tier jump. Workable's listed prices apply to 1 to 20 employees, and costs rise as you cross headcount bands, even if your hiring volume stays flat. The second is AI usage: after the 3,000 free credits, packs start at $600 for 5,000 credits, so heavy use of AI screening or writing features becomes a separate budget line. The third is reporting. Teams that need cohort analysis, source ROI or recruiter capacity reports often end up exporting data to spreadsheets. Finally, some companies prefer to anchor on an HRIS and treat the ATS as a module rather than buying HR features from their recruiting vendor. Early-stage teams weighing these tradeoffs should also read our roundup of <a href='/best-for/startups/'>recruiting software for startups</a>."
+        ],
+        "list": [
+          "Headcount growth raises the bill even when the number of open roles does not change.",
+          "AI credit packs ($600, $1,000 or $4,750) add cost on top of the subscription once free credits are used.",
+          "Teams that need deeper analytics or HRIS-first workflows move to Ashby or BambooHR respectively."
+        ]
+      },
+      {
+        "h": "How to migrate from Workable without losing candidate history",
+        "p": [
+          "Plan the migration before your Workable renewal date so you are not paying for two systems for long. Start by exporting every candidate record, including resumes, notes, stage history, scorecards and emails. Ask your new vendor which fields their import tool maps automatically and which need manual cleanup. If you hire in the EU or UK, export GDPR consent records and retention dates too, since you need proof of consent to keep talent pool candidates. Rebuild your pipeline stages and scorecard templates in the new tool before importing, so historical data lands in the right place. Last, set up 301 redirects from old Workable job URLs to your new career page so candidates and job board links do not hit dead pages. Engineering teams with technical assessments attached to candidates should also check our <a href='/best-for/tech-hiring/'>tech hiring software</a> guide."
+        ],
+        "list": [
+          "Export candidates, attachments, notes and scorecards, then spot-check a sample of records after import.",
+          "Carry over GDPR consent records and data retention dates for every candidate in your talent pool.",
+          "Recreate pipeline stages, scorecards and email templates before importing historical data.",
+          "Redirect old job and career page URLs with 301 redirects and update links on job boards and your website."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How much does Workable cost in 2026?",
+        "a": "As of December 1, 2026, Workable lists Standard at $299/month, Premier at $599/month and Enterprise at $719/month for companies with 1 to 20 employees. Prices increase with company headcount."
+      },
+      {
+        "q": "What is the cheapest Workable alternative?",
+        "a": "Zoho Recruit has a Forever Free plan with 1 active job. Among paid plans, Manatal Professional starts at $15/user/month billed annually and JazzHR Hero costs $1,000/year."
+      },
+      {
+        "q": "Which Workable alternative has the best reporting?",
+        "a": "Ashby is the strongest choice for analytics because reporting, scheduling and CRM are built into the core product. Greenhouse is a good option if structured scorecard data matters most."
+      },
+      {
+        "q": "Do Workable AI credits cost extra?",
+        "a": "Paid Workable accounts include 3,000 free AI credits. After that, packs cost $600 for 5,000 credits, $1,000 for 10,000 and $4,750 for 50,000."
+      },
+      {
+        "q": "Is there a Workable alternative that includes full HR software?",
+        "a": "BambooHR is an HRIS with a built-in ATS, priced at $10, $17 or $25 per employee per month depending on the plan. Zoho Recruit also integrates with Zoho People."
+      },
+      {
+        "q": "Can I try these alternatives before switching?",
+        "a": "Workable and Zoho Recruit both offer 15-day free trials, and Zoho Recruit adds a 45-day money-back guarantee on paid plans. Ashby and Greenhouse typically start with a sales demo, so ask about trial access during the quote process."
+      }
+    ]
+  }
 ]
