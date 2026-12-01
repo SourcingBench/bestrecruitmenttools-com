@@ -873,7 +873,8 @@
   "useCases": [
    "small-business",
    "high-volume-hiring",
-   "free-recruitment-tools"
+   "free-recruitment-tools",
+   "hirevue-alternatives"
   ],
   "verdict": "TestGorilla's 400-plus test library covers cognitive ability, role skills, languages and personality for roles beyond engineering, with a free plan and affordable paid tiers.",
   "standout": "Breadth of ready-made tests for non-technical roles at low cost",
@@ -982,7 +983,8 @@
    "high-volume-hiring",
    "enterprise",
    "ai-recruitment-tools",
-   "ai-interview-tools"
+   "ai-interview-tools",
+   "hirevue-alternatives"
   ],
   "verdict": "Paradox's conversational assistant (Olivia) screens, schedules and onboards hourly applicants by text message, and is the proven option for retailers, restaurants and healthcare systems hiring tens of thousands a year.",
   "standout": "Text-first candidate experience that books interviews in minutes",
@@ -1855,7 +1857,8 @@
   "trial": "Free trial and demo",
   "useCases": [
    "candidate-fraud-detection-tools",
-   "ai-interview-tools"
+   "ai-interview-tools",
+   "hirevue-alternatives"
   ],
   "verdict": "Talview combines interviewing, proctoring and candidate verification, so the identity check happens inside the same session where the candidate is assessed. It is the most direct fix for proxy interviews.",
   "standout": "Face, voice and device checks before and during every interview",
