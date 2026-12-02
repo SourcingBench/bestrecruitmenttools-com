@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 163 tools rated 1–5; 65 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 163 tools rated 1–5; 66 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -82,6 +82,7 @@
 - [Best Culture Amp alternatives](https://bestrecruitmenttools.com/best-for/culture-amp-alternatives/): 1. Lattice, 2. Workleap, 3. 15Five, 4. Leapsome, 5. Qualtrics EmployeeXM, 6. Quantum Workplace
 - [Best Workable alternatives](https://bestrecruitmenttools.com/best-for/workable-alternatives/): 1. Ashby, 2. Greenhouse, 3. JazzHR, 4. Manatal, 5. Zoho Recruit, 6. BambooHR
 - [Best HireVue alternatives](https://bestrecruitmenttools.com/best-for/hirevue-alternatives/): 1. Spark Hire, 2. VidCruiter, 3. Harver, 4. Hireflix, 5. Talview, 6. Paradox
+- [Best TestGorilla alternatives](https://bestrecruitmenttools.com/best-for/testgorilla-alternatives/): 1. Criteria, 2. Adaface, 3. Vervoe, 4. Harver, 5. CodeSignal, 6. Talview
 
 ## Comparisons
 
