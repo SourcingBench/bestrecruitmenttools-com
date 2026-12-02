@@ -5571,5 +5571,129 @@
     "a": "It is good practice everywhere and a legal requirement in some places, including rules in Illinois and New York City. Explain how AI is used, get consent where required, offer an alternative, and have counsel review your notice."
    }
   ]
+ },
+ {
+  "slug": "testgorilla-alternatives",
+  "updated": "2026-12-02",
+  "title": "Best TestGorilla alternatives",
+  "short": "TestGorilla alternatives",
+  "seoTitle": "TestGorilla Alternatives (2026): 6 Assessment Tools Ranked",
+  "h1": "TestGorilla alternatives: 6 skills testing, coding and proctoring platforms ranked on pricing model, science and fit",
+  "description": "Compare 6 TestGorilla alternatives for 2026: Criteria, Adaface, Vervoe, Harver, CodeSignal and Talview, with prices, credit models and fit by role.",
+  "intro": "Criteria is our first choice for most teams leaving TestGorilla. It keeps a broad multi-test library, adds validated cognitive and personality science plus video interviewing, and states that every hiring decision stays with a person. That matters because TestGorilla has shifted shape. Its homepage now calls it a proof-first AI recruiting platform that searches 900M+ candidate profiles. <a href='https://www.testgorilla.com/pricing/' target='_blank' rel='noopener'>TestGorilla's pricing page</a>, read on December 2, 2026, splits the product in two. Gorilla Sourcing has a Free tier, Core at $74/month per seat and Plus at $134/month per seat, both billed annually. Gorilla Assessments has a Free tier with 10 credits a month, Core from $215/month and Plus from $520/month per account, billed annually. Annual billing saves 25%. To be fair, the free tier is useful: it includes five essential tests with unlimited use. The published prices are clear, and the platform is SOC 2 Type II compliant. Teams still look elsewhere for three main reasons. Premium tests consume credits per candidate, and AI interviews and job simulations cost 2 credits each. ATS and API integrations, ID verification and custom coding challenges sit only on Plus. And some buyers want deeper psychometrics, coding or proctoring than a generalist library offers. Our <a href='/reviews/testgorilla/'>TestGorilla review</a> covers the product itself. Below are six alternatives, each strongest at a different job.",
+  "ranked": [
+   {
+    "slug": "criteria",
+    "why": "Criteria is the pick for teams that want TestGorilla's breadth with more science behind each score. <a href='https://www.criteriacorp.com/' target='_blank' rel='noopener'>Criteria's site</a> lists cognitive aptitude, personality, emotional intelligence, risk, skills and game-based tests. It adds AI proctoring, async and real-time video interviewing, an AI Interview Agent and an AI Scoring add-on. The company cites 20+ years of talent science, 80M+ assessments completed and 4,000+ organizations. It also reports certification to ISO 42001, the international standard for AI management systems. Its stated position is that every talent decision remains human-led, which gives you a clear answer when legal asks how AI touches scoring. A free trial is offered, but pricing is not in our sources. Setup details are in our <a href='/reviews/criteria/'>Criteria review</a>.",
+    "ai": "Proctors tests and scores interview answers",
+    "human": "Makes every final hiring decision"
+   },
+   {
+    "slug": "adaface",
+    "why": "Adaface is the budget option, and you can work out what it will cost without a sales call. <a href='https://www.adaface.com/pricing' target='_blank' rel='noopener'>Adaface's pricing page</a> starts with Individual at $180/year for 12 credits. Starter is $500/year for 50 credits, Pro $900/year for 100, Scale $3,000/year for 500 and Growth $5,500/year for 1,000. Enterprise is $20,000/year for 5,000 credits, and staffing firms can buy an Unlimited plan at $50,000/year. A ready-to-use test costs 5 credits once and a custom test costs 10. Each candidate invite costs 1 credit, which is refunded if the candidate never takes the test. Every plan draws on a library of 500+ tests covering programming, IT, cognitive ability, personality, languages, typing and finance. Credits expire one year after purchase.",
+    "ai": "Delivers and proctors skills tests at scale",
+    "human": "Chooses tests and sets pass thresholds"
+   },
+   {
+    "slug": "vervoe",
+    "why": "Vervoe suits employers who want candidates to perform a sample of the real job instead of answering multiple choice. <a href='https://vervoe.com/pricing/' target='_blank' rel='noopener'>Vervoe's pricing page</a> covers skills assessments, job simulations, cognitive assessments, an AI Assessment Builder, and ML grading and ranking. It also offers chat and voice screening, plus interview scheduling with interviewer prep. The enterprise feature list includes SSO, regional data storage, an uptime SLA, advanced generative AI detection, and explainable, auditable AI grading. Featured customer Bank of Queensland moved customer-facing roles to skills-based hiring and lifted offer conversion from 40% to 95%. Pricing is by request, so expect a sales conversation and a contract built for enterprise buyers rather than a self-serve card checkout.",
+    "ai": "Builds assessments, grades and ranks responses",
+    "human": "Checks rankings and runs final interviews"
+   },
+   {
+    "slug": "harver",
+    "why": "Harver fits high-volume employers that have outgrown a self-serve test library. <a href='https://harver.com/' target='_blank' rel='noopener'>Harver's site</a> lists Harver for Volume Hiring, Harver Assessments, Harver for Video Interview, pymetrics game-based assessments and Checkster reference checking. These now come alongside Symphony Talent for employer brand and recruitment marketing. Harver claims 35+ years of assessment science, 100M+ candidates processed, and SOC 2 and ISO 27001 certification. It says its AI is independently audited for accuracy and bias and built for the EU AI Act and NYC Local Law 144. Automated reference checks and fraud flags aim to catch fake candidates before an offer goes out. Featured industries include BPO and contact centers, retail and healthcare. No price is listed in our sources.",
+    "ai": "Scores applicant match and flags likely fraud",
+    "human": "Approves job models and extends offers"
+   },
+   {
+    "slug": "codesignal",
+    "why": "CodeSignal is the step up for teams that used TestGorilla for coding challenges and now need more technical depth. <a href='https://codesignal.com/pricing/' target='_blank' rel='noopener'>CodeSignal's pricing page</a> lists Build at $79/month billed annually with 60 annual credits, or $99/month billed monthly with 5 monthly credits. Build includes Universal and Core Tech Assessments, Agentic Assessments with Claude and Codex, and product, design and engineering AI Interviewers. It also covers 2,000 questions, plus AI proctoring and ID verification. Grow costs $479/month billed annually for 420 credits and adds go-to-market assessments, sales and marketing AI Interviewers and basic ATS integrations. Pro is custom. ID verification on the entry plan stands out, since TestGorilla keeps it on Plus. See also our <a href='/best-for/hackerrank-alternatives/'>HackerRank alternatives</a> guide.",
+    "ai": "Runs AI interviews and proctors coding tests",
+    "human": "Calibrates questions and leads live tech rounds"
+   },
+   {
+    "slug": "talview",
+    "why": "Talview belongs here if your concern with TestGorilla is whether results can be trusted, not what the tests contain. <a href='https://www.talview.com/en/' target='_blank' rel='noopener'>Talview's site</a> pairs Alvy, an agentic AI proctor, with Ivy, an AI interviewer. It adds ID verification, a secure browser, live remote proctoring, Verity Identity and candidate fraud detection. An illustrative session on the site shows flags for a detected deepfake, a second device and assisted answering, each logged in a timestamped, exportable audit trail. Talview can also run inside an existing LMS, ATS or assessment platform, including Moodle and Canvas. That means some teams keep their test content and add Talview as the security layer. Alvy won a 2026 Innovation in Test Security Award. Compare it with our <a href='/best-for/candidate-fraud-detection-tools/'>candidate fraud detection tools</a>.",
+    "ai": "Verifies identity and flags suspicious behavior",
+    "human": "Reviews flags and decides each case"
+   }
+  ],
+  "sections": [
+   {
+    "h": "Who should stay on TestGorilla",
+    "p": [
+     "Plenty of teams are well served where they are. If your hiring is light and mostly non-technical, the Free Assessments tier covers a lot. It includes 10 credits a month, unlimited use of Problem Solving, Communication, Time Management, Big 5 (OCEAN) and Motivation tests, resume scoring and qualifying questions. Core adds the full library of 350+ tests and a shared credit pool for smaller companies. Few vendors on this list publish an entry point that low.",
+     "The new sourcing product is the other reason to stay. If you want to search a large candidate pool and test the people you find in one place, TestGorilla now sells exactly that. Sourcing Core includes 500 invites per seat per month, and the two products can be combined on annual billing. Replacing that pairing would take two vendors. For a wider field of test vendors, see our <a href='/best-for/pre-employment-testing-tools/'>pre-employment testing tools</a> guide."
+    ],
+    "list": [
+     "Stay if the free tier or Core covers your volume and you rarely need ATS sync.",
+     "Stay if you plan to use Gorilla Sourcing and Gorilla Assessments together.",
+     "Consider leaving if you pay for Plus mainly to get ID verification, which CodeSignal includes on Build.",
+     "Consider leaving if hiring managers question how predictive generic skills tests are for your roles."
+    ]
+   },
+   {
+    "h": "Credits, seats and quotes: how the pricing models compare",
+    "p": [
+     "Credit systems differ more than headline prices suggest. TestGorilla charges 1 credit per candidate for premium tests and 2 for AI interviews or job simulations. Adaface charges once per test (5 or 10 credits) and then 1 credit per invite. CodeSignal sells annual or monthly credit pools. The table below uses only the sources linked in this article, read on December 2, 2026.",
+     "<table><thead><tr><th>Tool</th><th>Published price?</th><th>Entry figure</th><th>Model</th></tr></thead><tbody><tr><td>TestGorilla</td><td>Yes</td><td>Free, then Core from $215/month billed annually</td><td>Credits per candidate, per account</td></tr><tr><td>Criteria</td><td>Not in our sources</td><td>Free trial offered</td><td>Contact vendor</td></tr><tr><td>Adaface</td><td>Yes</td><td>$180/year for 12 credits</td><td>Credits per test and per invite, expire after 1 year</td></tr><tr><td>Vervoe</td><td>No</td><td>Request pricing</td><td>Enterprise quote</td></tr><tr><td>Harver</td><td>Not in our sources</td><td>Request a demo</td><td>Contact vendor</td></tr><tr><td>CodeSignal</td><td>Yes</td><td>$79/month billed annually</td><td>Annual or monthly credits</td></tr><tr><td>Talview</td><td>Not in our sources</td><td>Free trial offered</td><td>Contact vendor</td></tr></tbody></table>"
+    ],
+    "list": [
+     "Lowest published entry: Adaface Individual at $180/year.",
+     "Cheapest technical plan with ID verification: CodeSignal Build at $79/month billed annually.",
+     "Watch expiry: Adaface credits lapse one year after purchase, while TestGorilla free credits refresh monthly."
+    ]
+   },
+   {
+    "h": "Match the alternative to the hiring problem",
+    "p": [
+     "Start with the reason you are leaving, not with feature counts. A generalist library replaced by another generalist library rarely changes outcomes. Each tool above solves a different problem, and the list below maps the common ones. If recorded or AI-led interviews matter more to you than tests, our <a href='/best-for/hirevue-alternatives/'>HireVue alternatives</a> roundup compares video platforms in more depth."
+    ],
+    "list": [
+     "Need defensible cognitive and personality science: Criteria.",
+     "Need the lowest predictable cost for occasional hiring: Adaface.",
+     "Need realistic job simulations for customer-facing or graduate roles: Vervoe.",
+     "Need hourly or contact center volume with reference checks: Harver.",
+     "Need serious engineering assessments and AI interviewers: CodeSignal.",
+     "Need identity verification and proctoring evidence: Talview."
+    ]
+   },
+   {
+    "h": "Switching checklist before your TestGorilla renewal",
+    "p": [
+     "Plan the move around your billing date. Annual plans save 25% on TestGorilla, so leaving mid-term usually means paying for both tools for a while. Export candidate results and any custom questions first, and pilot the new tool on one open role before you change every job."
+    ],
+    "list": [
+     "Export candidate scores, reports and custom questions, and note which tests each role used.",
+     "Map each TestGorilla test to its closest equivalent in the new library, and flag any gaps.",
+     "Run one pilot requisition and confirm results sync to your ATS before you switch every role.",
+     "Update candidate notices if the new tool uses AI scoring or proctoring, and have counsel review the wording.",
+     "Remove old assessment links from job posts and email templates."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much does TestGorilla cost in 2026?",
+    "a": "Gorilla Assessments has a Free tier with 10 credits a month, Core from $215/month and Plus from $520/month per account, billed annually. Gorilla Sourcing is priced per seat: Core at $74/month and Plus at $134/month, billed annually."
+   },
+   {
+    "q": "What is the cheapest TestGorilla alternative?",
+    "a": "Adaface has the lowest published entry price here: $180/year for 12 credits. Its Starter plan is $500/year for 50 credits. Credits expire one year after purchase."
+   },
+   {
+    "q": "Which alternative is best for coding assessments?",
+    "a": "CodeSignal. Its Build plan, at $79/month billed annually, includes technical assessments, agentic assessments with Claude and Codex, engineering AI Interviewers, AI proctoring and ID verification."
+   },
+   {
+    "q": "Which TestGorilla alternative is best for preventing cheating?",
+    "a": "Talview focuses on this. It combines an AI proctor, ID verification, a secure browser and candidate fraud detection, and it can be embedded in an existing ATS or assessment platform. Vervoe and CodeSignal also list cheating and fraud prevention features."
+   },
+   {
+    "q": "Does TestGorilla include ATS integrations on every plan?",
+    "a": "No. TestGorilla's pricing page lists ATS and API integrations on the Plus Assessments plan only. CodeSignal includes basic ATS integrations from its Grow plan."
+   }
+  ]
  }
 ]

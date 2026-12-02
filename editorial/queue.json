@@ -545,7 +545,9 @@
    "keyword": "testgorilla alternatives",
    "volume": 40,
    "noon_target": null,
-   "status": "queued"
+   "status": "published",
+   "slug": "testgorilla-alternatives",
+   "date": "2026-12-02"
   },
   {
    "id": "brt-058",
