@@ -5695,5 +5695,116 @@
     "a": "No. TestGorilla's pricing page lists ATS and API integrations on the Plus Assessments plan only. CodeSignal includes basic ATS integrations from its Grow plan."
    }
   ]
+ },
+ {
+  "slug": "paylocity-alternatives",
+  "updated": "2026-12-02",
+  "title": "Best Paylocity alternatives",
+  "short": "Paylocity alternatives",
+  "seoTitle": "Paylocity Alternatives (2026): 7 Payroll and HCM Picks",
+  "h1": "7 Paylocity alternatives compared: published prices vs quotes, by company size",
+  "description": "Compare 7 Paylocity alternatives: Rippling, Paycom, Paycor, Gusto, Justworks, BambooHR and Dayforce, with published prices vs quotes, matched to company size.",
+  "intro": "<p>If you run a 20 to 1,000 person US company and want Paylocity's all-in-one scope with a published starting rate, price <a href='/reviews/rippling/'>Rippling</a> first. Paylocity itself has grown well past payroll. Its <a href='https://www.sec.gov/Archives/edgar/data/1591698/000159169826000066/pcty-20260804xex991.htm' target='_blank' rel='noopener'>fiscal 2026 results release</a> calls the company \"a leading cloud-based provider of HCM, finance and IT software solutions.\" It reports total revenue of $1.771 billion, up 11.0%, and recurring and other revenue of $1.651 billion, up 12.2%. The CEO cites a roughly 7% increase in the client base. During the year Paylocity made four moves:</p><ul><li>launched Ignite AI</li><li>acquired Grayscale for recruiting automation</li><li>announced Paylocity Retirement</li><li>launched Elevate Solutions, which pairs the platform with dedicated payroll and HR teams</li></ul><p>Its fiscal 2027 guidance is $1.880 to $1.895 billion in total revenue.</p><p>What Paylocity does not show is a price. Its <a href='https://www.paylocity.com/' target='_blank' rel='noopener'>homepage</a> splits buyers into Small Business (1 to 99 employees), Midsize (100 to 499) and Enterprise (500+). Its <a href='https://www.paylocity.com/who-we-serve/company-size/small/payroll/' target='_blank' rel='noopener'>small business payroll page</a> lists an Express tier, notes that organizations with 1 to 50 employees are eligible for Small Business Grow tiers, and offers one month of free payroll plus complimentary W-2s for a limited time. It gives no dollar figures. Below we rank seven alternatives and separate the ones that publish prices from the ones that quote. If Paychex is also on your list, see our <a href='/best-for/paychex-alternatives/'>Paychex alternatives</a>.</p>",
+  "ranked": [
+   {
+    "slug": "rippling",
+    "why": "<a href='/reviews/rippling/'>Rippling</a> ranks first because it is the broad platform here that puts a starting figure on its page. The <a href='https://www.rippling.com/pricing' target='_blank' rel='noopener'>Rippling pricing page</a> says plans \"start at $8 per employee per month, with a monthly base fee,\" and that the total depends on which products and services you choose. That lets you sanity-check a Paylocity quote before you sit through a demo. The final number still comes through a quote form, so price the exact modules you would replace, not the starting rate.",
+    "ai": "Payroll runs and HR records across the modules you buy",
+    "human": "Which products to bundle and whether the quoted total beats Paylocity"
+   },
+   {
+    "slug": "paycom",
+    "why": "<a href='/reviews/paycom/'>Paycom</a> is the closest match to Paylocity's quote-led, single-platform model. Its <a href='https://www.paycom.com/pricing/' target='_blank' rel='noopener'>pricing page</a> leads with \"One price for your entire workforce.\" It describes one database and one software and asks you to request a meeting for a customized quote. No dollar amounts are shown. The distinctive product is Beti, employee-driven payroll where employees review and approve their own paychecks. Everyday daily pay and the Vault payroll card cover pay access. Choose it if you want employees catching their own errors.",
+    "ai": "Employee paycheck review through Beti, daily pay, payroll cards",
+    "human": "Resolving the issues employees flag and negotiating the single price"
+   },
+   {
+    "slug": "paycor",
+    "why": "Paycor is now part of Paychex. Its <a href='https://www.paycor.com/company/news-press/paychex-completes-acquisition-of-paycor/' target='_blank' rel='noopener'>press page</a> says Paychex completed the acquisition on April 14, 2025, all-cash at $22.50 per share, about $4.1 billion in enterprise value. Paycor's /pricing/ address now redirects to its <a href='https://www.paycor.com/who-we-serve/1-49/' target='_blank' rel='noopener'>1 to 49 employee page</a>. That page offers plans and pricing through sales and a guided tour, with no prices shown. A separate 50 to 1,000 employee segment maps closely to Paylocity's midsize buyers. The page also notes help with the WOTC, a federal tax credit of up to $9,600 per eligible new hire.",
+    "ai": "Payroll and HR by segment, plus WOTC credit help",
+    "human": "Whether a Paychex-owned vendor fits your plans, and the quoted price"
+   },
+   {
+    "slug": "gusto",
+    "why": "<a href='/reviews/gusto/'>Gusto</a> publishes its full price ladder on its <a href='https://gusto.com/product/pricing' target='_blank' rel='noopener'>pricing page</a>:<ul><li><strong>Simple:</strong> $49/mo plus $6/mo per person, for basic payroll in one state</li><li><strong>Plus:</strong> $80/mo plus $12/mo per person, adding time tracking, scheduling, multi-state payroll and next day pay</li><li><strong>Premium:</strong> $180/mo plus $22/mo per person, adding a named advisor, HR guidance and compliance</li></ul>Payrolls are unlimited, setup is free and there are no contracts. At list price, a 40-person multi-state team on Plus would pay $560 a month.",
+    "ai": "Unlimited payroll runs, multi-state payroll and time tracking on Plus",
+    "human": "Which tier fits, and when to use the named advisor"
+   },
+   {
+    "slug": "justworks",
+    "why": "Justworks suits companies that want a PEO rather than software alone. Its <a href='https://www.justworks.com/pricing' target='_blank' rel='noopener'>pricing page</a> lists these plans:<ul><li><strong>Payroll:</strong> $8/month per employee plus a $50/month base fee</li><li><strong>PEO Basic:</strong> $79/month per employee</li><li><strong>PEO Plus:</strong> $124/month per employee, with medical, dental and vision and no base fee</li><li><strong>Global EOR:</strong> $599/month per employee</li><li><strong>Time tracking:</strong> $8/month per employee</li></ul>For hires outside the US, compare it with our <a href='/best-for/employer-of-record-services/'>employer of record guide</a>.",
+    "ai": "Payroll, PEO benefits and global EOR employment",
+    "human": "PEO or payroll only, and which hires go through EOR"
+   },
+   {
+    "slug": "bamboohr",
+    "why": "<a href='/reviews/bamboohr/'>BambooHR</a> fits when the employee record matters more than payroll breadth. Its <a href='https://www.bamboohr.com/pricing/' target='_blank' rel='noopener'>pricing page</a> shows Core $10, Pro $17 and Elite $25 per employee per month, with an asterisk. Its FAQ text says pricing starts at $10.25 Core and $17.50 Pro per employee per month for companies over 25 employees. Teams of 25 or fewer pay a flat $250, $425 or $650 a month. Volume discounts apply automatically, and the Ask BambooHR AI assistant answers questions. Budget from the FAQ figures, not the headline.",
+    "ai": "Employee records and answers through Ask BambooHR",
+    "human": "Which tier to buy and how it connects to payroll"
+   },
+   {
+    "slug": "dayforce",
+    "why": "Dayforce makes sense if you sit near the top of the 1,000 employee range and expect to pass it. Its <a href='https://www.dayforce.com/' target='_blank' rel='noopener'>homepage</a> says it was named a Leader in the 2026 Gartner Magic Quadrant for HCM Suites for 1,000+ Employee Enterprises, seven years in a row. The homepage also describes the Dayforce Agentic HCM Platform. It shows no prices, so expect a quote process similar to Paylocity's Enterprise (500+) segment. Shortlist it against Paycom if you want enterprise scope.",
+    "ai": "HCM suite tasks through its Agentic HCM Platform",
+    "human": "Whether enterprise scope justifies the cost and rollout effort"
+   }
+  ],
+  "aiTableTitle": "What each alternative automates vs what you decide",
+  "sections": [
+   {
+    "h": "Published prices vs quote-only",
+    "p": [
+     "Three of the seven publish full price lists. Rippling publishes a starting rate. The rest, like Paylocity, route you to sales. The figures below come from each vendor's own page as read on December 2, 2026.",
+     "<table><thead><tr><th>Tool</th><th>Pricing shown</th></tr></thead><tbody><tr><td>Paylocity</td><td>Quote only, no dollar prices</td></tr><tr><td>Rippling</td><td>From $8 per employee per month plus a base fee, total by quote</td></tr><tr><td>Paycom</td><td>Customized quote, \"one price\"</td></tr><tr><td>Paycor</td><td>Plans and pricing via sales</td></tr><tr><td>Gusto</td><td>Published, from $49/mo plus $6/mo per person</td></tr><tr><td>Justworks</td><td>Published, from $8/month per employee plus $50/month</td></tr><tr><td>BambooHR</td><td>Published, from $10.25 per employee per month (over 25 employees)</td></tr><tr><td>Dayforce</td><td>No prices on homepage</td></tr></tbody></table>",
+     "ADP Workforce Now is not ranked here, but its <a href='https://www.adp.com/what-we-offer/products/adp-workforce-now.aspx' target='_blank' rel='noopener'>product page</a> pitches \"unified HR and payroll for midsized businesses\" and uses a Get Pricing button with no prices shown. Treat it like Paycom and Paycor: get a written quote."
+    ]
+   },
+   {
+    "h": "Match the tool to your headcount",
+    "p": [
+     "Paylocity's own segments (1 to 99, 100 to 499, 500+) are a useful frame for comparing these vendors."
+    ],
+    "list": [
+     "20 to 50 employees: Gusto, Justworks or BambooHR's flat plans",
+     "50 to 500 employees: Rippling, Paycor or Paycom",
+     "500 to 1,000 and growing: Paycom or Dayforce",
+     "Hiring abroad: Justworks Global EOR, or see our Deel alternatives page"
+    ]
+   },
+   {
+    "h": "What to check before you switch",
+    "p": [
+     "Paylocity's fiscal 2026 additions, Elevate Solutions and Paylocity Retirement, may already be part of your contract. List what you actually use before you compare quotes. Smaller teams can also read our <a href='/best-for/hr-software-for-small-business/'>small business HR software guide</a>, and teams with contractors overseas should see our <a href='/best-for/deel-alternatives/'>Deel alternatives</a>."
+    ],
+    "list": [
+     "Which modules you use today",
+     "Retirement and benefits tied to Paylocity",
+     "Contract end date and notice terms",
+     "Year-end W-2 timing"
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does Paylocity publish prices?",
+    "a": "No. Its small business payroll page lists tiers and a limited-time offer of one month free payroll plus complimentary W-2s, but no dollar prices."
+   },
+   {
+    "q": "Which Paylocity alternative is cheapest for a small team?",
+    "a": "On published list prices, Gusto Simple starts at $49/mo plus $6/mo per person for one-state payroll. Justworks Payroll is $8/month per employee plus a $50/month base fee."
+   },
+   {
+    "q": "Is Paycor still independent of Paychex?",
+    "a": "No. Paycor's press page says Paychex completed its acquisition of Paycor on April 14, 2025."
+   },
+   {
+    "q": "Which alternative is closest to Paylocity for midsize firms?",
+    "a": "Paycom and Paycor both use quote-based, all-in-one models. Paycor has a 50 to 1,000 employee segment, and Paycom sells one price for the entire workforce."
+   },
+   {
+    "q": "What does BambooHR cost for a 20 person company?",
+    "a": "BambooHR says companies with 25 or fewer employees pay a flat $250/mo for Core, $425/mo for Pro or $650/mo for Elite."
+   }
+  ]
  }
 ]

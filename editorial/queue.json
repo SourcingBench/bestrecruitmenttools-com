@@ -555,7 +555,9 @@
    "keyword": "paylocity alternatives",
    "volume": 40,
    "noon_target": null,
-   "status": "queued"
+   "status": "published",
+   "slug": "paylocity-alternatives",
+   "date": "2026-12-02"
   }
  ]
 }
