@@ -5806,5 +5806,92 @@
     "a": "BambooHR says companies with 25 or fewer employees pay a flat $250/mo for Core, $425/mo for Pro or $650/mo for Elite."
    }
   ]
+ },
+ {
+  "slug": "otter-ai-alternatives",
+  "updated": "2026-12-03",
+  "title": "Best Otter.ai alternatives for recruiting teams",
+  "short": "Otter.ai alternatives",
+  "seoTitle": "Otter.ai Alternatives (2026): 5 Picks for Recruiters",
+  "h1": "5 Otter.ai alternatives for recording interviews: free plans, seat prices and fit",
+  "description": "Compare 5 Otter.ai alternatives for recruiters: Fathom, Fireflies, Metaview, Granola and Read AI, with free plans, per-user prices and interview-specific tips.",
+  "intro": "<p>Otter's <a href='https://otter.ai/pricing' target='_blank' rel='noopener'>pricing page</a>, read on December 3, 2026, lists four plans:</p><ul><li><strong>Basic:</strong> free, with 300 monthly transcription minutes and only 3 lifetime file imports</li><li><strong>Pro:</strong> $16.99 per user per month on monthly billing, or $8.49 on annual during a Cyber Monday 50% off offer, with 1,200 in-app recording minutes</li><li><strong>Business:</strong> $30 per user per month, shown at $24 with 20% off for 3 months</li><li><strong>Enterprise:</strong> custom pricing</li></ul><p>Recruiters tend to look elsewhere for three reasons: a heavy interview week burns through minute caps, the notes need to feed a scorecard rather than a sales CRM, or a hiring manager wants capture without a bot in the room. The five picks below are ordered by fit for interview work. See <a href='/how-we-rank/'>how we rank</a>.</p>",
+  "ranked": [
+   {
+    "slug": "fathom",
+    "why": "<a href='/reviews/fathom/'>Fathom</a> ranks first because it pairs a free plan with AI scorecards in a paid tier. Its <a href='https://www.fathom.ai/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 3, 2026, advertises plans from $15/mo. Business is $25 per user per month, shown against $34, with a 2 user minimum. It adds coaching metrics, AI scorecards and CRM field sync. Enterprise is $35 per user per month and annual only. Recordings and transcription are unlimited, and bot-free capture is in beta for Mac. Fathom says it is now part of Superhuman, so raise roadmap questions in your demo.",
+    "ai": "Records, transcribes and summarizes interviews, and produces AI scorecards on Business.",
+    "human": "Whether the scorecard matches your interview rubric and who advances."
+   },
+   {
+    "slug": "fireflies",
+    "why": "<a href='/reviews/fireflies/'>Fireflies</a> is the closest like-for-like swap for Otter. Its <a href='https://fireflies.ai/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 3, 2026, lists these plans:<ul><li><strong>Free:</strong> unlimited transcription (asterisked), limited AI summaries and 400 minutes of storage per team</li><li><strong>Pro:</strong> $10 per seat per month billed annually ($18 monthly), with 8,000 minutes of storage per seat</li><li><strong>Business:</strong> $19 billed annually ($29 monthly), with unlimited storage and conversation intelligence</li><li><strong>Enterprise:</strong> $39, annual only, adding SSO, SCIM, custom data retention and a transcript plus summary only mode</li></ul>The Enterprise retention options are worth a look if your policy limits stored recordings.",
+    "ai": "Transcribes calls in 100+ languages and writes summaries and action items.",
+    "human": "Which candidate signals in the summary actually matter for the decision."
+   },
+   {
+    "slug": "metaview",
+    "why": "<a href='/reviews/metaview/'>Metaview</a> is the only pick here built for recruiting. Its <a href='https://www.metaview.ai/' target='_blank' rel='noopener'>homepage</a> describes AI agents that handle busywork across sourcing, screening, scheduling and interviews, with Notes and Reports among its modules. The <a href='https://www.metaview.ai/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 3, 2026, says \"Pick what you need. Pay for what you use.\" It has a Notetaker tab, but the visible prices are for Sourcing: Free at $0, Pro at a $60 introductory rate for the first 12 months (then $100), and Max at $300 per user per month. Get a Notetaker quote before comparing it with Otter.",
+    "ai": "Runs agents for sourcing, screening, scheduling and interview notes.",
+    "human": "Who gets hired, and whether the agents' output fits the role brief."
+   },
+   {
+    "slug": "granola",
+    "why": "<a href='/reviews/granola/'>Granola</a> suits recruiters who want notes without a bot joining the call. Its <a href='https://www.granola.ai/' target='_blank' rel='noopener'>homepage</a> says it uses your computer audio, works with Zoom, Google Meet, Teams and other meeting apps, and is private by default. The <a href='https://www.granola.ai/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 3, 2026, lists three plans:<ul><li><strong>Basic:</strong> $0, with limited meeting history</li><li><strong>Business:</strong> $14 per user per month, with unlimited notes and integrations such as HubSpot, Salesforce, Attio and Zapier</li><li><strong>Enterprise:</strong> $35 per user per month, with SSO, org-wide auto-deletion and an org-wide notification that Granola is in use</li></ul>",
+    "ai": "Turns computer audio into enhanced meeting notes without a meeting bot.",
+    "human": "How and when to tell candidates that notes are being taken."
+   },
+   {
+    "slug": "read-ai",
+    "why": "<a href='/reviews/read-ai/'>Read AI</a> fits teams that want meeting notes plus summaries of email and messaging. Its <a href='https://www.read.ai/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 3, 2026, lists these plans:<ul><li><strong>Free:</strong> 5 meeting transcripts per month, unlimited enterprise search and a personalized meeting coach</li><li><strong>Pro:</strong> $19.75 per user per month, with annual billing marked 25% off</li><li><strong>Enterprise:</strong> $29.75, or $22.50 on annual, adding audio and video playback plus video highlights</li><li><strong>Enterprise+:</strong> requires 5+ licenses and adds HIPAA compliance, SAML, SCIM and custom data retention</li></ul>Paid plans include unlimited meeting reports and storage.",
+    "ai": "Summarizes meetings and searches across meetings, email and messages.",
+    "human": "Which summaries reach the hiring manager and what gets acted on."
+   }
+  ],
+  "aiTableTitle": "What each tool automates vs what recruiters decide",
+  "sections": [
+   {
+    "h": "Free plans and cheapest paid seats, side by side",
+    "p": [
+     "Every tool below has a $0 entry point, but the limits differ. Some cap meeting count and others cap storage or history. Prices were read on each vendor's pricing page on December 3, 2026. Promotional rates are labeled because they may not last.",
+     "<table><thead><tr><th>Tool</th><th>Free plan</th><th>Cheapest paid per-user price</th></tr></thead><tbody><tr><td><a href='/reviews/otter/'>Otter</a></td><td>Basic: 300 monthly transcription minutes, 3 lifetime imports</td><td>Pro: $16.99/month monthly, $8.49 on annual (Cyber Monday 50% off)</td></tr><tr><td>Fathom</td><td>Free plan</td><td>Plans from $15/mo. Business is $25 per user, 2 user minimum.</td></tr><tr><td><a href='/reviews/fireflies/'>Fireflies</a></td><td>Free forever, 400 mins of storage per team</td><td>Pro: $10 per seat billed annually, $18 monthly</td></tr><tr><td><a href='/reviews/metaview/'>Metaview</a></td><td>Free Sourcing plan at $0</td><td>Notetaker price not shown. Sourcing Pro is $60 introductory, then $100.</td></tr><tr><td>Granola</td><td>Basic: $0, limited meeting history</td><td>Business: $14 per user per month</td></tr><tr><td>Read AI</td><td>Free: 5 meeting transcripts per month</td><td>Pro: $19.75 per user per month, annual marked 25% off</td></tr></tbody></table>",
+     "On list prices, Fireflies Pro on annual billing is the cheapest seat in the table. Granola Business is the cheapest seat that does not depend on annual billing. Run a real interview week on the free tier before you buy, because the binding limit is usually minutes or meeting count, not features."
+    ]
+   },
+   {
+    "h": "What interview recording needs that sales notetakers skip",
+    "p": [
+     "<strong>Scorecards.</strong> Fathom lists coaching metrics and AI scorecards on its Business tier, but its site frames them around sales coaching. Test whether you can point them at your interview rubric before you commit. Metaview positions its agents around screening and interviews, so it starts closer to a hiring workflow.",
+     "<strong>ATS sync.</strong> None of the general notetaker pricing pages reviewed here names an applicant tracking system. The integrations they show are CRMs and work tools:<ul><li><strong>Fathom:</strong> HubSpot and Salesforce</li><li><strong>Granola:</strong> Salesforce, Attio, HubSpot, Pipedrive, Notion and Zapier</li><li><strong>Read AI:</strong> HubSpot and Salesforce</li><li><strong>Otter:</strong> Salesforce, HubSpot and Zapier</li></ul>If notes must land on the candidate record, test a Zapier route end to end, or ask Metaview directly which ATS connections it supports.",
+     "<strong>Candidate consent.</strong> Bot-free capture (Granola by default, Fathom in Mac beta) means the candidate sees no notetaker in the participant list. That shifts disclosure onto the recruiter. Say it in the invite, repeat it at the start of the call, and log the answer. Granola's Enterprise org-wide notification tells your own team the tool is in use, not the candidate. Fireflies' FAQ even asks whether it can record without people knowing, which shows how common the worry is. Recording consent rules vary by location, so confirm yours with counsel.",
+     "<strong>Retention.</strong> Interview recordings are sensitive. Look for these controls if you need to limit how long recordings are kept:<ul><li><strong>Fireflies Enterprise:</strong> custom data retention and a transcript plus summary only mode</li><li><strong>Read AI Enterprise+:</strong> custom data retention</li><li><strong>Granola Enterprise:</strong> org-wide auto-deletion periods</li><li><strong>Fathom Team:</strong> HIPAA compliance with a standard BAA</li></ul>For a wider shortlist, see our <a href='/best-for/interview-note-takers/'>interview note-takers guide</a>."
+    ]
+   },
+   {
+    "h": "When staying with Otter makes sense",
+    "p": [
+     "Switching costs time, so staying put can be the right call. If your team already lives in Otter's iOS and Android apps, Business covers unlimited meetings and recordings, up to 4 hours per meeting. Business is shown at $24 per user per month for the first 3 months. The Cyber Monday offer on Otter's page, read December 3, 2026, also takes 50% off Pro annual or Business annual.",
+     "If the only pain is minute caps, upgrading inside Otter is usually simpler than migrating transcripts and retraining hiring managers. Compare the details in our <a href='/reviews/otter/'>Otter review</a>."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the cheapest Otter alternative for a single recruiter?",
+    "a": "On pricing pages read December 3, 2026, Fireflies Pro is $10 per seat per month billed annually ($18 monthly). Granola Business is $14 per user per month. Both also offer free plans, so you can test them first."
+   },
+   {
+    "q": "Which Otter alternatives work without a bot joining the interview?",
+    "a": "Granola uses your computer audio, so no bot joins the meeting. Fathom offers bot-free capture as a beta feature for Mac. In both cases, tell the candidate yourself that notes are being taken."
+   },
+   {
+    "q": "Is there an Otter alternative built specifically for recruiting?",
+    "a": "Metaview describes itself as an agentic recruiting platform, with agents for sourcing, screening, scheduling and interview notes. Its public pricing shows Sourcing plans only, so request Notetaker pricing. If you are replacing video screening tools too, see our <a href='/best-for/hirevue-alternatives/'>HireVue alternatives</a>."
+   },
+   {
+    "q": "Do I need candidate consent to record an interview?",
+    "a": "Treat consent as required. Disclose the recording in the invite and at the start of the call, and keep a record of the answer. Rules differ by location, so check local requirements with your legal team."
+   }
+  ]
  }
 ]

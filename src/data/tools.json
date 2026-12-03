@@ -769,7 +769,8 @@
    "startups",
    "tech-hiring",
    "ai-recruitment-tools",
-   "ai-interview-tools"
+   "ai-interview-tools",
+   "otter-ai-alternatives"
   ],
   "verdict": "Metaview is the lightest-weight interview note-taker in the category: it joins calls, writes notes in your scorecard's format and syncs them to the ATS, with pricing accessible to startups.",
   "standout": "Quality of AI notes and the speed of setup",
@@ -1611,7 +1612,8 @@
     "trial": "Free forever plan",
     "useCases": [
       "interview-note-takers",
-      "remote-hiring"
+      "remote-hiring",
+      "otter-ai-alternatives"
     ],
     "verdict": "Fireflies is the broadest general notetaker for multilingual interviews, with transcription in more than 100 languages and inexpensive seats, though recruiting teams will need to build their own templates and ATS handoff.",
     "standout": "Transcription in 100+ languages across Zoom, Google Meet and Teams",
@@ -5664,6 +5666,108 @@
   "alternatives": [
    "spark-hire",
    "vidcruiter"
+  ]
+ },
+ {
+  "slug": "fathom",
+  "name": "Fathom",
+  "website": "https://www.fathom.ai",
+  "category": "AI meeting notes",
+  "rating": 4.3,
+  "priceTier": "$",
+  "startingPrice": 0,
+  "bestFor": "Recruiters who want unlimited free recordings now and AI scorecards as the team grows",
+  "teamSize": "1 to 1,000 employees",
+  "trial": "Free plan",
+  "useCases": [
+   "interview-note-takers",
+   "otter-ai-alternatives"
+  ],
+  "verdict": "A strong free starting point for recruiters who want unlimited recordings now and AI scorecards later.",
+  "standout": "Unlimited recordings and transcription, plus AI scorecards and CRM field sync on Business",
+  "weakness": "Scorecards and Deal View are built around sales calls, and Business has a 2 user minimum",
+  "overview": "Fathom is an AI notetaker that records, transcribes and summarizes Zoom, Google Meet and Microsoft Teams calls. Ask Fathom lets you chat with past meetings, and a bot-free capture option is in beta for Mac. Its homepage says Fathom is now part of Superhuman.\n\nAs of December 2026, Fathom's pricing page advertises a free plan or plans from $15/mo. Business is listed at $25 per user per month, shown against $34, with a 2 user minimum. It adds CRM field sync, Deal View, coaching metrics and AI scorecards. Enterprise is $35 per user per month, annual only, with hands-on implementation through Launch Assist. Paid tiers list a 90 day guarantee.",
+  "pros": [
+   "Unlimited recordings, transcription and call downloads",
+   "AI scorecards and coaching metrics on Business",
+   "HIPAA compliance with a standard BAA on Team"
+  ],
+  "cons": [
+   "Sales-first features such as Deal View",
+   "Business requires at least 2 users",
+   "Bot-free capture is still a Mac beta"
+  ],
+  "alternatives": [
+   "fireflies",
+   "granola"
+  ]
+ },
+ {
+  "slug": "granola",
+  "name": "Granola",
+  "website": "https://www.granola.ai",
+  "category": "AI meeting notes",
+  "rating": 4.2,
+  "priceTier": "$",
+  "startingPrice": 0,
+  "bestFor": "Recruiters who want AI notes on candidate calls without a meeting bot",
+  "teamSize": "1 to 1,000 employees",
+  "trial": "Free plan",
+  "useCases": [
+   "interview-note-takers",
+   "otter-ai-alternatives"
+  ],
+  "verdict": "Best for recruiters who want clean AI notes without a bot joining candidate calls.",
+  "standout": "Uses computer audio so no meeting bot joins, with an org-wide usage notification on Enterprise",
+  "weakness": "The free Basic plan shows only limited meeting history",
+  "overview": "Granola describes itself as an AI notepad for people in back-to-back meetings. It uses your computer audio instead of inviting a bot and works with Zoom, Google Meet, Teams and other meeting apps. It is private by default and runs on macOS, Windows, iOS and Android.\n\nAs of December 2026, Granola's pricing page lists Basic at $0 per user per month, with limited meeting history, AI chat and customized note templates. Business is $14 per user per month, with unlimited notes and history plus integrations with Salesforce, Attio, HubSpot, Pipedrive, Notion and Zapier. Enterprise is $35 per user per month and adds SSO, org-wide auto-deletion periods and an org-wide notification that Granola is being used.",
+  "pros": [
+   "No bot joins the meeting",
+   "Low $14 Business seat with unlimited notes",
+   "Org-wide auto-deletion on Enterprise"
+  ],
+  "cons": [
+   "Limited meeting history on the free plan",
+   "Candidates see no bot, so disclosure falls on the recruiter",
+   "SSO only on the $35 Enterprise tier"
+  ],
+  "alternatives": [
+   "fathom",
+   "otter"
+  ]
+ },
+ {
+  "slug": "read-ai",
+  "name": "Read AI",
+  "website": "https://www.read.ai",
+  "category": "AI meeting notes",
+  "rating": 3.9,
+  "priceTier": "$",
+  "startingPrice": 0,
+  "bestFor": "Hiring teams that want meeting summaries plus search across email and messaging",
+  "teamSize": "1 to 1,000 employees",
+  "trial": "Free plan",
+  "useCases": [
+   "interview-note-takers",
+   "otter-ai-alternatives"
+  ],
+  "verdict": "A fit for teams that want summaries and search across meetings, email and messaging, as long as 5 free meetings a month is enough to test it.",
+  "standout": "Summaries for meetings, email and messaging, with unlimited enterprise search even on the free plan",
+  "weakness": "The free plan caps you at 5 meeting transcripts per month, and video playback starts at Enterprise",
+  "overview": "Read AI offers meeting summaries, transcripts, an AI notetaker and enterprise search. It integrates with Google Meet, Microsoft Teams, Zoom, HubSpot, Salesforce, Notion, Asana and Slack, and is also available as a Claude Connector, ChatGPT App and MCP Server.\n\nAs of December 2026, Read AI's pricing page gives the free plan 5 meeting transcripts per month, unlimited enterprise search and a personalized meeting coach. Pro shows $19.75 per user per month, with annual billing marked 25% off. Enterprise shows $29.75, or $22.50 per user per month on annual, and adds audio and video playback and video highlights. Enterprise+ requires 5+ licenses and adds HIPAA compliance, SAML, SCIM and custom data retention.",
+  "pros": [
+   "Unlimited enterprise search on every plan",
+   "Unlimited meeting reports and storage on paid plans",
+   "HIPAA, SAML and SCIM on Enterprise+"
+  ],
+  "cons": [
+   "Only 5 free meeting transcripts per month",
+   "Audio and video playback requires Enterprise",
+   "Enterprise+ requires 5 or more licenses"
+  ],
+  "alternatives": [
+   "otter",
+   "fireflies"
   ]
  }
 ]

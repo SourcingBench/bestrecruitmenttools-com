@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 163 tools rated 1–5; 67 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 166 tools rated 1–5; 68 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -84,6 +84,7 @@
 - [Best HireVue alternatives](https://bestrecruitmenttools.com/best-for/hirevue-alternatives/): 1. Spark Hire, 2. VidCruiter, 3. Harver, 4. Hireflix, 5. Talview, 6. Paradox
 - [Best TestGorilla alternatives](https://bestrecruitmenttools.com/best-for/testgorilla-alternatives/): 1. Criteria, 2. Adaface, 3. Vervoe, 4. Harver, 5. CodeSignal, 6. Talview
 - [Best Paylocity alternatives](https://bestrecruitmenttools.com/best-for/paylocity-alternatives/): 1. Rippling, 2. Paycom, 3. Paycor, 4. Gusto, 5. Justworks, 6. BambooHR, 7. Dayforce
+- [Best Otter.ai alternatives for recruiting teams](https://bestrecruitmenttools.com/best-for/otter-ai-alternatives/): 1. Fathom, 2. Fireflies, 3. Metaview, 4. Granola, 5. Read AI
 
 ## Comparisons
 
@@ -150,6 +151,7 @@
 - [EDJOIN](https://bestrecruitmenttools.com/reviews/edjoin/): Education job board, 3.8/5, $, best for districts and county offices that want a widely used public education job board with region search.
 - [Eightfold AI](https://bestrecruitmenttools.com/reviews/eightfold/): Talent intelligence platform, 4.1/5, $$$$, best for large enterprises unifying hiring, internal mobility and workforce planning on one skills model.
 - [EmployeeReferrals.com](https://bestrecruitmenttools.com/reviews/employeereferrals/): Employee referrals, 4.3/5, $$, best for branded referral programs tied to ATS, HRIS and payroll.
+- [Fathom](https://bestrecruitmenttools.com/reviews/fathom/): AI meeting notes, 4.3/5, $, best for Recruiters who want unlimited free recordings now and AI scorecards as the team grows.
 - [Findem](https://bestrecruitmenttools.com/reviews/findem/): Talent data & sourcing platform, 4.1/5, $$$, best for mid-market and enterprise TA teams that want attribute-based search, CRM and sourcing agents.
 - [Fireflies](https://bestrecruitmenttools.com/reviews/fireflies/): AI meeting notes, 4.0/5, $, best for teams that interview in many languages and want unlimited transcription on a budget.
 - [Fiverr](https://bestrecruitmenttools.com/reviews/fiverr/): Freelance marketplace, 4.1/5, $, best for Small teams buying defined projects such as design, video and copy.
@@ -162,6 +164,7 @@
 - [GetReal Security](https://bestrecruitmenttools.com/reviews/getreal-security/): Deepfake & identity fraud detection, 4.3/5, $$$$, best for security and talent teams worried about deepfake candidates in remote interviews.
 - [Getro](https://bestrecruitmenttools.com/reviews/getro/): Job board software, 4.0/5, $$$, best for Venture capital firms, accelerators and networks that run a job board across portfolio companies.
 - [GoodTime](https://bestrecruitmenttools.com/reviews/goodtime/): Interview scheduling, 4.3/5, $$$, best for coordinating complex interview loops at scale.
+- [Granola](https://bestrecruitmenttools.com/reviews/granola/): AI meeting notes, 4.2/5, $, best for Recruiters who want AI notes on candidate calls without a meeting bot.
 - [Greenhouse](https://bestrecruitmenttools.com/reviews/greenhouse/): Applicant tracking, 4.5/5, $$$, best for mid-market structured hiring.
 - [Gusto](https://bestrecruitmenttools.com/reviews/gusto/): Small business payroll and HR, 4.5/5, $, best for US small businesses that want payroll, benefits and basic HR without a sales call.
 - [HackerRank](https://bestrecruitmenttools.com/reviews/hackerrank/): Skills assessment, 4.1/5, $$, best for technical screening with a self-serve entry point.
@@ -220,6 +223,7 @@
 - [Qualtrics EmployeeXM](https://bestrecruitmenttools.com/reviews/qualtrics/): Enterprise employee experience surveys, 4.4/5, $$$, best for Large employers running research grade engagement and lifecycle surveys.
 - [Quantum Workplace](https://bestrecruitmenttools.com/reviews/quantum-workplace/): Engagement, performance and recognition, 4.4/5, $$, best for Midsize US employers wanting surveys, recognition and reviews from one vendor.
 - [Radancy](https://bestrecruitmenttools.com/reviews/radancy/): Talent acquisition platform, 4.2/5, $$$$, best for enterprises that want referrals inside a full talent acquisition suite.
+- [Read AI](https://bestrecruitmenttools.com/reviews/read-ai/): AI meeting notes, 3.9/5, $, best for Hiring teams that want meeting summaries plus search across email and messaging.
 - [Reclaim.ai](https://bestrecruitmenttools.com/reviews/reclaim-ai/): Calendar automation, 4.5/5, $, best for recruiters who need to protect sourcing time on a crowded calendar.
 - [Recruit CRM](https://bestrecruitmenttools.com/reviews/recruit-crm/): Staffing & agency software, 4.1/5, $, best for small agencies on a budget.
 - [Recruiterflow](https://bestrecruitmenttools.com/reviews/recruiterflow/): Staffing & agency software, 4.2/5, $$, best for agencies that want sales and recruiting pipelines plus email sequences in one tool.
