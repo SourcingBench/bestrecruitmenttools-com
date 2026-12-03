@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 166 tools rated 1–5; 68 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 169 tools rated 1–5; 69 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -85,6 +85,7 @@
 - [Best TestGorilla alternatives](https://bestrecruitmenttools.com/best-for/testgorilla-alternatives/): 1. Criteria, 2. Adaface, 3. Vervoe, 4. Harver, 5. CodeSignal, 6. Talview
 - [Best Paylocity alternatives](https://bestrecruitmenttools.com/best-for/paylocity-alternatives/): 1. Rippling, 2. Paycom, 3. Paycor, 4. Gusto, 5. Justworks, 6. BambooHR, 7. Dayforce
 - [Best Otter.ai alternatives for recruiting teams](https://bestrecruitmenttools.com/best-for/otter-ai-alternatives/): 1. Fathom, 2. Fireflies, 3. Metaview, 4. Granola, 5. Read AI
+- [Best Connecteam alternatives for hourly and shift-based teams](https://bestrecruitmenttools.com/best-for/connecteam-alternatives/): 1. Homebase, 2. When I Work, 3. Deputy, 4. Sling, 5. 7shifts, 6. Workstream
 
 ## Comparisons
 
@@ -147,6 +148,7 @@
 - [Datapeople](https://bestrecruitmenttools.com/reviews/datapeople/): Job description management, 4.2/5, $$$, best for enterprise TA and compensation teams that need compliant job content inside the ATS.
 - [Dayforce](https://bestrecruitmenttools.com/reviews/dayforce/): Enterprise HCM suite with recruiting, 4.2/5, $$$, best for large employers with hourly and frontline staff that want pay, time and hiring on one data model.
 - [Deel](https://bestrecruitmenttools.com/reviews/deel/): Global hiring & payroll, 4.3/5, $$, best for hiring and paying remote staff in countries where you have no entity.
+- [Deputy](https://bestrecruitmenttools.com/reviews/deputy/): Employee scheduling, 4.3/5, $, best for shift-based businesses that want auto-scheduling and labor compliance.
 - [Dice](https://bestrecruitmenttools.com/reviews/dice/): Job boards & advertising, 4.2/5, $$$, best for Employers hiring software, data, cloud and security professionals.
 - [EDJOIN](https://bestrecruitmenttools.com/reviews/edjoin/): Education job board, 3.8/5, $, best for districts and county offices that want a widely used public education job board with region search.
 - [Eightfold AI](https://bestrecruitmenttools.com/reviews/eightfold/): Talent intelligence platform, 4.1/5, $$$$, best for large enterprises unifying hiring, internal mobility and workforce planning on one skills model.
@@ -245,6 +247,7 @@
 - [SimplifyVMS](https://bestrecruitmenttools.com/reviews/simplifyvms/): Vendor management system, 4.2/5, $$$, best for multi country enterprises that want a modern VMS with direct sourcing, healthcare credentialing and strong reporting.
 - [SkillSurvey](https://bestrecruitmenttools.com/reviews/skillsurvey/): Reference checking, 4.2/5, $$$, best for iCIMS customers and healthcare or enterprise employers with structured reference programs.
 - [Skuad (Payoneer Workforce Management)](https://bestrecruitmenttools.com/reviews/skuad/): Global hiring & payroll, 3.9/5, $, best for cost sensitive teams hiring in many countries that also need visas or equipment.
+- [Sling](https://bestrecruitmenttools.com/reviews/sling/): Employee scheduling, 4.1/5, $, best for small and growing shift teams that want free scheduling.
 - [Small Improvements](https://bestrecruitmenttools.com/reviews/small-improvements/): Performance reviews and feedback, 4.3/5, $, best for Lean teams that want a simple review process.
 - [SmartJobBoard](https://bestrecruitmenttools.com/reviews/smartjobboard/): Job board software, 4.2/5, $$, best for Professional and trade associations that want non dues revenue without upfront software fees.
 - [Snagajob](https://bestrecruitmenttools.com/reviews/snagajob/): Hourly hiring platform, 4.0/5, $, best for Restaurants, retailers, grocers and warehouses hiring hourly staff.
@@ -265,6 +268,7 @@
 - [Vitay](https://bestrecruitmenttools.com/reviews/vitay/): Reference checking, 4.0/5, $$, best for Staffing agencies and healthcare staffing firms checking references at volume.
 - [VONQ](https://bestrecruitmenttools.com/reviews/vonq/): Programmatic job advertising, 4.0/5, $$, best for European employers and ATS vendors that want job marketing embedded in their workflow.
 - [Wellfound](https://bestrecruitmenttools.com/reviews/wellfound/): Job boards & advertising, 3.9/5, $, best for startups hiring candidates who want to work at startups.
+- [When I Work](https://bestrecruitmenttools.com/reviews/when-i-work/): Employee scheduling, 4.2/5, $, best for hourly teams in restaurants, retail, healthcare and call centers.
 - [Wiza](https://bestrecruitmenttools.com/reviews/wiza/): Contact data & outreach, 4.0/5, $$, best for recruiters who want unlimited email reveals instead of rationing credits.
 - [Wonderkind](https://bestrecruitmenttools.com/reviews/wonderkind/): Social recruitment advertising, 4.0/5, $$, best for teams that need passive candidates from Meta, TikTok and Snap rather than job board traffic.
 - [Workable](https://bestrecruitmenttools.com/reviews/workable/): Applicant tracking, 4.2/5, $$, best for small businesses that want publishing + ATS fast.

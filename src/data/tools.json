@@ -5769,5 +5769,107 @@
    "otter",
    "fireflies"
   ]
+ },
+ {
+  "slug": "when-i-work",
+  "name": "When I Work",
+  "website": "https://wheniwork.com/",
+  "category": "Employee scheduling",
+  "rating": 4.2,
+  "priceTier": "$",
+  "startingPrice": 2.5,
+  "priceNote": "Essentials $2.50, Pro $5, Premium $8 per user per month; time tracking and attendance is a separate toggle",
+  "bestFor": "hourly teams in restaurants, retail, healthcare and call centers",
+  "teamSize": "Single-location and multi-location hourly teams",
+  "trial": "14-day free trial, no credit card required",
+  "useCases": [
+   "connecteam-alternatives"
+  ],
+  "verdict": "When I Work is a low-cost per-user scheduler with auto scheduling and team messaging on every plan, a good fit for hourly teams that mainly need shifts built and filled.",
+  "standout": "Auto Scheduling and forecast tools on the entry Essentials plan",
+  "weakness": "API access, webhooks and SAML/SSO require the Premium plan",
+  "overview": "When I Work combines employee scheduling, a time clock and team messaging in one app for hourly teams. Essentials includes auto scheduling, schedule templates, OpenShifts and shift swapping, plus payroll and POS integrations.\n\nPro adds scheduling rules, labor sharing, role permissions and custom reporting. Plans can be changed or canceled at any time with no contracts, according to the pricing page.",
+  "pros": [
+   "Low entry price per user",
+   "Unlimited users on every plan",
+   "No contracts and cancel anytime"
+  ],
+  "cons": [
+   "Time tracking is a separate toggle per plan",
+   "Pricing page names no AI features",
+   "Advanced rules and reporting need Pro"
+  ],
+  "alternatives": [
+   "homebase",
+   "sling"
+  ]
+ },
+ {
+  "slug": "deputy",
+  "name": "Deputy",
+  "website": "https://www.deputy.com/",
+  "category": "Employee scheduling",
+  "rating": 4.3,
+  "priceTier": "$",
+  "startingPrice": 5,
+  "priceNote": "Lite $5, Core $6.50, Pro $9 per user per month; save 10% on annual billing",
+  "bestFor": "shift-based businesses that want auto-scheduling and labor compliance",
+  "teamSize": "Single sites to multi-location businesses with location hierarchies",
+  "trial": "Free trial available; HR, Messaging+ and Analytics+ add-ons free for 30 days",
+  "useCases": [
+   "connecteam-alternatives"
+  ],
+  "verdict": "Deputy is the most automation-heavy scheduler here, with auto-scheduling, demand forecasting and timesheet auto approval from the Core plan up.",
+  "standout": "Deputy AI included on every plan, listed as introductory free",
+  "weakness": "Payroll add-on is limited to annual Core and Pro plans in the US",
+  "overview": "Deputy covers scheduling, timesheets, time clocking and labor law compliance, with shift swaps, leave management and messaging on the Lite plan. Core adds auto-scheduling, demand forecasting, biometric time clocking and wage and labor budgets.\n\nPro adds custom access levels, location hierarchies, SSO and a sandbox environment. Optional add-ons include HR for hiring and onboarding at $2 per user per month, and payroll enabled by Paycor.",
+  "pros": [
+   "Auto-scheduling and forecasting on Core",
+   "Labor law compliance on every plan",
+   "HR add-on covers hiring and onboarding"
+  ],
+  "cons": [
+   "Deputy AI price may change after the introductory period",
+   "Highest entry per-user price of the three",
+   "Payroll add-on only in the US on annual plans"
+  ],
+  "alternatives": [
+   "when-i-work",
+   "7shifts"
+  ]
+ },
+ {
+  "slug": "sling",
+  "name": "Sling",
+  "website": "https://getsling.com/",
+  "category": "Employee scheduling",
+  "rating": 4.1,
+  "priceTier": "$",
+  "startingPrice": 0,
+  "priceNote": "Free for up to 30 users; Premium $2.00 ($1.70 annual) and Business $4.00 ($3.40 annual) per user per month",
+  "bestFor": "small and growing shift teams that want free scheduling",
+  "teamSize": "Free plan for up to 30 users; paid plans priced per user",
+  "trial": "15-day free trial",
+  "useCases": [
+   "connecteam-alternatives"
+  ],
+  "verdict": "Sling is the easiest way to get free shift scheduling and messaging for up to 30 users, with paid tiers for time tracking and labor reports.",
+  "standout": "Free shift scheduling for teams of up to 30 users",
+  "weakness": "Time tracking and labor cost tools require a paid plan",
+  "overview": "Sling handles shift scheduling, time-off requests, available shifts, long-term scheduling and private messaging on its free plan. Premium adds mobile time tracking, labor cost management and overtime tracking, and Business adds kiosk time tracking, reports, no-show tracking and PTO management.\n\nSling is now Sling by Toast, and Toast customers can view plans in the Toast Shop. The homepage also lists GPS geofencing and automatic clock-outs for time accuracy.",
+  "pros": [
+   "Free plan up to 30 users",
+   "Low per-user price on paid tiers",
+   "15% savings on annual billing"
+  ],
+  "cons": [
+   "No AI features named",
+   "Reports and PTO management need Business",
+   "Free plan lacks time tracking"
+  ],
+  "alternatives": [
+   "homebase",
+   "when-i-work"
+  ]
  }
 ]
