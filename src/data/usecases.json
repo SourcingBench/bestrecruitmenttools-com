@@ -5893,5 +5893,111 @@
     "a": "Treat consent as required. Disclose the recording in the invite and at the start of the call, and keep a record of the answer. Rules differ by location, so check local requirements with your legal team."
    }
   ]
+ },
+ {
+  "slug": "connecteam-alternatives",
+  "updated": "2026-12-03",
+  "title": "Best Connecteam alternatives for hourly and shift-based teams",
+  "short": "Connecteam alternatives",
+  "seoTitle": "Connecteam Alternatives (2026): 6 Scheduling Apps Compared",
+  "h1": "6 Connecteam alternatives for scheduling, time clocks and hourly hiring",
+  "description": "Compare 6 Connecteam alternatives for hourly teams: Homebase, When I Work, Deputy, Sling, 7shifts and Workstream, with per-user prices and AI features.",
+  "intro": "<p>$29 a month buys the first 30 users on Connecteam's Operations Basic plan when billed yearly, according to its <a href='https://connecteam.com/pricing/' target='_blank' rel='noopener'>pricing page</a> read on December 3, 2026. That covers one hub. Chat and feeds sit in a separate Communications Hub, and hiring, onboarding and time off sit in a separate HR & Skills Hub. Each hub has its own Basic, Advanced, Expert and Enterprise tiers. Teams of up to 10 users can use the free Small Business Plan.</p><p>Managers usually start comparing when the bill grows with every hub they add, when per-user charges past 30 people climb, or when they want hiring, scheduling and payroll from one vendor built around their industry. The six tools below are ranked by how cleanly they replace Connecteam's scheduling and time clock core for hourly staff. For hiring-heavy teams, our <a href='/best-for/high-volume-hiring/'>high-volume hiring guide</a> covers the recruiting side in more depth.</p>",
+  "ranked": [
+   {
+    "slug": "homebase",
+    "why": "<a href='/reviews/homebase/'>Homebase</a> comes first because it prices by location, not by user, which can undercut Connecteam for larger crews at one site. Its <a href='https://www.joinhomebase.com/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 3, 2026, lists Basic at $0 per location per month (1 location, up to 10 employees), Essentials at $30, Plus at $70 and All-in-One at $120, with unlimited employees on the paid tiers. A limited-time offer shows Plus at $0 for 6 months when you add payroll, and All-in-One has a free 14-day trial.",
+    "ai": "Plus includes an AI-powered Scheduling Assistant. The Tip Manager add-on ($25 per month per location) pulls tips from your POS, calculates the tip pool and adds it to timesheets. A Hiring Assistant add-on starts at $99 per month.",
+    "human": "Approving the final schedule, deciding who gets hired, and checking timesheets before payroll runs."
+   },
+   {
+    "slug": "when-i-work",
+    "why": "When I Work is the cheapest per-user scheduling seat in this list after Sling. Its <a href='https://wheniwork.com/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 3, 2026, lists Essentials at $2.50, Pro at $5 and Premium at $8 per user per month, with time tracking and attendance shown as a separate toggle on each plan. The page's FAQ says pricing starts at $2.50 for single-location teams and $5 for multi-location businesses, and every plan comes with a 14-day free trial that needs no credit card.",
+    "ai": "Essentials lists Auto Scheduling and forecast tools, and Pro adds scheduling rules and custom unit forecasting. The pricing page does not name any AI feature.",
+    "human": "Setting scheduling rules, approving time off and swaps, and reviewing labor against budget."
+   },
+   {
+    "slug": "deputy",
+    "why": "Deputy suits teams that want automation built into a per-user plan rather than bought hub by hub. Its <a href='https://www.deputy.com/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 3, 2026, lists Lite at $5, Core at $6.50 and Pro at $9 per user per month, with 10% off on annual billing. An HR add-on covering hiring, onboarding and documents costs $2 per user per month and can be tried free for 30 days.",
+    "ai": "Deputy AI is listed as introductory free on every plan, with the page warning that price and availability may change. Core adds auto-scheduling, demand forecasting, labor optimization and timesheet auto approval.",
+    "human": "Checking auto-built schedules against staff realities and stepping in on flagged timesheets."
+   },
+   {
+    "slug": "sling",
+    "why": "Sling is the strongest free option for teams between 11 and 30 people, a size that falls outside Connecteam's free plan. Its <a href='https://getsling.com/pricing/' target='_blank' rel='noopener'>pricing page</a>, read December 3, 2026, says shift scheduling is free for up to 30 users. Premium costs $2.00 per user per month on monthly billing or $1.70 on annual, and Business costs $4.00 or $3.40. A 15-day free trial is included, and the page notes Sling is now Sling by Toast.",
+    "ai": "No AI features are named on the pricing page or homepage. The homepage lists automation such as clocking employees out automatically, preventing early clock-ins and notifications for overlapping shifts.",
+    "human": "Building the base schedule, handling call-outs and no-shows, and exporting timesheets for payroll."
+   },
+   {
+    "slug": "7shifts",
+    "why": "<a href='/reviews/7shifts/'>7shifts</a> is the pick for restaurants that want scheduling, tips, training and hiring in one restaurant-specific product. Its <a href='https://www.7shifts.com/pricing/' target='_blank' rel='noopener'>pricing page</a>, read December 3, 2026, lists modules for hiring, onboarding, scheduling, time clocking, labor compliance, payroll, on-demand pay and tip management, plus a limited-time offer of 3 months of payroll free. The page text we reviewed shows no plan prices, so get a quote for your location count.",
+    "ai": "An AI Course Builder is listed under training. Scheduling is described as creating smart, compliant schedules, but no other AI feature is named.",
+    "human": "Setting FOH and BOH coverage, approving tip distributions and running the manager log book."
+   },
+   {
+    "slug": "workstream",
+    "why": "<a href='/reviews/workstream/'>Workstream</a> fits hourly employers whose real pain is hiring volume, with scheduling as an add-on. Its <a href='https://www.workstream.us/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 3, 2026, lists four packages (Hiring, Essentials, All-in-one and Premium) with no public prices, so pricing is quoted. Time & Scheduling, covering schedules, time tracking and shift swaps, is an a la carte add-on.",
+    "ai": "VoiceAI and AskAI come in every package. VoiceAI answers applicants and books interviews, Video AI collects video interviews, Payroll AI flags missed clock-outs early, and compliance tools raise labor compliance alerts. The page states that AI never makes the final call.",
+    "human": "Reviewing applicant scores, making hiring decisions and approving every payroll run."
+   }
+  ],
+  "aiTableTitle": "Automation each app names, and the calls a manager still makes",
+  "sections": [
+   {
+    "h": "What Connecteam charges and what each tier includes",
+    "p": [
+     "Connecteam sells three hubs separately. Each hub's Basic, Advanced and Expert tiers have a flat price covering the first 30 users, plus a per-user charge after that. The page's toggle says yearly billing saves 18%. The figures below are from the <a href='https://connecteam.com/pricing/' target='_blank' rel='noopener'>Connecteam pricing page</a>, read December 3, 2026, with the lower figure being the yearly rate.",
+     "<table><thead><tr><th>Operations Hub tier</th><th>First 30 users</th><th>Each extra user</th><th>Notable inclusions</th></tr></thead><tbody><tr><td>Basic</td><td>$29/mo yearly, $35 monthly</td><td>$0.8 yearly, $1.0 monthly</td><td>GPS clock in and out, basic scheduling with open shifts, payroll integration</td></tr><tr><td>Advanced</td><td>$49/mo yearly, $59 monthly</td><td>$2.5 yearly, $3.0 monthly</td><td>Auto clock out, up to 10 geofence sites, repeating shifts and templates</td></tr><tr><td>Expert</td><td>$99/mo yearly, $119 monthly</td><td>$4.2 yearly, $5.0 monthly</td><td>Auto assign shifts, up to 12 schedules, API access, webhooks</td></tr><tr><td>Enterprise</td><td>Custom</td><td>Custom</td><td>SSO, 2FA, unlimited time clocks and schedules, personal success manager</td></tr></tbody></table>",
+     "The Communications and HR & Skills hubs use the same $29, $49 and $99 first-30-user prices on yearly billing, with lower extra-user rates. Hiring and onboarding sit in the HR & Skills hub, so a team that wants scheduling, chat and hiring is paying for three hubs. Connecteam's <a href='https://connecteam.com/' target='_blank' rel='noopener'>homepage</a> also advertises AI scheduling: you tell it what you need and get a ready-to-use schedule. There is a 14-day free trial with no credit card, and the Small Business Plan is free for up to 10 users.",
+     "A rough check helps. Thirty users on When I Work Essentials is $75 a month, before the time tracking toggle. On Sling Premium annual it is $51, and on Deputy Lite it is $150. That compares with $29 for Connecteam's Operations Basic alone. Connecteam's flat first-30 pricing is hard to beat for one hub. The math changes once you add hubs or grow well past 30 people."
+    ]
+   },
+   {
+    "h": "How to choose by team type",
+    "p": [
+     "Start with the work your managers repeat every week, not the longest feature list."
+    ],
+    "list": [
+     "<strong>Restaurants:</strong> 7shifts is built around restaurant formats, from bakeries to full service, with tip management and labor compliance. Homebase's Tip Manager pulls tips from the POS. Sling is now part of Toast, which matters if you already run Toast. Our <a href='/best-for/restaurant-hiring-software/'>restaurant hiring software guide</a> covers the recruiting side.",
+     "<strong>Retail:</strong> When I Work and Sling both list retail among their industries and charge per user, which suits stores with part-time staff. Homebase includes a point-of-sale integration on its free Basic plan.",
+     "<strong>Field crews:</strong> Connecteam's unlimited jobs, GPS clock-ins and geofence sites are a real strength here. If you switch, check geofencing on each alternative: When I Work lists GPS clock-ins and geofencing, Deputy lists geofencing, and Sling lists GPS geofencing.",
+     "<strong>Multi-location:</strong> When I Work's FAQ puts multi-location pricing at $5 per user. Deputy Pro adds location hierarchies and pay centers. 7shifts has dedicated franchise and multi-location pages. Homebase charges per location, so costs rise with each site rather than each hire.",
+     "<strong>Hiring-heavy hourly employers:</strong> Workstream leads with AI-assisted hiring and posting to 25,000+ job boards, with scheduling as an add-on. Smaller owners weighing an all-in-one HR tool should also read our <a href='/best-for/hr-software-for-small-business/'>HR software for small business</a> roundup."
+    ]
+   },
+   {
+    "h": "Switching checklist",
+    "p": [
+     "Most switches go wrong at payroll and historical records, not at scheduling. Work through these before you cancel Connecteam."
+    ],
+    "list": [
+     "Export timesheets, schedules and employee documents from every hub you use, including forms and checklists.",
+     "List which Connecteam features you actually use, such as geofencing, auto clock out, shift tasks and read confirmations. Then confirm each one appears on the new vendor's plan, not only on a higher tier.",
+     "Check the payroll path. When I Work promotes a Rippling integration, Deputy offers payroll enabled by Paycor on annual US Core and Pro plans, and Homebase sells its own payroll add-on. Our <a href='/reviews/rippling/'>Rippling review</a> covers that option.",
+     "Price the full bill at your real headcount and location count, including time tracking, HR and messaging add-ons.",
+     "Run a free trial with one location for at least two schedule cycles. When I Work offers 14 days, Sling 15 days and Homebase 14 days of All-in-One.",
+     "Tell staff which app to download and when the old one stops working. Keep one channel for shift changes during the overlap.",
+     "If hiring moves too, rebuild job posts and applicant stages in the new tool before you close Connecteam's HR hub."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the cheapest Connecteam alternative?",
+    "a": "Sling is free for shift scheduling up to 30 users, according to its pricing page read December 3, 2026. Paid Premium starts at $1.70 per user per month on annual billing. Homebase Basic is $0 for one location with up to 10 employees."
+   },
+   {
+    "q": "Which Connecteam alternative has AI scheduling?",
+    "a": "Homebase includes an AI-powered Scheduling Assistant on its Plus plan. Deputy lists Deputy AI as introductory free on every plan, with auto-scheduling and demand forecasting on Core. When I Work offers Auto Scheduling but names no AI feature on its pricing page."
+   },
+   {
+    "q": "Is there a Connecteam alternative focused on hiring hourly staff?",
+    "a": "Workstream leads with hiring, including VoiceAI that answers applicants and books interviews, plus posting to 25,000+ job boards. Its pricing is quoted. Homebase also sells a Hiring Assistant add-on starting at $99 per month. See our <a href='/reviews/workstream/'>Workstream review</a>."
+   },
+   {
+    "q": "Does Connecteam have a free plan?",
+    "a": "Yes. Its pricing page lists a Small Business Plan that is free for up to 10 users and covers all hubs and features, subject to a feature list. Larger teams pay per hub, from $29 per month for the first 30 users on yearly billing."
+   }
+  ]
  }
 ]
