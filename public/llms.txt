@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 169 tools rated 1–5; 69 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 169 tools rated 1–5; 70 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -86,6 +86,7 @@
 - [Best Paylocity alternatives](https://bestrecruitmenttools.com/best-for/paylocity-alternatives/): 1. Rippling, 2. Paycom, 3. Paycor, 4. Gusto, 5. Justworks, 6. BambooHR, 7. Dayforce
 - [Best Otter.ai alternatives for recruiting teams](https://bestrecruitmenttools.com/best-for/otter-ai-alternatives/): 1. Fathom, 2. Fireflies, 3. Metaview, 4. Granola, 5. Read AI
 - [Best Connecteam alternatives for hourly and shift-based teams](https://bestrecruitmenttools.com/best-for/connecteam-alternatives/): 1. Homebase, 2. When I Work, 3. Deputy, 4. Sling, 5. 7shifts, 6. Workstream
+- [Best Dice alternatives for tech recruiters](https://bestrecruitmenttools.com/best-for/dice-alternatives/): 1. Wellfound, 2. Noon, 3. LinkedIn Jobs, 4. Juicebox, 5. Indeed
 
 ## Comparisons
 
