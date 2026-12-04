@@ -279,5 +279,57 @@
       }
     ],
     "directory": "Also in the directory: rankings for <a href=\"/best-for/candidate-fraud-detection-tools/\">candidate fraud detection</a>, <a href=\"/best-for/staffing-agencies/\">staffing agency software</a> and <a href=\"/best-for/high-volume-hiring/\">high volume hiring</a>."
+  },
+  {
+    "slug": "2026-12-04",
+    "title": "This week in recruiting tools: G2 Winter 2027 Reports give Leader badges to just 2% of vendors, Paycom named top payroll software, MetaDay prices its AI recruiter from $299 per role",
+    "date": "2026-12-04",
+    "period": "28 November to 4 December 2026",
+    "summary": "Six dated stories on rankings and pricing. G2 released its Winter 2027 Reports, growing its catalog to 28,467 reports while only 2% of providers earned a Leader badge. Paycom said it was named top payroll software across nearly 700 G2 category reports. MetaDay launched Ryan, an AI recruiter sold at a flat fee per open role starting at $299 a month. Toptal unveiled Staffing.com to move into traditional staffing. Workable laid out how its MCP server works: 94 tools, most included on every plan, with advanced search reserved for Premier+ and Enterprise. A ZipRecruiter survey found 67% of employers plan to grow headcount in 2027 while only 59% plan pay raises.",
+    "items": [
+      {
+        "vendor": "G2",
+        "category": "Review data and rankings",
+        "headline": "G2's Winter 2027 Reports reach 28,467 in total, and only 2% of providers earned a Leader badge",
+        "detail": "Published 1 Dec 2026 (<a href='https://company.g2.com/news/g2-winter-2027-reports' target='_blank' rel='noopener'>G2</a>). The review site added 425 reports this quarter. Microsoft leads all companies with 5,332 reports. Google added 354 reports, the biggest gain in the top 10, and narrowed the gap with Salesforce from 307 reports to 154. ClickUp remains the product with the most reports (1,657 across 42 categories), followed by Apollo.io at 1,182 and Rippling at 966, while Salesforce holds the most number one rankings with 1,124. In recruiting, Paylocity said it was named the number one leader in AI Recruiting this season (<a href='https://www.paylocity.com/resources/learn/blogs/paylocity-recognized-as-a-leader-in-ai-across-g2s-winter-2027-gr/' target='_blank' rel='noopener'>Paylocity</a>). Our <a href='/best-for/ai-recruitment-tools/'>AI recruitment tools ranking</a> is scored separately from G2 badges.",
+        "matters": "With thousands of badges handed out each season, ask vendors which specific report and segment a badge came from before you treat it as a shortlist signal."
+      },
+      {
+        "vendor": "Paycom",
+        "category": "Payroll and HCM",
+        "headline": "Paycom says it was named top payroll software in G2's Winter 2027 Grid Reports",
+        "detail": "Published 1 Dec 2026 (<a href='https://www.paycom.com/about/press-room/paycom-earns-dozens-of-no-1-rankings-in-g2s-winter-2027-grid-reports-including-top-payroll-software' target='_blank' rel='noopener'>Paycom press room</a>). The Oklahoma City HCM vendor, listed on the NYSE as PAYC, reports dozens of number one placements and recognition in nearly 700 G2 category reports. Shane Hadlock, Paycom's president and chief client officer, said the rankings carry weight because they come from daily users. He positioned the product as a single platform that removes the need to juggle disconnected systems and handles routine decisions automatically. Teams comparing payroll providers can start with our <a href='/best-for/paychex-alternatives/'>Paychex alternatives list</a>.",
+        "matters": "Payroll buyers will see this badge in sales decks, so check how the ranking reflects companies of your size and the modules you actually plan to buy."
+      },
+      {
+        "vendor": "MetaDay",
+        "category": "AI recruiters",
+        "headline": "MetaDay launched Ryan, an AI recruiter priced at a flat fee per open role from $299 a month",
+        "detail": "Published 1 Dec 2026 (<a href='https://www.einpresswire.com/article/960009717/metaday-launches-ai-recruiter-that-takes-hiring-beyond-the-shortlist-calling-and-following-up-with-candidates' target='_blank' rel='noopener'>EIN Presswire</a>). The London company says Ryan calls shortlisted candidates at a time they pick, answers their questions and settles salary expectations and start dates ahead of the final interview. It also screens every applicant and sources from more than 100 places, LinkedIn, GitHub and Indeed among them. Recruiters can assign tasks from Claude or ChatGPT through an MCP connector, and nothing goes out until a recruiter approves it. Pricing carries no placement fees, and Dutch dental group Mondzorggilde is named as a customer with dozens of roles in progress. Compare similar products in our <a href='/best-for/ai-recruiters/'>AI recruiters ranking</a>.",
+        "matters": "Per role pricing with no placement fee puts a clear monthly number against agency fees, which makes the cost per hire comparison easy to run."
+      },
+      {
+        "vendor": "Toptal",
+        "category": "Staffing and talent marketplaces",
+        "headline": "Toptal launched Staffing.com to bring its AI approach into traditional staffing",
+        "detail": "Published 2 Dec 2026 (<a href='https://hrtechfeed.com/toptal-launches-ai-powered-platform-staffing-com-to-modernize-workforce-hiring/' target='_blank' rel='noopener'>HR Tech Feed</a>). The new platform offers temporary staffing with an option to convert to permanent roles, direct hire, scalable on site or multisite workforce programs, and performance based programs tied to operational goals. It follows the November debut of Toptal AI, the company's AI services arm. Toptal, founded in 2010 as a freelance marketplace, says it has served more than 35,000 clients across more than 140 countries (<a href='https://www.toptal.com/press-center/toptal-launches-staffing' target='_blank' rel='noopener'>Toptal press center</a>). See how other marketplaces compare in our <a href='/best-for/upwork-alternatives/'>Upwork alternatives list</a>.",
+        "matters": "A freelance network moving into temp and direct hire puts it up against established staffing firms on their own terms, which gives buyers another option to quote against."
+      },
+      {
+        "vendor": "Workable",
+        "category": "ATS and HRIS",
+        "headline": "Workable's MCP server offers 94 tools, most included on every plan at no extra cost",
+        "detail": "Published 30 Nov 2026 (<a href='https://resources.workable.com/inside-hr/stories-and-insights/better-hiring/workable-mcp-server-connecting-enterprise-ai-agents-to-recruiting-data' target='_blank' rel='noopener'>Workable</a>). The hosted server connects assistants such as Claude, ChatGPT, Cursor and Microsoft Copilot Studio to live data on jobs, candidates, offers, requisitions, employees, time off and performance reviews. Advanced Candidate Search and Advanced Employee Search require Premier+ or Enterprise, and the HR tools only work when the matching Workable HR products are enabled. <a href='https://pivotnews.ai/talent/workable-details-mcp-server-linking-ai-assistants-to' target='_blank' rel='noopener'>Pivot News</a> notes the server launched in May with 38 tools, uses OAuth2 sign in with no separate API key, and that public pages do not explain how MCP actions are logged or how admins can restrict access. Weigh other options in our <a href='/best-for/workable-alternatives/'>Workable alternatives list</a>.",
+        "matters": "Including AI agent access in base plans raises the bar for rival ATS vendors that charge extra for integrations, though security teams should get the logging and access control questions answered first."
+      },
+      {
+        "vendor": "ZipRecruiter",
+        "category": "Job boards and hiring outlook",
+        "headline": "ZipRecruiter survey: 67% of employers plan to add headcount in 2027, but only 59% plan pay raises",
+        "detail": "Published 30 Nov 2026 (<a href='https://www.bizjournals.com/bizjournals/news/2026/11/30/ziprecruiter-hiring-ai-pay-turnover-2027.html' target='_blank' rel='noopener'>The Business Journals</a>). The job site's annual employer survey found that two thirds of respondents expect to increase headcount next year. Among them, 30% name AI as a driver of that growth. Pay is moving more slowly, since fewer than six in ten companies plan raises for 2027. Employers reviewing their job board spend can compare options in our <a href='/best-for/ziprecruiter-alternatives/'>ZipRecruiter alternatives list</a>.",
+        "matters": "More openings combined with slower raises means job ads will have to compete on more than salary, which favors boards and tools that help with targeting and candidate response rates."
+      }
+    ],
+    "directory": "Also in the directory: rankings for <a href='/best-for/staffing-agencies/'>staffing agency software</a>, <a href='/best-for/ai-phone-screening-tools/'>AI phone screening tools</a> and <a href='/best-for/recruitment-agency-crm/'>recruitment agency CRM</a>."
   }
 ]
