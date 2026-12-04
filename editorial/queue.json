@@ -578,6 +578,40 @@
    "status": "published",
    "slug": "connecteam-alternatives",
    "date": "2026-12-03"
+  },
+  {
+   "id": "brt-061",
+   "family": "ranked-use-case",
+   "keyword": "dice alternatives",
+   "volume": 50,
+   "noon_target": "/product/ai-sourcer",
+   "status": "published",
+   "slug": "dice-alternatives",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "brt-062",
+   "family": "ranked-use-case",
+   "keyword": "angellist alternatives",
+   "volume": 30,
+   "noon_target": null,
+   "status": "queued"
+  },
+  {
+   "id": "brt-063",
+   "family": "ranked-use-case",
+   "keyword": "trinet alternatives",
+   "volume": 20,
+   "noon_target": null,
+   "status": "queued"
+  },
+  {
+   "id": "brt-064",
+   "family": "ranked-use-case",
+   "keyword": "insperity alternatives",
+   "volume": 10,
+   "noon_target": null,
+   "status": "queued"
   }
  ]
 }

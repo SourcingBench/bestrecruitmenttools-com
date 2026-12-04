@@ -5999,5 +5999,97 @@
     "a": "Yes. Its pricing page lists a Small Business Plan that is free for up to 10 users and covers all hubs and features, subject to a feature list. Larger teams pay per hub, from $29 per month for the first 30 users on yearly billing."
    }
   ]
- }
+ },
+{
+ "slug": "dice-alternatives",
+ "updated": "2026-12-04",
+ "title": "Best Dice alternatives for tech recruiters",
+ "short": "Dice alternatives",
+ "seoTitle": "Dice Alternatives (2026): 5 Options for Tech Hiring",
+ "h1": "5 Dice alternatives for tech hiring: job boards, AI sourcing and what each one costs",
+ "description": "Compare 5 Dice alternatives for tech recruiters: Wellfound, Noon, LinkedIn Jobs, Juicebox and Indeed, with Dice's own plan prices, free tiers and when to stay.",
+ "intro": "<p>Verdict: if you mostly hire for startups, Wellfound is the strongest Dice replacement, and if you need engineers who never apply anywhere, an AI sourcing tool will reach further than any job board. Before switching, know what you are leaving. Dice's <a href='https://www.dice.com/hiring/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 4, 2026, shows three self-serve options:</p><ul><li><strong>Single Job Slot:</strong> $399 for one posting active for 30 days, applicants only, with no candidate search</li><li><strong>Starter:</strong> $649 per month month-to-month or $549 per month on an annual contract, with 3 active jobs and 1 user getting 250 candidate profile views a month in TalentSearch</li><li><strong>Standard:</strong> $899 per month billed monthly or $749 billed annually, both on an annual contract, with 5 active jobs, 2 users sharing 500 profile views, branded jobs and a dedicated account manager</li></ul><p>Larger teams are sent to sales for custom plans. Dice says pricing is subject to change and applies to new customers only. The key detail for comparison: database search is bundled with job slots, so you cannot buy TalentSearch on its own from the public page. The five picks below are ordered by how well they replace Dice for technical roles. Our method is on the <a href='/how-we-rank/'>how we rank</a> page, and our full <a href='/reviews/dice/'>Dice review</a> covers the platform itself.</p>",
+ "ranked": [
+  {
+   "slug": "wellfound",
+   "why": "<a href='/reviews/wellfound/'>Wellfound</a> takes the top spot because it covers the same two jobs Dice does (posting and searching) and adds a managed option, with a free entry point. Its <a href='https://wellfound.com/recruit/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 4, 2026, splits into three products:<ul><li><strong>Job Posts:</strong> $0 forever, unlimited listings, a built-in ATS or sync to your own, with Job Ads for top-of-results placement from $200 per ad</li><li><strong>Reach:</strong> AI sourcing agents that write personalized outreach and send it from your Gmail or Outlook. Explore is free with 20 contact reveals a month, Starter is $135 per seat per month with 250 reveals, Growth is $199 per seat with 1,000 reveals, and Scale is custom with unlimited reveals and SSO</li><li><strong>Autopilot:</strong> a dedicated recruiter at $500 per month per open role plus a 10% placement fee on a successful hire, delivering 5 to 10 candidates a week, no contract</li></ul>Two-way sync with Greenhouse, Lever, Ashby and Workable is included on every plan. Wellfound describes itself as the talent marketplace for startups and says 27,000+ companies hire there, so it fits venture-backed teams better than enterprise IT departments.",
+   "ai": "Runs sourcing agents that find candidates and draft and send outreach from your own inbox.",
+   "human": "Which roles justify paid Job Ads or Autopilot fees, and who gets the offer."
+  },
+  {
+   "slug": "noon",
+   "why": "<a href='/reviews/noon/'>Noon</a> is the pick for recruiters whose best engineers are not sitting in any job board's applicant pool. Its <a href='https://www.noon.ai/product/ai-sourcer' target='_blank' rel='noopener'>AI candidate sourcing product</a>, read December 4, 2026, searches candidates across the whole web rather than one network, evaluates each profile on career trajectory, company caliber and role fit, and keeps sourcing in the background as new people enter the market. You set non-negotiable criteria that the AI does not relax, and thumbs-up or thumbs-down feedback calibrates results per role. Once candidates are found, Noon enriches verified emails and contact details and runs personalized outreach over email and SMS, and its AI Scheduler books interviews when people reply. Activity syncs to your ATS through 20+ integrations. Noon says it has one plan with unlimited sourcing, enrichment, contacts and agents, with no credits or caps, which is a clear contrast to Dice's monthly profile view allotments. It is free to start, and the paid plan is quoted per team. Noon also states SOC 2 Type II and GDPR compliance with SSO and SAML support.",
+   "ai": "Finds and ranks candidates across the web, enriches contact data and sends email and SMS sequences.",
+   "human": "Setting the role's non-negotiables, rating early batches and running the interviews."
+  },
+  {
+   "slug": "linkedin-jobs",
+   "why": "<a href='/reviews/linkedin-jobs/'>LinkedIn Jobs</a> is the obvious generalist swap if your tech roles also attract candidates from adjacent fields. Its <a href='https://business.linkedin.com/talent-solutions/post-jobs' target='_blank' rel='noopener'>job posting page</a>, read December 4, 2026, does not publish prices. It splits buyers in two: post a job if you hire occasionally, contact sales if you hire consistently. The product menu lists LinkedIn Recruiter with Hiring Assistant (a new add-on) for recruiters who hire consistently, Hiring Pro for non-recruiters who hire occasionally, and Career Pages for employer branding. LinkedIn claims 83% of posted jobs get a qualified candidate within 24 hours. Dice, for its part, says 97% of companies posting on Dice receive an applicant in the first 24 hours, so compare qualified applicants, not raw counts, when you trial both. If you are weighing the sourcing side rather than posts, see our <a href='/best-for/linkedin-recruiter-alternatives/'>LinkedIn Recruiter alternatives</a>.",
+   "ai": "Targets and prioritizes applicants on posted jobs, with Hiring Assistant available as an add-on.",
+   "human": "Whether broad reach beats Dice's tech-only audience for each specific role."
+  },
+  {
+   "slug": "juicebox",
+   "why": "<a href='/reviews/juicebox/'>Juicebox</a> replaces the TalentSearch half of Dice, not the job board half. Its <a href='https://juicebox.ai/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 4, 2026, shows a monthly and a yearly toggle, with yearly marked 15% off:<ul><li><strong>Free:</strong> $0 per seat, limited free searches, AI email templates and one Juicebox Agent setup</li><li><strong>Starter:</strong> shown at $99 and $119 per seat per month across the two billing views, with unlimited searches, 500 contact credits (email plus phone), 500 export credits and email outreach</li><li><strong>Growth:</strong> shown at $179 and $199 per seat per month, with talent insights, 1,500 contact credits, up to 5 seats and 3 mailboxes per user</li><li><strong>Business:</strong> custom and annual only, adding unlimited contact credits, ATS or CRM integration, network sourcing, hiring manager seats and 6 mailboxes per user</li></ul>Juicebox Agents are a $199 per agent per month add-on that can auto-email or auto-shortlist. The AI search-builder writes the query for you, which helps recruiters who find Boolean strings slow for niche engineering skills.",
+   "ai": "Builds searches from plain language, filters profiles and drafts outreach emails.",
+   "human": "Judging technical depth from a profile and deciding who is worth a call."
+  },
+  {
+   "slug": "indeed",
+   "why": "<a href='/reviews/indeed/'>Indeed</a> fits teams that post a mix of technical and non-technical roles and want one place for both. Its <a href='https://www.indeed.com/hire/pricing' target='_blank' rel='noopener'>pricing page</a>, read December 4, 2026, shows no fixed list prices. Indeed instead recommends a budget based on job title, location and description, and Sponsored Job plans can be cancelled anytime. The tiers:<ul><li><strong>Free:</strong> posting in search results, Indeed Apply, screening questions, analytics and message templates</li><li><strong>Standard:</strong> a visibility boost over free posts, email advertising, a homepage job seeker feed and automated messages, which Indeed says brings 3X more applications than free</li><li><strong>Premium:</strong> adds a first page boost, matched candidate invites, advanced AI matching, an urgently hiring label, brand promotion and SMS messages</li><li><strong>Premium Plus (beta):</strong> adds the AI Recruiting Assistant with automated invites, Smart Fit Scores from 0 to 100, AI follow-up questions and license gathering</li></ul>The trade-off against Dice is audience: Indeed is a general board, so expect to screen harder for niche stacks.",
+   "ai": "Matches candidates to jobs, sends automated invites and scores applications on Premium Plus.",
+   "human": "Setting the daily budget and filtering a broad applicant pool for real technical fit."
+  }
+ ],
+ "aiTableTitle": "Where the software works and where the recruiter decides",
+ "sections": [
+  {
+   "h": "Dice next to five alternatives: entry points and published prices",
+   "p": [
+    "The tools here sell different things, so the cheapest price is not always the fairest comparison. Dice and Indeed charge mainly for job visibility. Juicebox and Noon charge for sourcing. Wellfound sells both, plus a recruiter. All figures were read from vendor pages on December 4, 2026.",
+    "<table><thead><tr><th>Tool</th><th>What you mainly pay for</th><th>$0 option</th><th>Lowest published paid price</th><th>Search beyond applicants?</th></tr></thead><tbody><tr><td><a href='/reviews/dice/'>Dice</a></td><td>Job slots bundled with TalentSearch views</td><td>None listed</td><td>$399 for one 30-day slot (no search)</td><td>Yes, from Starter at $549 to $649 per month</td></tr><tr><td>Wellfound</td><td>Posts, AI sourcing or a recruiter</td><td>Unlimited job posts, Reach Explore</td><td>Job Ads from $200 per ad</td><td>Yes, via Reach</td></tr><tr><td><a href='/reviews/noon/'>Noon</a></td><td>AI sourcing plus email and SMS outreach</td><td>Free to start</td><td>Quoted per team</td><td>Yes, across the web</td></tr><tr><td>LinkedIn Jobs</td><td>Job posts, Recruiter via sales</td><td>Not stated on the page</td><td>Not published</td><td>Through Recruiter</td></tr><tr><td><a href='/reviews/juicebox/'>Juicebox</a></td><td>AI people search and contact credits</td><td>Free, limited searches</td><td>Starter at $99 per seat per month</td><td>Yes</td></tr><tr><td>Indeed</td><td>Sponsored job visibility</td><td>Free posting</td><td>Budget recommended per job</td><td>Matched candidate invites on Premium</td></tr></tbody></table>",
+    "Measured by allowance rather than sticker price, Dice Starter gives one user 250 profile views a month. Juicebox Starter gives 500 contact credits, Wellfound Reach Starter gives 250 contact reveals, and Noon states no caps. A view and a revealed contact are not the same unit, though. A Dice view shows a profile, while a contact credit returns an email or phone number you can actually use."
+   ]
+  },
+  {
+   "h": "Board or sourcer: match the tool to where your engineers actually are",
+   "p": [
+    "Dice's own page argues that 23% of job seekers are not on generalist job platforms. That is the case for keeping a specialist board in the mix. The flip side is that every board, Dice included, only reaches people who created a profile or who apply. Senior backend or security engineers who are happily employed often do neither.",
+    "<strong>If applicants are the bottleneck,</strong> a second board is the cheap fix. Wellfound's free posts reach startup-minded candidates through its search, email alerts and newsletter. Indeed's free tier gets a role into search results at no cost. LinkedIn Jobs widens reach for hybrid roles such as solutions engineering.",
+    "<strong>If response rates are the bottleneck,</strong> more postings will not help. Sourcing tools that return contact details let you go to the candidate. Juicebox, Wellfound Reach and Noon all pair search with outreach, but they differ on limits: credit allowances on Juicebox and Reach, and an uncapped plan on Noon. Our <a href='/best-for/candidate-sourcing/'>candidate sourcing tools</a> ranking and the <a href='/best-for/passive-candidates/'>passive candidate guide</a> go deeper on that side.",
+    "<strong>If the bottleneck is recruiter hours,</strong> Wellfound Autopilot is the only option on this list that hands the work to a person. At $500 per month per role plus 10% on hire, it costs more than a seat but less effort than running searches yourself. For more stack ideas across engineering roles, see our <a href='/best-for/tech-hiring/'>tech hiring tools</a> page."
+   ]
+  },
+  {
+   "h": "When keeping Dice is the right call",
+   "p": [
+    "Dropping Dice is not always smart. Staffing and IT consulting desks that fill several technical roles a month get the most from it, because the job slots can be recycled: once a role is filled, the slot opens for the next posting. Saved search alerts also matter for contract desks, where reaching a new profile on day one can decide the placement.",
+    "Keep it if most of your hires come from TalentSearch rather than applications, if your clients expect postings to carry the Dice name, or if you already integrate it with your ATS. Dice says it connects with most major ATS platforms. Standard's dedicated account manager and branded jobs are also worth something if your employer brand is weak among engineers.",
+    "The cheaper middle path is to downgrade rather than cancel. If you rarely use the 500 shared views on Standard, Starter on an annual contract cuts the monthly bill to $549. Pair it with a sourcing tool for hard-to-reach roles. Agencies comparing a full stack can start with our <a href='/best-for/staffing-agencies/'>staffing agency tools</a> list."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much does Dice cost in 2026?",
+   "a": "On Dice's pricing page, read December 4, 2026, a Single Job Slot is $399 for 30 days with no candidate search. Starter is $649 per month month-to-month or $549 per month on an annual contract. Standard is $899 per month billed monthly or $749 billed annually, both under an annual contract. Custom plans go through sales."
+  },
+  {
+   "q": "Is there a free alternative to Dice for tech jobs?",
+   "a": "Wellfound lets you post unlimited jobs free, and Indeed has a free posting tier. Juicebox and Wellfound Reach have free sourcing plans with limited searches or 20 contact reveals a month, and Noon is free to start. For a wider list, see our <a href='/best-for/free-recruitment-tools/'>free recruitment tools</a> page."
+  },
+  {
+   "q": "Can I buy Dice's resume database without job postings?",
+   "a": "Not from the public pricing page. TalentSearch profile views come bundled with job slots on Starter and Standard, and the Single Job Slot excludes candidate search. If search is all you want, a sourcing tool such as Juicebox or Noon sells that without posting slots."
+  },
+  {
+   "q": "Which Dice alternative is best for startups?",
+   "a": "Wellfound is built for startups. It offers free job posts, AI sourcing through Reach from $0 to $199 per seat per month, and a dedicated recruiter through Autopilot. More options are on our <a href='/best-for/startups/'>startup recruiting tools</a> page."
+  },
+  {
+   "q": "Does LinkedIn Jobs replace Dice for technical roles?",
+   "a": "It can for roles that draw from a broad professional audience. LinkedIn's posting page lists no public prices and points steady hirers to sales. Dice's pitch is a tech-only audience, so for niche skills many teams run both and compare qualified applicants per role."
+  }
+ ]
+}
 ]
