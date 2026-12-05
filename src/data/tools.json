@@ -1156,7 +1156,7 @@
   "bestFor": "hiring and paying remote staff in countries where you have no entity",
   "teamSize": "1\u20135,000 employees",
   "trial": "Free HRIS tier",
-  "useCases": [
+  "useCases": ["trinet-alternatives", 
    "employer-of-record-services",
    "remote-hiring",
    "startups",
@@ -3881,7 +3881,7 @@
   "bestFor": "growing US companies that want HR, payroll, IT and recruiting on one employee record",
   "teamSize": "10 to 5,000+ employees",
   "trial": "Demo and custom quote",
-  "useCases": [
+  "useCases": ["trinet-alternatives", 
    "deel-alternatives",
    "workday-alternatives",
    "bamboohr-alternatives"
@@ -3951,7 +3951,7 @@
   "bestFor": "US small and midsize businesses that hire hourly and frontline staff",
   "teamSize": "1 to 1,000+ employees",
   "trial": "Guided tour and demo",
-  "useCases": [
+  "useCases": ["trinet-alternatives", 
    "bamboohr-alternatives",
    "rippling-alternatives"
   ],
@@ -3986,7 +3986,7 @@
   "bestFor": "US small businesses that want benefits, compliance and an applicant tracker in one PEO",
   "teamSize": "1 to 500 employees",
   "trial": "Demo; no free trial",
-  "useCases": [
+  "useCases": ["trinet-alternatives", 
    "gusto-alternatives",
    "rippling-alternatives"
   ],
@@ -4020,7 +4020,7 @@
   "bestFor": "Businesses with 1 to 49 employees that want a large payroll provider and phone support",
   "teamSize": "1 to 49 employees",
   "trial": "Promotional free payroll months; quote based",
-  "useCases": [
+  "useCases": ["trinet-alternatives", 
    "gusto-alternatives",
    "rippling-alternatives"
   ],
@@ -5376,7 +5376,7 @@
   "bestFor": "US small businesses that want payroll, benefits and basic HR without a sales call",
   "teamSize": "Small and midsize US businesses",
   "trial": "Self serve signup; cancel any time",
-  "useCases": [
+  "useCases": ["trinet-alternatives", 
    "hr-software-for-small-business"
   ],
   "verdict": "Gusto is the default first HR system for a small US company: published prices, full service payroll tax filing and enough HR tooling to cover the first few dozen hires.",
