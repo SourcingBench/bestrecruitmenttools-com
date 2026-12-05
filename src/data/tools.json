@@ -229,7 +229,8 @@
    "linkedin-recruiter-alternatives",
    "ai-interview-tools",
    "zoominfo-alternatives-for-recruiters",
-   "apollo-alternatives-for-recruiting"
+   "apollo-alternatives-for-recruiting",
+   "angellist-alternatives"
   ],
   "verdict": "Noon is an autonomous sourcing agent: you describe the role, it searches, ranks and verifies contact details, then runs personalised email and SMS outreach and hands you replies. It replaces the first three hours of a recruiter's day rather than making them faster.",
   "standout": "Runs the full source-to-reply loop over email and SMS, and bundles a voice AI interviewer and interview notetaker for the candidates it finds",
@@ -554,7 +555,8 @@
   "trial": "One free post at a time",
   "useCases": [
    "tech-hiring",
-   "small-business"
+   "small-business",
+   "angellist-alternatives"
   ],
   "verdict": "For salaried professional roles LinkedIn Jobs produces the most relevant applicants of any board; one free posting at a time and pay-per-click promotion keep it accessible to small employers.",
   "standout": "Applicant relevance for professional roles and 'Easy Apply' volume",
@@ -624,7 +626,8 @@
    "startups",
    "tech-hiring",
    "free-recruitment-tools",
-   "linkedin-recruiter-alternatives"
+   "linkedin-recruiter-alternatives",
+   "angellist-alternatives"
   ],
   "verdict": "Wellfound (formerly AngelList Talent) is the best free place for a startup to post, because its candidates self-select for early-stage risk and equity; paid sourcing and a curated marketplace sit on top.",
   "standout": "Free postings to an audience that actually wants startup jobs",
@@ -3812,7 +3815,8 @@
   "teamSize": "Investor networks and communities",
   "trial": "Demo only",
   "useCases": [
-   "job-board-software"
+   "job-board-software",
+   "angellist-alternatives"
   ],
   "verdict": "Getro is the specialist for portfolio and network job boards rather than paid posting boards.",
   "standout": "Network job board that aggregates jobs from member companies, plus warm introduction tools",
@@ -4530,8 +4534,9 @@
     "teamSize": "Any",
     "trial": "Free plan",
     "useCases": [
-      "handshake-alternatives"
-    ],
+      "handshake-alternatives",
+      "angellist-alternatives"
+  ],
     "verdict": "Handshake is the default early career network in the US, with a free Basic plan, a $450 a month Pro plan and paid promoted jobs.",
     "standout": "Largest US student network with a free tier",
     "weakness": "Free plan caps messaging at 10 a month",
@@ -5871,5 +5876,73 @@
    "homebase",
    "when-i-work"
   ]
- }
+ },
+{
+  "slug": "work-at-a-startup",
+  "name": "Work at a Startup (YC Jobs)",
+  "website": "https://www.ycombinator.com/jobs",
+  "category": "Job boards & advertising",
+  "rating": 4.1,
+  "priceTier": "$",
+  "priceNote": "No employer pricing on the jobs page; candidate profiles are free",
+  "bestFor": "Y Combinator companies hiring engineers, designers, product and sales staff",
+  "teamSize": "YC-backed startups",
+  "trial": "Free candidate profiles",
+  "useCases": [
+    "angellist-alternatives"
+  ],
+  "verdict": "Work at a Startup is the most targeted channel for YC companies, because it lists only YC startups and lets founders contact candidates from a shared profile pool.",
+  "standout": "One candidate profile applies across thousands of YC startup jobs, and founders can reach out directly",
+  "weakness": "Open only to YC companies, with no published employer pricing",
+  "overview": "Y Combinator's jobs board lets candidates apply to thousands of startup jobs with a single profile. Founders can contact candidates directly, and people already working at a YC startup can browse privately. Listings show the company's YC batch and a salary range, and roles are grouped by category and by city, including San Francisco, New York, Austin and remote.\n\nThe board covers only YC companies. Candidates can also get personalized resume feedback and job recommendations.",
+  "pros": [
+    "Audience browsing only YC companies",
+    "Salary ranges shown on listings",
+    "Founders can contact candidates directly"
+  ],
+  "cons": [
+    "Closed to non-YC startups",
+    "No employer pricing or feature list on the page",
+    "Engineering roles are the most prominent category"
+  ],
+  "alternatives": [
+    "wellfound",
+    "linkedin-jobs"
+  ],
+  "startingPrice": null
+},
+{
+  "slug": "welcome-to-the-jungle",
+  "name": "Welcome to the Jungle",
+  "website": "https://www.welcometothejungle.com/en",
+  "category": "Job boards & advertising",
+  "rating": 3.8,
+  "priceTier": "$$",
+  "priceNote": "A pricing page is linked from the homepage; no figures shown on the homepage",
+  "bestFor": "companies that want to win tech candidates with rich employer profiles",
+  "teamSize": "Companies hiring in France, the UK and the US",
+  "trial": "Not stated on homepage",
+  "useCases": [
+    "angellist-alternatives"
+  ],
+  "verdict": "Welcome to the Jungle is a culture-led job board where company profiles with photos, videos and stats do much of the selling.",
+  "standout": "Detailed company profiles that let candidates judge culture before applying",
+  "weakness": "Named markets are France, the UK and the US, and prices are not shown on the homepage",
+  "overview": "Welcome to the Jungle matches candidates with jobs, with an emphasis on tech roles. Candidates can explore more than 6,000 company profiles that include photos, videos and stats. Job seekers can also complete a profile so recruiters searching for their skills can find them, and an AI Candidate Coach is offered to job seekers.\n\nThe site says 4,500 companies across France, the UK and the US use it to hire, and that 82% of users say it helped them choose the right company. Employer products listed are the Welcome Hiring Suite and employer branding.",
+  "pros": [
+    "Rich company profiles with photos and video",
+    "Recruiters can search candidate profiles by skill",
+    "Candidate-side AI coaching and matching"
+  ],
+  "cons": [
+    "Prices not shown on the homepage",
+    "Two of three named markets are European",
+    "Profile quality depends on the effort a company puts in"
+  ],
+  "alternatives": [
+    "wellfound",
+    "linkedin-jobs"
+  ],
+  "startingPrice": null
+}
 ]

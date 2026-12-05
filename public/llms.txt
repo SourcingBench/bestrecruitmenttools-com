@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 169 tools rated 1–5; 70 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 171 tools rated 1–5; 71 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -87,6 +87,7 @@
 - [Best Otter.ai alternatives for recruiting teams](https://bestrecruitmenttools.com/best-for/otter-ai-alternatives/): 1. Fathom, 2. Fireflies, 3. Metaview, 4. Granola, 5. Read AI
 - [Best Connecteam alternatives for hourly and shift-based teams](https://bestrecruitmenttools.com/best-for/connecteam-alternatives/): 1. Homebase, 2. When I Work, 3. Deputy, 4. Sling, 5. 7shifts, 6. Workstream
 - [Best Dice alternatives for tech recruiters](https://bestrecruitmenttools.com/best-for/dice-alternatives/): 1. Wellfound, 2. Noon, 3. LinkedIn Jobs, 4. Juicebox, 5. Indeed
+- [Best AngelList alternatives for startup hiring](https://bestrecruitmenttools.com/best-for/angellist-alternatives/): 1. Wellfound, 2. Work at a Startup (YC Jobs), 3. Noon, 4. Welcome to the Jungle, 5. Getro, 6. LinkedIn Jobs, 7. Handshake
 
 ## Comparisons
 
@@ -268,10 +269,12 @@
 - [VidCruiter](https://bestrecruitmenttools.com/reviews/vidcruiter/): Video interviewing, 4.3/5, $$$, best for teams that want recorded, live and structured interviews plus scheduling and an ATS in one platform.
 - [Vitay](https://bestrecruitmenttools.com/reviews/vitay/): Reference checking, 4.0/5, $$, best for Staffing agencies and healthcare staffing firms checking references at volume.
 - [VONQ](https://bestrecruitmenttools.com/reviews/vonq/): Programmatic job advertising, 4.0/5, $$, best for European employers and ATS vendors that want job marketing embedded in their workflow.
+- [Welcome to the Jungle](https://bestrecruitmenttools.com/reviews/welcome-to-the-jungle/): Job boards & advertising, 3.8/5, $$, best for companies that want to win tech candidates with rich employer profiles.
 - [Wellfound](https://bestrecruitmenttools.com/reviews/wellfound/): Job boards & advertising, 3.9/5, $, best for startups hiring candidates who want to work at startups.
 - [When I Work](https://bestrecruitmenttools.com/reviews/when-i-work/): Employee scheduling, 4.2/5, $, best for hourly teams in restaurants, retail, healthcare and call centers.
 - [Wiza](https://bestrecruitmenttools.com/reviews/wiza/): Contact data & outreach, 4.0/5, $$, best for recruiters who want unlimited email reveals instead of rationing credits.
 - [Wonderkind](https://bestrecruitmenttools.com/reviews/wonderkind/): Social recruitment advertising, 4.0/5, $$, best for teams that need passive candidates from Meta, TikTok and Snap rather than job board traffic.
+- [Work at a Startup (YC Jobs)](https://bestrecruitmenttools.com/reviews/work-at-a-startup/): Job boards & advertising, 4.1/5, $, best for Y Combinator companies hiring engineers, designers, product and sales staff.
 - [Workable](https://bestrecruitmenttools.com/reviews/workable/): Applicant tracking, 4.2/5, $$, best for small businesses that want publishing + ATS fast.
 - [Workday VNDLY](https://bestrecruitmenttools.com/reviews/workday-vndly/): Vendor management system, 4.4/5, $$$$, best for Workday HCM customers that want contingent workers in the same system as employees.
 - [Workleap](https://bestrecruitmenttools.com/reviews/workleap/): Employee engagement and performance, 4.5/5, $$, best for Survey led teams that want managers to act on pulse results.
