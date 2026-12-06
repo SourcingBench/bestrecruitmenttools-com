@@ -612,6 +612,7 @@
    "volume": 10,
    "noon_target": null,
    "status": "published", "slug": "insperity-alternatives", "date": "2026-12-06"
-  }
- ]
+  },
+  {"id": "brt-065", "family": "ranked-use-case", "keyword": "toptal alternatives", "volume": 210, "noon_target": null, "status": "published", "slug": "toptal-alternatives", "date": "2026-12-06"}
+]
 }
