@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 171 tools rated 1–5; 72 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 172 tools rated 1–5; 73 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -89,6 +89,7 @@
 - [Best Dice alternatives for tech recruiters](https://bestrecruitmenttools.com/best-for/dice-alternatives/): 1. Wellfound, 2. Noon, 3. LinkedIn Jobs, 4. Juicebox, 5. Indeed
 - [Best AngelList alternatives for startup hiring](https://bestrecruitmenttools.com/best-for/angellist-alternatives/): 1. Wellfound, 2. Work at a Startup (YC Jobs), 3. Noon, 4. Welcome to the Jungle, 5. Getro, 6. LinkedIn Jobs, 7. Handshake
 - [Best TriNet alternatives for small and midsize businesses](https://bestrecruitmenttools.com/best-for/trinet-alternatives/): 1. Justworks, 2. Rippling, 3. RUN Powered by ADP, 4. Gusto, 5. Paycor, 6. Deel
+- [Best Insperity alternatives for growing US employers](https://bestrecruitmenttools.com/best-for/insperity-alternatives/): 1. Justworks, 2. TriNet, 3. Rippling, 4. BambooHR, 5. Paycom
 
 ## Comparisons
 
@@ -265,6 +266,7 @@
 - [TestGorilla](https://bestrecruitmenttools.com/reviews/testgorilla/): Skills assessment, 4.0/5, $, best for non-technical skills and cognitive tests for small businesses.
 - [Textio](https://bestrecruitmenttools.com/reviews/textio/): Job description and recruiting content software, 4.4/5, $$$, best for talent teams that want scored, inclusive job posts and a shared library of approved descriptions.
 - [Toptal](https://bestrecruitmenttools.com/reviews/toptal/): Vetted freelance network, 4.3/5, $$$, best for Companies that need senior developers, designers, finance or product experts quickly.
+- [TriNet](https://bestrecruitmenttools.com/reviews/trinet/): PEO with HR platform, 4.1/5, $$, best for US small and midsize businesses wanting co-employment benefits, payroll and compliance plus AI employee self-service.
 - [Upwork](https://bestrecruitmenttools.com/reviews/upwork/): Open freelance marketplace, 4.2/5, $$, best for Companies hiring freelancers for ongoing hourly or milestone work across many skills.
 - [Vervoe](https://bestrecruitmenttools.com/reviews/vervoe/): Skills assessment, 4.0/5, $$, best for job simulations that show how a candidate would do the actual work.
 - [VidCruiter](https://bestrecruitmenttools.com/reviews/vidcruiter/): Video interviewing, 4.3/5, $$$, best for teams that want recorded, live and structured interviews plus scheduling and an ATS in one platform.

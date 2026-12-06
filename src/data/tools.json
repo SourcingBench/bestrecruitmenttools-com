@@ -3881,7 +3881,8 @@
   "bestFor": "growing US companies that want HR, payroll, IT and recruiting on one employee record",
   "teamSize": "10 to 5,000+ employees",
   "trial": "Demo and custom quote",
-  "useCases": ["trinet-alternatives", 
+  "useCases": ["insperity-alternatives",
+"trinet-alternatives", 
    "deel-alternatives",
    "workday-alternatives",
    "bamboohr-alternatives"
@@ -3986,7 +3987,8 @@
   "bestFor": "US small businesses that want benefits, compliance and an applicant tracker in one PEO",
   "teamSize": "1 to 500 employees",
   "trial": "Demo; no free trial",
-  "useCases": ["trinet-alternatives", 
+  "useCases": ["insperity-alternatives",
+"trinet-alternatives", 
    "gusto-alternatives",
    "rippling-alternatives"
   ],
@@ -4744,6 +4746,7 @@
   "teamSize": "50 to 10,000+ employees",
   "trial": "Demo on request",
   "useCases": [
+   "insperity-alternatives",
    "paychex-alternatives"
   ],
   "verdict": "Paycom is the pick for mid sized employers who want payroll errors caught by employees before the run closes.",
@@ -5411,6 +5414,7 @@
   "teamSize": "Small and midsize businesses",
   "trial": "Demo and quote",
   "useCases": [
+   "insperity-alternatives",
    "hr-software-for-small-business"
   ],
   "verdict": "BambooHR is the HR system people actually enjoy using: strong employee records, onboarding and, on higher tiers, performance and compensation tools.",
@@ -5944,5 +5948,39 @@
     "linkedin-jobs"
   ],
   "startingPrice": null
-}
+},
+ {
+  "slug": "trinet",
+  "name": "TriNet",
+  "website": "https://www.trinet.com/peo",
+  "category": "PEO with HR platform",
+  "rating": 4.1,
+  "priceTier": "$$",
+  "startingPrice": null,
+  "priceNote": "Quote only",
+  "bestFor": "US small and midsize businesses wanting co-employment benefits, payroll and compliance plus AI employee self-service",
+  "teamSize": "Small and medium size businesses",
+  "trial": "30 minute demo and tailored quote",
+  "useCases": [
+   "insperity-alternatives"
+  ],
+  "verdict": "TriNet is the PEO to quote when you want full co-employment and a lighter HR Plus tier from one vendor, with AI employee self-service.",
+  "standout": "AI tools let employees find pay details and submit time off requests on their own",
+  "weakness": "Quote only pricing tied to state and company size, with global services billed separately through Multiplier",
+  "overview": "TriNet's professional employer organization bundles benefits access, payroll, compliance support and HR professionals on one platform. AI-powered tools answer employee questions and handle pay lookups and time off requests, alongside a QuickBooks Online sync, curated health plans and a TriNet-sponsored 401(k).\n\nHR Plus is a separate tier of outsourced HR, payroll processing and payroll tax compliance. Pricing depends on state and company size, and international payroll runs through partner Multiplier under its own agreements and fees.",
+  "pros": [
+   "PEO and HR Plus tiers offer a choice of service level",
+   "AI self-service handles routine employee questions",
+   "QuickBooks Online sync for the general ledger"
+  ],
+  "cons": [
+   "No public list price",
+   "Global payroll requires a separate partner agreement",
+   "No applicant tracking system described on the PEO page"
+  ],
+  "alternatives": [
+   "justworks",
+   "rippling"
+  ]
+ }
 ]
