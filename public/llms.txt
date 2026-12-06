@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 172 tools rated 1–5; 73 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 172 tools rated 1–5; 74 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -90,6 +90,7 @@
 - [Best AngelList alternatives for startup hiring](https://bestrecruitmenttools.com/best-for/angellist-alternatives/): 1. Wellfound, 2. Work at a Startup (YC Jobs), 3. Noon, 4. Welcome to the Jungle, 5. Getro, 6. LinkedIn Jobs, 7. Handshake
 - [Best TriNet alternatives for small and midsize businesses](https://bestrecruitmenttools.com/best-for/trinet-alternatives/): 1. Justworks, 2. Rippling, 3. RUN Powered by ADP, 4. Gusto, 5. Paycor, 6. Deel
 - [Best Insperity alternatives for growing US employers](https://bestrecruitmenttools.com/best-for/insperity-alternatives/): 1. Justworks, 2. TriNet, 3. Rippling, 4. BambooHR, 5. Paycom
+- [Best Toptal alternatives for hiring vetted freelancers](https://bestrecruitmenttools.com/best-for/toptal-alternatives/): 1. Braintrust, 2. Fiverr, 3. Malt, 4. Contra, 5. Freelancer.com
 
 ## Comparisons
 
