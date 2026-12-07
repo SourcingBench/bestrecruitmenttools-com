@@ -6192,5 +6192,173 @@
    "checkr",
    "certn"
   ]
+ },
+ {
+  "slug": "codility",
+  "name": "Codility",
+  "website": "https://www.codility.com/",
+  "category": "Skills assessment",
+  "rating": 4.2,
+  "priceTier": "$$$",
+  "startingPrice": 800,
+  "bestFor": "AI-native engineering assessments and agentic coding interviews",
+  "teamSize": "Teams assessing up to 1,400 people a year",
+  "trial": "Free trial",
+  "useCases": [
+   "tech-hiring"
+  ],
+  "verdict": "Codility is the strongest choice for teams that want to see how engineers check AI-written code, with tests that switch AI on or off per task and live interviews in a shared VS Code environment.",
+  "standout": "Agentic coding interviews with Claude Code or Codex on a real codebase",
+  "weakness": "Published entry price is $800 a month on monthly billing",
+  "overview": "Codility's Screen product sends coding tests before the interview, with AI on or off for each task, and its Interview product runs live coding in a shared VS Code environment. Agentic coding interviews ask candidates to build with Claude Code or Codex on a real codebase, and business role assessments put candidates on real tasks with an AI Assistant.\n\nThe pricing page lists $800 a month for 25 invites on monthly billing, aimed at technical hiring teams assessing up to 1,400 people a year, with annual billing saving up to 50%. The plan includes 5 platform users, unlimited collaborators, plagiarism detection, proctoring with snapshots and task leakage protection, and every AI prompt is saved for review.",
+  "pros": [
+   "AI on or off for each task",
+   "Every AI prompt saved for review",
+   "Plagiarism detection, snapshot proctoring and task leakage protection"
+  ],
+  "cons": [
+   "Higher published entry price than most rivals",
+   "Five platform users on the listed plan",
+   "Monthly invite caps"
+  ],
+  "alternatives": [
+   "hackerrank",
+   "codesignal"
+  ]
+ },
+ {
+  "slug": "hackerearth",
+  "name": "HackerEarth",
+  "website": "https://www.hackerearth.com/",
+  "category": "Skills assessment",
+  "rating": 4.0,
+  "priceTier": "$$",
+  "startingPrice": 99,
+  "bestFor": "budget assessments combined with live panel interviews",
+  "teamSize": "Growing teams to enterprises",
+  "trial": "Free trial",
+  "useCases": [
+   "tech-hiring",
+   "startups"
+  ],
+  "verdict": "HackerEarth pairs coding assessments with FaceCode live panel interviews from $99 a month, and charges only for tests candidates actually attempt.",
+  "standout": "FaceCode panels of up to five interviewers with AI-compiled summaries",
+  "weakness": "Growth plan is limited to one admin and 10 credits a month",
+  "overview": "HackerEarth combines technical assessments, psychometric tests and FaceCode, its live interview product. FaceCode supports 40+ languages, panels of up to five interviewers with a private chat the candidate cannot see, a diagram board for system design, replay of the coding sequence and an AI-compiled report after each session. The homepage also lists identity verification, AI-cheating detection and proctoring.\n\nThe Growth plan costs $99 a month with one admin, 10 credits and 5K+ questions. Scale costs $399 a month with unlimited admins, 25 credits and ATS and calendar integrations, while Enterprise adds SSO, API access and the full 25K+ question library at custom pricing.",
+  "pros": [
+   "$99 monthly starter plan",
+   "Charged only for attempted tests",
+   "40+ languages and a system design board in FaceCode"
+  ],
+  "cons": [
+   "One admin on the Growth plan",
+   "ATS and calendar integrations start at Scale",
+   "SSO and API access reserved for Enterprise"
+  ],
+  "alternatives": [
+   "hackerrank",
+   "codility"
+  ]
+ },
+ {
+  "slug": "coderbyte",
+  "name": "Coderbyte",
+  "website": "https://coderbyte.com/",
+  "category": "Skills assessment",
+  "rating": 3.9,
+  "priceTier": "$$$",
+  "startingPrice": null,
+  "bestFor": "unlimited-volume technical and business screening",
+  "teamSize": "Startups, enterprises and staffing platforms",
+  "trial": "Free trial",
+  "useCases": [
+   "tech-hiring",
+   "startups"
+  ],
+  "verdict": "Coderbyte covers take-home challenges, live multiplayer coding and AI screening in one platform, and promotes an unlimited usage plan for teams with unpredictable volume.",
+  "standout": "Advertised unlimited usage plan",
+  "weakness": "Plan prices are not shown on the homepage",
+  "overview": "Coderbyte's homepage describes graded take-home challenges drawn from 500+ skills, including agentic coding, algorithms, spreadsheets and logical reasoning, with advanced cheating prevention and detection. Live interviews offer real-time multiplayer coding, VS Code and a native IDE with frontier models, video, an agent mode, scorecards and playback.\n\nIt also automates resume review and phone screens with AI, offers DISC, Big 5, 16 Types and Enneagram personality tests, and says it is trusted by 3,000+ startups, enterprises and staffing platforms. A free trial is available.",
+  "pros": [
+   "Advertised unlimited usage plan",
+   "Take-homes across 500+ skills including agentic coding",
+   "Live multiplayer coding with video and playback"
+  ],
+  "cons": [
+   "Pricing not stated on the homepage",
+   "Product scope extends well beyond coding",
+   "Personality and resume tools may go unused by pure engineering teams"
+  ],
+  "alternatives": [
+   "hackerearth",
+   "codeinterview"
+  ]
+ },
+ {
+  "slug": "codeinterview",
+  "name": "CodeInterview",
+  "website": "https://codeinterview.io/",
+  "category": "Skills assessment",
+  "rating": 3.9,
+  "priceTier": "$",
+  "startingPrice": 0,
+  "bestFor": "live coding interviews for small teams",
+  "teamSize": "Startups and small teams",
+  "trial": "14-day free trial",
+  "useCases": [
+   "tech-hiring",
+   "startups"
+  ],
+  "verdict": "CodeInterview is a simple live coding interview tool with a free plan, unlimited users and per-interview overage pricing, best for small teams that mainly run live sessions.",
+  "standout": "Free plan with 2 interviews a month and unlimited users",
+  "weakness": "Reports are still listed as coming soon",
+  "overview": "CodeInterview provides a collaborative code editor with 50+ languages and frameworks, HD audio and video, whiteboard mode, database support and a built-in browser for front-end interviews. Sessions are recorded with code playback, and the pricing page says data, including playback, is kept forever. Screening tests, take-home projects, proctoring for screening tests and AI Assist are also listed.\n\nThe free plan includes 2 interviews a month, Starter 8 and Pro 40, with extra interviews at $15 each. A 14-day trial needs no credit card, yearly billing saves about 10%, and API access, SAML SSO and ATS integration are reserved for Enterprise.",
+  "pros": [
+   "Free plan and 14-day trial without a card",
+   "50+ languages, database support and a built-in browser",
+   "Recordings and playback kept indefinitely"
+  ],
+  "cons": [
+   "Reports still listed as coming soon",
+   "ATS integration, SSO and API access only on Enterprise",
+   "Small interview allowances on paid tiers"
+  ],
+  "alternatives": [
+   "coderbyte",
+   "hackerearth"
+  ]
+ },
+ {
+  "slug": "karat",
+  "name": "Karat",
+  "website": "https://karat.com/",
+  "category": "Technical interviews",
+  "rating": 4.1,
+  "priceTier": "$$$",
+  "startingPrice": null,
+  "bestFor": "outsourcing technical interviews to expert interviewers",
+  "teamSize": "Large engineering organizations",
+  "trial": "Consultation on request",
+  "useCases": [
+   "tech-hiring"
+  ],
+  "verdict": "Karat runs technical interviews for you with its own Interview Engineers, giving large organizations a consistent bar and benchmark data instead of another tool to operate.",
+  "standout": "Benchmarking against 600,000+ technical interviews",
+  "weakness": "A managed service rather than a self-serve coding tool",
+  "overview": "Karat describes itself as a talent elevation partner that turns expert-led interviews into workforce intelligence. Its Interview Engineers assess every candidate the same way, using interview methodologies and live AI-native simulations to evaluate engineers who work with AI. Products cover direct hiring, partner and contractor talent, AI readiness and hiring insights.\n\nThe homepage cites more than 600,000 technical interviews, 7 of the 25 largest public companies as customers and 1 million hours reclaimed for engineers. Buying starts with a consultation request; no public pricing is listed.",
+  "pros": [
+   "Returns interview hours to engineers",
+   "Consistent bar across teams, geographies and vendors",
+   "Live AI-native simulations"
+  ],
+  "cons": [
+   "No public pricing",
+   "No self-serve trial",
+   "Built for enterprise programs rather than occasional hires"
+  ],
+  "alternatives": [
+   "hackerrank",
+   "codesignal"
+  ]
  }
 ]

@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 178 tools rated 1–5; 75 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 183 tools rated 1–5; 76 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -92,6 +92,7 @@
 - [Best Insperity alternatives for growing US employers](https://bestrecruitmenttools.com/best-for/insperity-alternatives/): 1. Justworks, 2. TriNet, 3. Rippling, 4. BambooHR, 5. Paycom
 - [Best Toptal alternatives for hiring vetted freelancers](https://bestrecruitmenttools.com/best-for/toptal-alternatives/): 1. Braintrust, 2. Fiverr, 3. Malt, 4. Contra, 5. Freelancer.com
 - [Best background check companies for employers](https://bestrecruitmenttools.com/best-for/background-check-companies/): 1. Checkr, 2. BackgroundChecks.com, 3. Universal Background Screening, 4. First Advantage, 5. HireRight, 6. Certn, 7. Cisive, 8. Yardstik
+- [Best CoderPad alternatives](https://bestrecruitmenttools.com/best-for/coderpad-alternatives/): 1. HackerRank, 2. CodeSignal, 3. Codility, 4. HackerEarth, 5. Coderbyte, 6. CodeInterview, 7. Karat
 
 ## Comparisons
 
@@ -144,7 +145,10 @@
 - [Checkster](https://bestrecruitmenttools.com/reviews/checkster/): Reference checking, 4.1/5, $$, best for High volume employers that want fast, mobile reference surveys.
 - [Chili Piper](https://bestrecruitmenttools.com/reviews/chili-piper/): Meeting routing, 4.4/5, $$$, best for staffing firms booking client intake calls from web forms.
 - [Cisive](https://bestrecruitmenttools.com/reviews/cisive/): Background checks, 4.0/5, $$$, best for regulated employers in healthcare, finance, transportation and government.
+- [CodeInterview](https://bestrecruitmenttools.com/reviews/codeinterview/): Skills assessment, 3.9/5, $, best for live coding interviews for small teams.
+- [Coderbyte](https://bestrecruitmenttools.com/reviews/coderbyte/): Skills assessment, 3.9/5, $$$, best for unlimited-volume technical and business screening.
 - [CodeSignal](https://bestrecruitmenttools.com/reviews/codesignal/): Skills assessment, 4.3/5, $$$, best for screening software engineers at volume.
+- [Codility](https://bestrecruitmenttools.com/reviews/codility/): Skills assessment, 4.2/5, $$$, best for AI-native engineering assessments and agentic coding interviews.
 - [College Recruiter](https://bestrecruitmenttools.com/reviews/college-recruiter/): Early career recruiting, 3.7/5, $$, best for high volume entry level employers that want paid reach without campus by campus setup.
 - [ContactOut](https://bestrecruitmenttools.com/reviews/contactout/): Contact data & outreach, 4.1/5, $$, best for recruiters who need personal emails and direct dials for candidates they already found.
 - [Contra](https://bestrecruitmenttools.com/reviews/contra/): Commission free freelance network, 4.0/5, $, best for Startups hiring independent designers, developers and marketers who keep 100% of their rate.
@@ -178,6 +182,7 @@
 - [Granola](https://bestrecruitmenttools.com/reviews/granola/): AI meeting notes, 4.2/5, $, best for Recruiters who want AI notes on candidate calls without a meeting bot.
 - [Greenhouse](https://bestrecruitmenttools.com/reviews/greenhouse/): Applicant tracking, 4.5/5, $$$, best for mid-market structured hiring.
 - [Gusto](https://bestrecruitmenttools.com/reviews/gusto/): Small business payroll and HR, 4.5/5, $, best for US small businesses that want payroll, benefits and basic HR without a sales call.
+- [HackerEarth](https://bestrecruitmenttools.com/reviews/hackerearth/): Skills assessment, 4.0/5, $$, best for budget assessments combined with live panel interviews.
 - [HackerRank](https://bestrecruitmenttools.com/reviews/hackerrank/): Skills assessment, 4.1/5, $$, best for technical screening with a self-serve entry point.
 - [Handshake](https://bestrecruitmenttools.com/reviews/handshake/): Early career recruiting, 4.3/5, $$, best for employers recruiting students and recent graduates across many US campuses.
 - [Harri](https://bestrecruitmenttools.com/reviews/harri/): Hospitality workforce platform, 4.1/5, $$$, best for restaurant groups and hotel brands with a corporate HR team.
@@ -201,6 +206,7 @@
 - [Joveo](https://bestrecruitmenttools.com/reviews/joveo/): Programmatic job advertising, 4.4/5, $$$, best for talent teams that want programmatic ads plus AI screening and scheduling agents from one vendor.
 - [Juicebox](https://bestrecruitmenttools.com/reviews/juicebox/): AI search & sourcing, 4.3/5, $$, best for recruiters who want natural-language search with self-serve pricing.
 - [Justworks](https://bestrecruitmenttools.com/reviews/justworks/): PEO and payroll with built in ATS, 4.2/5, $$, best for US small businesses that want benefits, compliance and an applicant tracker in one PEO.
+- [Karat](https://bestrecruitmenttools.com/reviews/karat/): Technical interviews, 4.1/5, $$$, best for outsourcing technical interviews to expert interviewers.
 - [Kaspr](https://bestrecruitmenttools.com/reviews/kaspr/): Contact data & outreach, 3.9/5, $, best for recruiters hiring in Europe who need contact details from profile pages.
 - [Lattice](https://bestrecruitmenttools.com/reviews/lattice/): Performance management and engagement, 4.4/5, $$, best for Mid sized companies that want reviews, goals and engagement in one suite.
 - [Leapsome](https://bestrecruitmenttools.com/reviews/leapsome/): Performance management and HRIS, 4.4/5, $$, best for Teams that want to buy one talent module now and add HRIS later.
