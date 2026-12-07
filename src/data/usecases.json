@@ -6504,5 +6504,113 @@
     "a": "Not directly. Its homepage now describes helping frontier labs improve AI models and enterprises deploy agentic systems, with dataset samples and an expert network as its main offers. For vetted developers, Lemon.io and Gun.io are closer substitutes."
    }
   ]
+ },
+ {
+  "slug": "background-check-companies",
+  "updated": "2026-12-07",
+  "title": "Best background check companies for employers",
+  "short": "Background check companies",
+  "seoTitle": "Background Check Companies (2026): 8 Compared on Price",
+  "h1": "Background check companies: 8 employment screeners compared on published prices, turnaround and who owns whom",
+  "description": "Eight employment background check companies compared on published prices, turnaround claims and ownership, from Checkr's $29.99 package to First Advantage, HireRight and Yardstik. Checked December 2026.",
+  "intro": "<p>Checkr is the background check company most hiring teams should price first, because it publishes what a check costs. Its <a href='https://checkr.com/pricing' target='_blank' rel='noopener'>pricing page</a> lists Basic at $29.99, Essential at $59.99 and Complete at $94.99 per report, with pass through court and county fees added on top. Most of its large competitors ask you to talk to sales.</p><p>The second thing to know before comparing vendors is who owns whom. Several familiar names now sit inside bigger companies:</p><ul><li><a href='https://www.sterlingcheck.com/' target='_blank' rel='noopener'>Sterling now states on its own site</a> that it is part of First Advantage.</li><li><a href='https://www.backgroundchecks.com/company' target='_blank' rel='noopener'>BackgroundChecks.com describes itself</a> as a HireRight company.</li><li>The old Orange Tree Employment Screening domain now redirects to <a href='https://www.accurate.com/' target='_blank' rel='noopener'>Accurate</a>.</li></ul><p>So the market has fewer independent choices than a search result suggests. Below are eight companies ranked for a typical US employer, with prices and turnaround claims taken from each vendor's site on December 7, 2026. Every figure is the vendor's own claim.</p>",
+  "ranked": [
+   {
+    "slug": "checkr",
+    "why": "<p><a href='/reviews/checkr/'>Checkr</a> earns the top spot on transparency. The <a href='https://checkr.com/pricing' target='_blank' rel='noopener'>Checkr pricing page</a> breaks its packages down by search: Basic covers an SSN trace, sex offender registry, global watchlist and national criminal search; Essential adds identity verification and unlimited county criminal searches; Complete adds state and federal criminal searches. Enterprise plans add automated adjudication and integrations with more than 200 applicant tracking systems.</p><p>A small detail worth noticing: <a href='https://www.goodhire.com/pricing/' target='_blank' rel='noopener'>GoodHire's pricing page</a> shows three tiers at exactly the same $29.99, $59.99 and $94.99 price points, so the two are hard to separate on cost alone.</p>",
+    "ai": "Automated adjudication rules can sort clear reports from ones that need review, and the API pushes status back into your ATS.",
+    "human": "Setting adjudication rules, reviewing flagged records and running the FCRA adverse action steps."
+   },
+   {
+    "slug": "backgroundchecks-com",
+    "why": "<p>For a business ordering a handful of checks a year, <a href='/reviews/backgroundchecks-com/'>BackgroundChecks.com</a> removes the sales call. Its <a href='https://www.backgroundchecks.com/' target='_blank' rel='noopener'>homepage</a> starts pricing at $29.99 per check, with no contracts or minimums, and says most reports come back in under 48 hours.</p><p>Its company page says it is a HireRight company and draws on HireRight's data. That gives a small employer a path to grow into the parent's enterprise product without changing data sources.</p>",
+    "ai": "Online ordering, candidate invitations and API or payroll integrations handle intake.",
+    "human": "Choosing the package, deciding what counts as disqualifying and handling disputes."
+   },
+   {
+    "slug": "universal-background-screening",
+    "why": "<p><a href='/reviews/universal-background-screening/'>Universal Background Screening</a> is the pick for staffing firms and healthcare employers that care most about speed. Its <a href='https://universalbackground.com/' target='_blank' rel='noopener'>homepage</a> claims more than 97% of public record checks finish in one day. The <a href='https://universalbackground.com/about-us/' target='_blank' rel='noopener'>about page</a> says it has operated since 1972 and was a founding member of the Professional Background Screening Association in 2003.</p><p>It connects natively with more than 50 ATS and HRIS platforms, including Bullhorn, Workday, Greenhouse and iCIMS. Pricing is by quote.</p>",
+    "ai": "ATS integrations trigger orders and return status automatically; consent and adverse action forms are built in.",
+    "human": "A dedicated account team handles program design; your team decides on results."
+   },
+   {
+    "slug": "first-advantage",
+    "why": "<p><a href='/reviews/first-advantage/'>First Advantage</a> is now the largest home for former Sterling customers. Its <a href='https://fadv.com/' target='_blank' rel='noopener'>homepage</a> reports more than 80,000 customers, 66% of the Fortune 100 and coverage in more than 200 countries and territories, and says 90% of US criminal screens close in one day.</p><p>It lists more than 100 ATS and HCM integrations. If you were a Sterling customer, ask your account manager which contract terms carried over.</p>",
+    "ai": "Identity verification starts in seconds, and AI assisted tools flag possible candidate fraud.",
+    "human": "Program design, adjudication policy and compliance review across countries."
+   },
+   {
+    "slug": "hireright",
+    "why": "<p><a href='/reviews/hireright/'>HireRight</a> suits global employers that already run an enterprise HCM. Its <a href='https://www.hireright.com/' target='_blank' rel='noopener'>homepage</a> claims 85M+ people screened a year and roughly half of the Fortune 100 as customers. Its <a href='https://www.hireright.com/company' target='_blank' rel='noopener'>company page</a> describes one platform across more than 200 countries and territories with more than 70 ATS integrations.</p><p>Pricing is quote based. The self serve route sits with its BackgroundChecks.com brand.</p>",
+    "ai": "Orders and status sync with the ATS or HCM; workflows route international checks by country.",
+    "human": "Defining the screening program per region and reviewing results."
+   },
+   {
+    "slug": "certn",
+    "why": "<p><a href='/reviews/certn/'>Certn</a> is the strongest choice for Canadian hiring. Its <a href='https://certn.co/pricing/' target='_blank' rel='noopener'>pricing page</a> lists a Basic Canadian criminal record check at $24.99 and an Enhanced check at $29.99, both quoted at 4 to 72 hours, plus a $12.99 credit report and a $59.99 social media check. Prices are in Canadian dollars and pass through fees may apply.</p><p>One oddity: when we read the page it still advertised a new customer discount that expired September 30, 2025, so confirm current pricing at checkout.</p>",
+    "ai": "Machine learning scans public social media for risk indicators; identity verification runs instantly.",
+    "human": "Interpreting social media flags fairly and deciding which checks a role really needs."
+   },
+   {
+    "slug": "cisive",
+    "why": "<p><a href='/reviews/cisive/'>Cisive</a> is built for regulated hiring. Its <a href='https://www.cisive.com/about' target='_blank' rel='noopener'>about page</a> names healthcare, financial services, transportation and government as core markets and lists identity verification and continuous monitoring next to pre hire checks.</p><p>The <a href='https://www.cisive.com/' target='_blank' rel='noopener'>homepage</a> claims 99.9994% accuracy. That is a self reported figure, so ask how it is measured before you rely on it.</p>",
+    "ai": "Continuous monitoring watches for new records after hire and alerts the employer.",
+    "human": "Compliance decisions for regulated roles, including licensing and sanctions checks."
+   },
+   {
+    "slug": "yardstik",
+    "why": "<p><a href='/reviews/yardstik/'>Yardstik</a> is for companies that want screening inside their own product. Its <a href='https://yardstik.com/' target='_blank' rel='noopener'>homepage</a> offers embedded, white label screening and an open API, with prebuilt integrations including Fountain, Paylocity, Bullhorn, Avionte, iCIMS and Workday.</p><p>Its <a href='https://yardstik.com/sequential-screening/' target='_blank' rel='noopener'>sequential screening page</a> describes running checks in order and stopping once a candidate fails an earlier step, which can cut spend on high volume funnels.</p>",
+    "ai": "Sequential logic decides which check runs next; re-checks run on a schedule after hire.",
+    "human": "Setting the sequence rules and handling adverse action notices."
+   }
+  ],
+  "aiTableTitle": "What each background check company automates, and what your team still decides",
+  "sections": [
+   {
+    "h": "Prices and turnaround claims side by side",
+    "p": [
+     "Figures are from each vendor's own site. Blank price cells mean the vendor quotes through sales.",
+     "<table><thead><tr><th>Company</th><th>Lowest published price</th><th>Turnaround claim</th><th>Integrations claim</th><th>Ownership note</th></tr></thead><tbody><tr><td>Checkr</td><td>$29.99 per report</td><td>Not stated on pricing page</td><td>200+ ATS (enterprise)</td><td>Independent</td></tr><tr><td>BackgroundChecks.com</td><td>$29.99 per check</td><td>Most reports under 48 hours</td><td>APIs and payroll partners</td><td>A HireRight company</td></tr><tr><td>Universal Background Screening</td><td>Quote</td><td>97%+ of public record checks in one day</td><td>50+ ATS and HRIS</td><td>Independent</td></tr><tr><td>First Advantage</td><td>Quote</td><td>90% of US criminal screens in one day</td><td>100+ ATS and HCM</td><td>Now includes Sterling</td></tr><tr><td>HireRight</td><td>Quote</td><td>Not stated on homepage</td><td>70+ ATS and HCM</td><td>Parent of BackgroundChecks.com</td></tr><tr><td>Certn</td><td>CA$24.99 Canadian criminal check</td><td>4 to 72 hours</td><td>Not stated on pricing page</td><td>Independent</td></tr><tr><td>Cisive</td><td>Quote</td><td>Not stated on about page</td><td>Not stated on about page</td><td>Independent</td></tr><tr><td>Yardstik</td><td>Quote</td><td>Integrations live in days</td><td>Fountain, Bullhorn, Workday and more</td><td>Independent</td></tr></tbody></table>"
+    ]
+   },
+   {
+    "h": "Matching the company to how you hire",
+    "p": [
+     "If you hire fewer than a few dozen people a year in the US, start with Checkr or BackgroundChecks.com and pay per report. Staffing firms on Bullhorn should compare Universal Background Screening and Yardstik, which both name Bullhorn integrations. Multinational employers usually end up choosing between First Advantage and HireRight. Canadian hiring points to Certn.",
+     "Screening is only one step in the funnel. Our guides to <a href='/best-for/high-volume-hiring/'>high volume hiring tools</a> and <a href='/best-for/candidate-fraud-detection-tools/'>candidate fraud detection</a> cover what happens before a candidate reaches the check."
+    ]
+   },
+   {
+    "h": "The legal steps no vendor takes off your hands",
+    "p": [
+     "In the US, the Fair Credit Reporting Act requires written disclosure and consent before you order a report. If you plan to act on something in it, you must send a pre adverse action notice with a copy of the report and a summary of rights, then wait before making a final decision. Vendors supply the forms and timers, but the employer still makes and owns the decision.",
+     "Many states and cities also restrict when you can ask about criminal history. Check local fair chance rules before you set package defaults, and keep <a href='/best-for/reference-check-software/'>reference checks</a> separate from consumer reports."
+    ]
+   },
+   {
+    "h": "Questions to ask in a sales call",
+    "p": [
+     "Ask which court fees are passed through and what a typical county search adds. Ask whether international checks are run in house or through a partner. Ask for the median turnaround in your top five states, not the national average. If a vendor was acquired recently, ask whether your contract terms and integrations carry over."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much does an employment background check cost?",
+    "a": "Published entry prices cluster around $29.99 per report in the US, from Checkr, GoodHire and BackgroundChecks.com. More complete packages with county, state and federal searches run higher, such as Checkr's $94.99 Complete tier, plus court fees."
+   },
+   {
+    "q": "Is Sterling still a separate company?",
+    "a": "No. Sterling's site now states that Sterling is part of First Advantage, and screening is ordered through First Advantage."
+   },
+   {
+    "q": "Which background check company is best for staffing agencies?",
+    "a": "Universal Background Screening and Yardstik both name Bullhorn integrations and target staffing. First Advantage also runs a staffing program for larger firms."
+   },
+   {
+    "q": "Can a small business run a background check without a contract?",
+    "a": "Yes. BackgroundChecks.com advertises no contracts or minimums, and Checkr's Basic, Essential and Complete packages can be bought per report."
+   }
+  ]
  }
 ]

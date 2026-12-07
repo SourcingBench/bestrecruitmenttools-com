@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 172 tools rated 1–5; 74 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 178 tools rated 1–5; 75 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -91,6 +91,7 @@
 - [Best TriNet alternatives for small and midsize businesses](https://bestrecruitmenttools.com/best-for/trinet-alternatives/): 1. Justworks, 2. Rippling, 3. RUN Powered by ADP, 4. Gusto, 5. Paycor, 6. Deel
 - [Best Insperity alternatives for growing US employers](https://bestrecruitmenttools.com/best-for/insperity-alternatives/): 1. Justworks, 2. TriNet, 3. Rippling, 4. BambooHR, 5. Paycom
 - [Best Toptal alternatives for hiring vetted freelancers](https://bestrecruitmenttools.com/best-for/toptal-alternatives/): 1. Braintrust, 2. Fiverr, 3. Malt, 4. Contra, 5. Freelancer.com
+- [Best background check companies for employers](https://bestrecruitmenttools.com/best-for/background-check-companies/): 1. Checkr, 2. BackgroundChecks.com, 3. Universal Background Screening, 4. First Advantage, 5. HireRight, 6. Certn, 7. Cisive, 8. Yardstik
 
 ## Comparisons
 
@@ -126,6 +127,7 @@
 - [Appcast](https://bestrecruitmenttools.com/reviews/appcast/): Programmatic job advertising, 4.5/5, $$$, best for enterprise and high volume employers that judge job ads on hires, not clicks.
 - [Ashby](https://bestrecruitmenttools.com/reviews/ashby/): Applicant tracking, 4.7/5, $$, best for scaling startups.
 - [Avature](https://bestrecruitmenttools.com/reviews/avature/): Talent CRM, 4.2/5, $$$$, best for global employers that need configurable CRM, events and campus workflows.
+- [BackgroundChecks.com](https://bestrecruitmenttools.com/reviews/backgroundchecks-com/): Background checks, 4.1/5, $, best for small employers ordering a few checks without a contract.
 - [BambooHR](https://bestrecruitmenttools.com/reviews/bamboohr/): HR platform with built in ATS, 4.4/5, $$, best for Small and midsize companies that want a clean employee record, onboarding and reviews.
 - [Beamery](https://bestrecruitmenttools.com/reviews/beamery/): Talent CRM, 4.1/5, $$$$, best for large employers that nurture passive talent pools against skills data.
 - [Beeline](https://bestrecruitmenttools.com/reviews/beeline/): Vendor management system, 4.4/5, $$$, best for enterprises and mid sized companies that want separate products for complex programs, frontline shifts and independent contractors.
@@ -141,6 +143,7 @@
 - [Checkr](https://bestrecruitmenttools.com/reviews/checkr/): Background checks, 4.4/5, $, best for fast, API-driven background checks.
 - [Checkster](https://bestrecruitmenttools.com/reviews/checkster/): Reference checking, 4.1/5, $$, best for High volume employers that want fast, mobile reference surveys.
 - [Chili Piper](https://bestrecruitmenttools.com/reviews/chili-piper/): Meeting routing, 4.4/5, $$$, best for staffing firms booking client intake calls from web forms.
+- [Cisive](https://bestrecruitmenttools.com/reviews/cisive/): Background checks, 4.0/5, $$$, best for regulated employers in healthcare, finance, transportation and government.
 - [CodeSignal](https://bestrecruitmenttools.com/reviews/codesignal/): Skills assessment, 4.3/5, $$$, best for screening software engineers at volume.
 - [College Recruiter](https://bestrecruitmenttools.com/reviews/college-recruiter/): Early career recruiting, 3.7/5, $$, best for high volume entry level employers that want paid reach without campus by campus setup.
 - [ContactOut](https://bestrecruitmenttools.com/reviews/contactout/): Contact data & outreach, 4.1/5, $$, best for recruiters who need personal emails and direct dials for candidates they already found.
@@ -161,6 +164,7 @@
 - [Fathom](https://bestrecruitmenttools.com/reviews/fathom/): AI meeting notes, 4.3/5, $, best for Recruiters who want unlimited free recordings now and AI scorecards as the team grows.
 - [Findem](https://bestrecruitmenttools.com/reviews/findem/): Talent data & sourcing platform, 4.1/5, $$$, best for mid-market and enterprise TA teams that want attribute-based search, CRM and sourcing agents.
 - [Fireflies](https://bestrecruitmenttools.com/reviews/fireflies/): AI meeting notes, 4.0/5, $, best for teams that interview in many languages and want unlimited transcription on a budget.
+- [First Advantage](https://bestrecruitmenttools.com/reviews/first-advantage/): Background checks, 4.2/5, $$$, best for enterprises screening at volume across many countries.
 - [Fiverr](https://bestrecruitmenttools.com/reviews/fiverr/): Freelance marketplace, 4.1/5, $, best for Small teams buying defined projects such as design, video and copy.
 - [Flextrack](https://bestrecruitmenttools.com/reviews/flextrack/): Vendor management system, 3.9/5, $$, best for Salesforce customers that want contingent workforce management inside their existing platform.
 - [Fountain](https://bestrecruitmenttools.com/reviews/fountain/): High-volume hiring platform, 4.0/5, $$$, best for frontline and gig workforce hiring pipelines.
@@ -184,6 +188,7 @@
 - [Hireflix](https://bestrecruitmenttools.com/reviews/hireflix/): Video interviewing, 4.5/5, $, best for teams that only need one-way recorded interviews at a low published price.
 - [HireLogic](https://bestrecruitmenttools.com/reviews/hirelogic/): Interview intelligence, 4.0/5, $, best for staffing firms and HR teams that want interview notes plus intake call analysis.
 - [Hireology](https://bestrecruitmenttools.com/reviews/hireology/): Applicant tracking, 4.0/5, $$, best for small and multi location businesses that want referrals inside their ATS.
+- [HireRight](https://bestrecruitmenttools.com/reviews/hireright/): Background checks, 4.1/5, $$$, best for global employers with Workday or other enterprise HCM stacks.
 - [HireVue](https://bestrecruitmenttools.com/reviews/hirevue/): Video interviews & assessments, 4.0/5, $$$$, best for large employers running structured video interviews and assessments at volume.
 - [Homebase](https://bestrecruitmenttools.com/reviews/homebase/): Applicant Tracking System, 4.1/5, $, best for hourly teams in restaurants, retail and local services.
 - [Humanly](https://bestrecruitmenttools.com/reviews/humanly/): Conversational AI, 4.2/5, $$$, best for mid-market and enterprise frontline hiring that wants chat screening, AI interviews and scheduling in one product.
@@ -268,6 +273,7 @@
 - [Textio](https://bestrecruitmenttools.com/reviews/textio/): Job description and recruiting content software, 4.4/5, $$$, best for talent teams that want scored, inclusive job posts and a shared library of approved descriptions.
 - [Toptal](https://bestrecruitmenttools.com/reviews/toptal/): Vetted freelance network, 4.3/5, $$$, best for Companies that need senior developers, designers, finance or product experts quickly.
 - [TriNet](https://bestrecruitmenttools.com/reviews/trinet/): PEO with HR platform, 4.1/5, $$, best for US small and midsize businesses wanting co-employment benefits, payroll and compliance plus AI employee self-service.
+- [Universal Background Screening](https://bestrecruitmenttools.com/reviews/universal-background-screening/): Background checks, 4.2/5, $$, best for staffing firms and healthcare employers that need fast county searches.
 - [Upwork](https://bestrecruitmenttools.com/reviews/upwork/): Open freelance marketplace, 4.2/5, $$, best for Companies hiring freelancers for ongoing hourly or milestone work across many skills.
 - [Vervoe](https://bestrecruitmenttools.com/reviews/vervoe/): Skills assessment, 4.0/5, $$, best for job simulations that show how a candidate would do the actual work.
 - [VidCruiter](https://bestrecruitmenttools.com/reviews/vidcruiter/): Video interviewing, 4.3/5, $$$, best for teams that want recorded, live and structured interviews plus scheduling and an ATS in one platform.
@@ -285,6 +291,7 @@
 - [Workstream](https://bestrecruitmenttools.com/reviews/workstream/): Hourly hiring platform, 4.2/5, $$, best for multi-unit restaurant and quick service operators.
 - [WP Job Manager](https://bestrecruitmenttools.com/reviews/wp-job-manager/): Job board plugin, 3.9/5, $, best for Teams that already run a WordPress site and want a job board without a new platform.
 - [Xref](https://bestrecruitmenttools.com/reviews/xref/): Reference checking, 4.2/5, $$, best for Small and mid sized employers that want published monthly plans.
+- [Yardstik](https://bestrecruitmenttools.com/reviews/yardstik/): Background checks, 4.0/5, $$, best for gig platforms and staffing firms that want screening embedded in their own product.
 - [Yello](https://bestrecruitmenttools.com/reviews/yello/): Early career recruiting, 4.1/5, $$$, best for enterprise campus teams running events, interviews and university relationships at scale.
 - [ZipRecruiter](https://bestrecruitmenttools.com/reviews/ziprecruiter/): Job boards & advertising, 3.8/5, $$, best for small businesses that want one post distributed everywhere.
 - [Zoho Recruit](https://bestrecruitmenttools.com/reviews/zoho-recruit/): Applicant Tracking System, 4.2/5, $, best for small teams that want a free ATS for one active job.

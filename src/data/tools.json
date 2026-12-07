@@ -5982,5 +5982,215 @@
    "justworks",
    "rippling"
   ]
+ },
+ {
+  "slug": "backgroundchecks-com",
+  "name": "BackgroundChecks.com",
+  "website": "https://www.backgroundchecks.com",
+  "category": "Background checks",
+  "rating": 4.1,
+  "priceTier": "$",
+  "startingPrice": 30,
+  "bestFor": "small employers ordering a few checks without a contract",
+  "teamSize": "1-200",
+  "trial": "Pay per check",
+  "useCases": [
+   "background-check-companies",
+   "small-business",
+   "high-volume-hiring"
+  ],
+  "verdict": "BackgroundChecks.com sells pay as you go screening from $29.99 per check with no contract or minimum, backed by HireRight's data as a HireRight company.",
+  "standout": "No contract, no minimums, HireRight data behind it",
+  "weakness": "Fewer enterprise workflow controls than its parent",
+  "overview": "BackgroundChecks.com is the self serve brand of HireRight, aimed at employers that want to order a check online and get most results back within 48 hours. Packages start at $29.99 per check and the company lists drug testing, motor vehicle records and employment and education verification.\n\nLarger programs with global checks and complex adjudication usually move to HireRight itself.",
+  "pros": [
+   "Published per check pricing",
+   "No contracts or minimums",
+   "APIs and payroll partner integrations"
+  ],
+  "cons": [
+   "Built for US checks first",
+   "Self serve support model",
+   "Enterprise features live with HireRight"
+  ],
+  "alternatives": [
+   "checkr",
+   "hireright"
+  ]
+ },
+ {
+  "slug": "universal-background-screening",
+  "name": "Universal Background Screening",
+  "website": "https://universalbackground.com",
+  "category": "Background checks",
+  "rating": 4.2,
+  "priceTier": "$$",
+  "startingPrice": null,
+  "bestFor": "staffing firms and healthcare employers that need fast county searches",
+  "teamSize": "50+",
+  "trial": "Demo only",
+  "useCases": [
+   "background-check-companies",
+   "staffing-agencies",
+   "high-volume-hiring"
+  ],
+  "verdict": "Universal Background Screening is a PBSA accredited screener operating since 1972 that says more than 97% of public record checks finish in one day.",
+  "standout": "One day public record turnaround claim with PBSA accreditation",
+  "weakness": "No published price list",
+  "overview": "Universal Background Screening (UBS) has operated since 1972 and was a founding member of the Professional Background Screening Association in 2003. It runs criminal searches, verifications, drug and health screening and I-9 and E-Verify work, and connects to more than 50 ATS and HRIS platforms including Bullhorn, Workday, Greenhouse and iCIMS.\n\nPricing comes through sales.",
+  "pros": [
+   "Fast public record turnaround claim",
+   "Dedicated account team",
+   "Bullhorn and Workday integrations"
+  ],
+  "cons": [
+   "Quote based pricing",
+   "US focused",
+   "Smaller brand than the big three"
+  ],
+  "alternatives": [
+   "checkr",
+   "first-advantage"
+  ]
+ },
+ {
+  "slug": "first-advantage",
+  "name": "First Advantage",
+  "website": "https://fadv.com",
+  "category": "Background checks",
+  "rating": 4.2,
+  "priceTier": "$$$",
+  "startingPrice": null,
+  "bestFor": "enterprises screening at volume across many countries",
+  "teamSize": "500+",
+  "trial": "Demo only",
+  "useCases": [
+   "background-check-companies",
+   "enterprise",
+   "high-volume-hiring"
+  ],
+  "verdict": "First Advantage, which now includes Sterling, says it serves more than 80,000 customers in 200+ countries and closes 90% of US criminal screens in one day.",
+  "standout": "Scale, Sterling's former customer base and 100+ ATS and HCM integrations",
+  "weakness": "Enterprise sales process and no public pricing",
+  "overview": "First Advantage screens candidates for pre hire, onboarding and post hire monitoring across more than 200 countries and territories. Sterling's site now states that Sterling is part of First Advantage, so former Sterling customers order through First Advantage.\n\nIts homepage lists more than 100 ATS and HCM integrations and says 66% of the Fortune 100 are customers.",
+  "pros": [
+   "Global coverage",
+   "Large integration catalog",
+   "Identity verification and monitoring on one platform"
+  ],
+  "cons": [
+   "No public price list",
+   "Built around enterprise contracts",
+   "Migration questions for former Sterling accounts"
+  ],
+  "alternatives": [
+   "hireright",
+   "checkr"
+  ]
+ },
+ {
+  "slug": "hireright",
+  "name": "HireRight",
+  "website": "https://www.hireright.com",
+  "category": "Background checks",
+  "rating": 4.1,
+  "priceTier": "$$$",
+  "startingPrice": null,
+  "bestFor": "global employers with Workday or other enterprise HCM stacks",
+  "teamSize": "500+",
+  "trial": "Demo only",
+  "useCases": [
+   "background-check-companies",
+   "enterprise",
+   "remote-hiring"
+  ],
+  "verdict": "HireRight says it screens 85M+ people a year across 200+ countries and territories, with 70+ ATS and HCM integrations.",
+  "standout": "Global platform with deep enterprise HCM integrations",
+  "weakness": "Quote based pricing and enterprise onboarding",
+  "overview": "HireRight runs one global screening platform spanning more than 200 countries and territories and says roughly half of the Fortune 100 use it. It integrates with more than 70 applicant tracking and HCM systems.\n\nSmaller employers can use BackgroundChecks.com, which describes itself as a HireRight company, for pay per check ordering.",
+  "pros": [
+   "International coverage",
+   "70+ ATS and HCM integrations",
+   "Industry specific programs"
+  ],
+  "cons": [
+   "No public pricing",
+   "Longer setup than self serve tools",
+   "Heavier than small teams need"
+  ],
+  "alternatives": [
+   "first-advantage",
+   "backgroundchecks-com"
+  ]
+ },
+ {
+  "slug": "cisive",
+  "name": "Cisive",
+  "website": "https://www.cisive.com",
+  "category": "Background checks",
+  "rating": 4.0,
+  "priceTier": "$$$",
+  "startingPrice": null,
+  "bestFor": "regulated employers in healthcare, finance, transportation and government",
+  "teamSize": "200+",
+  "trial": "Demo only",
+  "useCases": [
+   "background-check-companies",
+   "enterprise",
+   "remote-hiring"
+  ],
+  "verdict": "Cisive positions itself as compliance first screening for regulated industries, with identity verification and continuous monitoring alongside pre hire checks.",
+  "standout": "Focus on regulated industries and driver screening",
+  "weakness": "Accuracy claims are self reported and pricing is not public",
+  "overview": "Cisive screens candidates and employees for healthcare, financial services, transportation and government employers. Its about page describes technology first screening, identity verification and continuous monitoring.\n\nIts homepage claims 99.9994% accuracy, a figure we could not verify independently.",
+  "pros": [
+   "Built for regulated hiring",
+   "Continuous monitoring",
+   "Driver screening programs"
+  ],
+  "cons": [
+   "Quote based pricing",
+   "Self reported accuracy figure",
+   "Less suited to very small employers"
+  ],
+  "alternatives": [
+   "first-advantage",
+   "universal-background-screening"
+  ]
+ },
+ {
+  "slug": "yardstik",
+  "name": "Yardstik",
+  "website": "https://yardstik.com",
+  "category": "Background checks",
+  "rating": 4.0,
+  "priceTier": "$$",
+  "startingPrice": null,
+  "bestFor": "gig platforms and staffing firms that want screening embedded in their own product",
+  "teamSize": "Any",
+  "trial": "Demo only",
+  "useCases": [
+   "background-check-companies",
+   "staffing-agencies",
+   "high-volume-hiring"
+  ],
+  "verdict": "Yardstik offers embedded, white label screening with an open API and continuous re-checks, plus prebuilt integrations with Fountain, Bullhorn, Paylocity, Avionte and others.",
+  "standout": "Embedded and white label screening for platforms",
+  "weakness": "No public price list",
+  "overview": "Yardstik sells background screening that platforms and marketplaces can embed under their own brand through an open API. Its product menu lists continuous criminal checks, MVR re-checks, identity re-verification, drug re-screens and DOT re-checks, plus sequential screening that stops unnecessary checks once a candidate fails an earlier step.\n\nPrebuilt integrations include Fountain, Paylocity, Bullhorn, Avionte, iCIMS, Workday, Ashby, Workable, Lever and Jobvite.",
+  "pros": [
+   "White label option",
+   "Sequential screening can cut wasted checks",
+   "Continuous monitoring menu"
+  ],
+  "cons": [
+   "Pricing through sales",
+   "Smaller company than the big three",
+   "Most value goes to platform builders"
+  ],
+  "alternatives": [
+   "checkr",
+   "certn"
+  ]
  }
 ]
