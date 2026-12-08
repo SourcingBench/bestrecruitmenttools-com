@@ -6750,5 +6750,94 @@
     "a": "Several vendors allow it by design. HackerRank provides an AI assistant that interviewers can monitor, Codility lets you switch AI on or off per task, CodeSignal offers agentic assessments with Claude and Codex, Coderbyte has an agent mode in interviews, and CodeInterview offers AI Assist."
    }
   ]
- }
+ },
+  {
+    "slug": "best-ats-for-small-business",
+    "updated": "2026-12-08",
+    "title": "Best ATS for small business",
+    "short": "Best ATS for small business",
+    "seoTitle": "7 Best ATS for Small Business in 2026: Pricing and Features Compared",
+    "h1": "Best ATS for small business in 2026: 7 applicant tracking systems ranked by cost and setup speed",
+    "description": "Seven applicant tracking systems for small businesses ranked from vendor pricing pages fetched December 8, 2026: Workable, JazzHR, Manatal, Zoho Recruit, BambooHR, Homebase and Ashby.",
+    "intro": "Workable and JazzHR are the most practical applicant tracking systems for most small businesses hiring steadily in 2026, while Manatal and Zoho Recruit win when seat budget is the main constraint. Small companies rarely have a full-time recruiting operations specialist to configure custom workflows, so the right ATS has to publish jobs cleanly, keep hiring managers out of messy email threads and stay predictable as headcount grows. Every plan name and price below was verified directly on each vendor's pricing page on December 8, 2026. If you are building a wider small-business hiring stack beyond an ATS, see our rankings of <a href='/best-for/small-business/'>recruitment tools for small business</a> and <a href='/best-for/hr-software-for-small-business/'>HR software for small business</a>.",
+    "ranked": [
+      {
+        "slug": "workable",
+        "why": "Workable takes first place for small businesses that want a fast setup with built-in job board distribution and optional HR tools under one login. On December 8, 2026, the <a href='https://www.workable.com/pricing' target='_blank' rel='noopener'>Workable pricing page</a> listed its Standard plan at $299 per month ($3,588 per year) and Premier at $599 per month, with a bundle option to combine Recruiting and HR for up to 20% off, plus optional AI credit packs starting at $600 for 5,000 credits. Its interface is straightforward enough for founders and department leads who only hire a few times a quarter. Full breakdown in our <a href='/reviews/workable/'>Workable review</a>.",
+        "ai": "AI Recruiting Agent, candidate sourcing credits, job description drafting and automated screening prompts",
+        "human": "Hiring managers review shortlisted profiles, run interviews and approve final offers"
+      },
+      {
+        "slug": "jazzhr",
+        "why": "JazzHR ranks second because it gives small teams unlimited users across every tier, avoiding the per-seat penalty when five managers want to leave interview feedback. Its <a href='https://www.jazzhr.com/pricing' target='_blank' rel='noopener'>pricing page</a> on December 8, 2026 listed three annual plans: Hero at $1,000 per year for basic job syndication, Plus at $3,480 per year adding applicant tracking and interview tools, and Pro at $5,508 per year with offers, e-signatures and reporting. Teams that hire between 5 and 30 people a year get predictable annual spend without surprise seat upgrades. See our <a href='/reviews/jazzhr/'>JazzHR review</a> for pros and limits.",
+        "ai": "Automated job syndication, screening knockout questions and workflow triggers",
+        "human": "Recruiters and founders evaluate resumes, score interviews and negotiate offers"
+      },
+      {
+        "slug": "manatal",
+        "why": "Manatal is the strongest budget pick for solo recruiters and small teams that want a modern kanban pipeline and built-in profile enrichment without paying $300 a month. Checked on December 8, 2026, the <a href='https://www.manatal.com/pricing' target='_blank' rel='noopener'>Manatal pricing page</a> showed Professional at $15 per user per month billed annually ($19 monthly), Enterprise at $35 per user per month annually ($39 monthly) and Enterprise Plus at $55 annually ($59 monthly), each with a free trial. Its per-seat model works best when only one to three people actively manage the pipeline. More detail sits in our <a href='/reviews/manatal/'>Manatal review</a>.",
+        "ai": "AI candidate recommendations, social profile enrichment and Manatal AI Interviewer",
+        "human": "Hiring leads calibrate scoring criteria and conduct live candidate conversations"
+      },
+      {
+        "slug": "zoho-recruit",
+        "why": "Zoho Recruit earns fourth place for very small teams hiring one role at a time or already running Zoho CRM and Zoho People. On December 8, 2026, the <a href='https://www.zoho.com/recruit/pricing.html' target='_blank' rel='noopener'>Zoho Recruit corporate pricing page</a> advertised a Forever Free tier covering one active job per recruiter license with candidate management, email tools and interview scheduling, alongside paid Standard and Enterprise tiers backed by a 15-day free trial and 45-day money-back guarantee. Enterprise adds AI candidate matching, candidate portals and workflow blueprints. Read our <a href='/reviews/zoho-recruit/'>Zoho Recruit review</a>.",
+        "ai": "AI candidate matching and automated workflow rules on higher corporate tiers",
+        "human": "Small-business owners screen applicants and manage interview decisions"
+      },
+      {
+        "slug": "bamboohr",
+        "why": "BambooHR fits small businesses that prefer a single employee database where hiring flows straight into onboarding, time off and payroll. On December 8, 2026, the <a href='https://www.bamboohr.com/pricing/' target='_blank' rel='noopener'>BambooHR pricing page</a> listed Core at $10 per employee per month, Pro at $17 per employee per month and Elite at $25 per employee per month, with automatic volume discounts. Because pricing scales by total company headcount rather than open jobs, it makes the most sense when you need an HRIS first and a clean built-in ATS second. See our <a href='/reviews/bamboohr/'>BambooHR review</a>.",
+        "ai": "Automated offer letters, onboarding task checklists and basic applicant routing",
+        "human": "HR generalists and managers review candidates and run structured interviews"
+      },
+      {
+        "slug": "homebase",
+        "why": "Homebase is built specifically for hourly, shift-based small businesses such as cafes, retail shops, clinics and local service crews. Its <a href='https://www.joinhomebase.com/pricing' target='_blank' rel='noopener'>pricing page</a> on December 8, 2026 listed a Basic plan at $0 per location per month for one location up to 10 employees, Essentials at $30 per location per month, Plus at $70 per location per month and All-in-One at $120 per location per month, with optional payroll starting at $49 per month plus $6 per employee paid. Hiring, scheduling and time clocks live in the same app, which matters more to a store manager than complex recruiting analytics. Details in our <a href='/reviews/homebase/'>Homebase review</a>.",
+        "ai": "Automated job posting templates, applicant text alerts and shift-schedule syncing",
+        "human": "Store and shift managers review local applicants and make quick hiring calls"
+      },
+      {
+        "slug": "ashby",
+        "why": "Ashby closes out the list for venture-backed startups and fast-scaling small businesses that want structured interview scorecards, self-scheduling and deep funnel reporting from day one. On December 8, 2026, the <a href='https://www.ashbyhq.com/pricing' target='_blank' rel='noopener'>Ashby pricing page</a> listed its All-In-One Foundations plan for companies up to 100 employees starting at $400 per month (with a 10% annual discount), plus optional usage add-ons. It is more software than a 15-person local business needs, but strong for technical startups expecting rapid headcount growth. See our <a href='/reviews/ashby/'>Ashby review</a>.",
+        "ai": "Automated interview scheduling, pipeline analytics and optional outreach sequencing",
+        "human": "Founders and technical interviewers own calibration, rubrics and hiring bar"
+      }
+    ],
+    "aiTableTitle": "What each small-business ATS automates versus what your hiring team still owns",
+    "sections": [
+      {
+        "h": "How to pick the right small-business ATS pricing model",
+        "p": [
+          "Small-business applicant tracking systems fall into four billing models: flat annual tiers (JazzHR), per-recruiter seat pricing (Manatal and Zoho Recruit), per-employee HRIS bundles (BambooHR) and per-location hourly plans (Homebase). Before signing an annual contract, calculate your cost two years out if headcount doubles or if six department leads need login access to leave scorecard notes.",
+          "If your team is setting up its very first hiring database, reviewing <a href='https://www.noon.ai/learn/what-is-an-applicant-tracking-system' target='_blank' rel='noopener'>how an applicant tracking system structures hiring stages</a> helps you separate must-have pipeline hygiene from enterprise features you will not touch. Also check native integrations with your screening vendors early; if you run pre-hire checks on every finalist, pair your ATS shortlist with our guide to <a href='/best-for/background-check-companies/'>background check companies</a>."
+        ]
+      },
+      {
+        "h": "Features small teams actually use in month one",
+        "p": [
+          "Skip custom API builders and multi-region approval chains during your first rollout. The four features that save small businesses hours every week are one-click job board syndication, knockout screening questions on the application form, calendar-linked interview scheduling and simple stage templates so every manager sees where finalists stand.",
+          "Run a live pilot with one real requisition before paying for a full year. Post a role, move test applicants through four stages, send an automated rejection note and check whether a busy hiring manager can score a candidate on a phone in under two minutes."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the cheapest ATS for a small business?",
+        "a": "Zoho Recruit offers a Forever Free plan for one active job per recruiter license, and Homebase offers a $0 per location plan for a single location with up to 10 employees. Among paid full-featured tiers, Manatal starts at $15 per user per month billed annually and JazzHR Hero starts at $1,000 per year."
+      },
+      {
+        "q": "When does a small business actually need an ATS?",
+        "a": "Once you hire more than four or five people a year or have multiple managers reviewing resumes in shared inboxes, spreadsheets break down. An ATS prevents duplicate outreach, keeps candidate feedback in one record and maintains compliance logs."
+      },
+      {
+        "q": "Should a small business buy a standalone ATS or an HRIS with a built-in ATS?",
+        "a": "Buy an HRIS bundle like BambooHR or Homebase if onboarding, payroll and shift scheduling are your main pain points and your hiring process is straightforward. Choose a standalone ATS like Workable, JazzHR or Ashby if you hire competitive roles and need stronger job distribution, scorecards and pipeline analytics."
+      },
+      {
+        "q": "Can I switch applicant tracking systems later without losing candidate history?",
+        "a": "Yes, as long as your current vendor exports candidate profiles, resumes and stage notes as CSV or standard files. Before signing with any ATS, confirm that data export is included without an extra offboarding fee."
+      }
+    ]
+  }
 ]
