@@ -6839,5 +6839,95 @@
         "a": "Yes, as long as your current vendor exports candidate profiles, resumes and stage notes as CSV or standard files. Before signing with any ATS, confirm that data export is included without an extra offboarding fee."
       }
     ]
+  },
+  {
+    "slug": "lever-alternatives",
+    "updated": "2026-12-08",
+    "title": "Best Lever Alternatives",
+    "short": "Lever alternatives",
+    "seoTitle": "Best Lever Alternatives 2026: 7 ATS Picks Ranked | BestRecruitmentTools.com",
+    "h1": "Lever alternatives in 2026: 7 applicant tracking systems for every team size and budget",
+    "description": "Lever alternatives for 2026 ranked by company size and budget: Ashby, Greenhouse, Workable, Teamtailor, Manatal, Zoho Recruit and Pinpoint, with plan pricing.",
+    "intro": "<p>Ashby is the best Lever alternative for most growing companies in 2026, and Greenhouse is the stronger fit for larger teams that want deep structured hiring and can accept another quote-only contract. Most buyers start looking because <a href='https://www.lever.co/pricing/' target='_blank' rel='noopener'>Lever's pricing page</a> offers only a customized quote, and because Lever now belongs to Employ, which also sells JazzHR and Jobvite. That second point changes the math: moving to JazzHR keeps you with the same parent company. The seven picks below are sorted with company size and budget in mind, and every price comes from vendor pages read on December 8, 2026. For background on the platform you are leaving, see our <a href='/reviews/lever/'>Lever review</a>.</p>",
+    "ranked": [
+      {
+        "slug": "ashby",
+        "why": "<p>Ashby leads because it gives growing companies an all-in-one plan with a visible price, the opposite of Lever's quote-first buying process. On December 8, 2026, the <a href='https://www.ashbyhq.com/pricing' target='_blank' rel='noopener'>Ashby pricing page</a> showed the All-In-One Foundations plan for companies with up to 100 employees at a total of $400 a month, with a 10% discount for annual commitments and emerging market pricing available. Plus (101 to 1000 employees) and Enterprise (1,000+) are quoted, so larger buyers still negotiate, but a small company can set a budget before any sales call. A candidate texting add-on sends two-way SMS to US and Canada candidates within outbound message allowances. Our <a href='/reviews/ashby/'>Ashby review</a> walks through setup and day-to-day use.</p>"
+      },
+      {
+        "slug": "greenhouse",
+        "why": "<p>Greenhouse ranks second for mid-size and enterprise teams leaving Lever for process depth rather than a lower bill. It is also quote only: the <a href='https://www.greenhouse.com/pricing' target='_blank' rel='noopener'>Greenhouse pricing page</a> lists Core, Plus and Pro, each behind a 'Get a demo' button. Core covers sourcing and CRM, structured interview kits and scorecards, AI Notetaker, scheduling, reporting and analytics, SSO and Real Talent talent matching. Plus adds AI-powered report filters, a Business Intelligence Connector, Greenhouse Sourcing Automation, texting, and Real Talent fraud and spam detection, which is relevant if you leaned on Lever's fraud prevention signals. Pro adds unlimited CRM events, an audit log and a developer sandbox. If the quote gives you pause, check our <a href='/best-for/greenhouse-alternatives/'>Greenhouse alternatives</a> ranking.</p>"
+      },
+      {
+        "slug": "workable",
+        "why": "<p>Workable suits small companies that want a posted price and one login for recruiting and HR. For 1 to 20 employees, the <a href='https://www.workable.com/pricing' target='_blank' rel='noopener'>Workable pricing page</a> listed Standard at $299 a month or $3,588 a year, and Premier at $599 a month ($7,188 a year, paid annually). Active jobs are unlimited, subject to fair usage. Add-ons are priced in the open as well: texting at $89 a month, video interviews at $109 a month and assessments at $59 a month. Workable Agent comes with a Job Brief Agent, while the Sourcing Agent consumes AI credits, so plan for credit spend if you source heavily. See how it stacks up against peers in our <a href='/best-for/workable-alternatives/'>Workable alternatives</a> guide.</p>"
+      },
+      {
+        "slug": "teamtailor",
+        "why": "<p>Teamtailor fits employers whose main frustration with Lever is a growing list of add-ons. The <a href='https://www.teamtailor.com/en/pricing/' target='_blank' rel='noopener'>Teamtailor pricing page</a> asks buyers to 'Get a quote' but states that everything is included: over 250 features, Teamtailor AI, and automated triggers and workflows, priced for all users. Lever, by contrast, sells Candidate Insights, AI Screening by VONQ and Onboarding as add-ons on top of its core platform. You still will not see a number before talking to sales, so request a written quote that confirms all-users pricing for your full hiring manager group. It works well for companies that want every interviewer inside the system without counting seats.</p>"
+      },
+      {
+        "slug": "pinpoint",
+        "why": "<p>Pinpoint earns a spot for teams prepared to run a formal evaluation alongside Greenhouse. The <a href='https://www.pinpointhq.com/plans/' target='_blank' rel='noopener'>Pinpoint plans page</a> redirects to a 'Request a Custom Quote' form, so there is no public figure to compare. That puts it in the same buying motion as Lever: demo, scoped proposal, negotiation. Use that process to your advantage by bringing your current Lever renewal number to the call and asking for a quote built on your real hiring volume, seat count and integration list. A competing quote also gives you leverage with Greenhouse. Our <a href='/compare/'>side-by-side comparisons</a> help you prepare the questions before you request pricing.</p>"
+      },
+      {
+        "slug": "manatal",
+        "why": "<p>Manatal is the budget pick for small recruiting teams that would rather pay per user than per company size. On the <a href='https://www.manatal.com/pricing' target='_blank' rel='noopener'>Manatal pricing page</a>, yearly plans begin with Professional at $15 per user per month (up to 15 jobs, up to 10,000 candidates, unlimited hiring managers). Enterprise at $35 adds unlimited jobs and candidates plus workflow automation, and Enterprise Plus at $55 adds an advanced report builder, ChatGPT, Claude and LLM integration, an open API and a candidate portal. Monthly billing runs $19 and $39 for the first two tiers, and there is a free trial. The open API on Enterprise Plus helps if you plan to rebuild some Lever integrations yourself.</p>"
+      },
+      {
+        "slug": "zoho-recruit",
+        "why": "<p>Zoho Recruit rounds out the list as the lowest-risk way to try life after Lever. The <a href='https://www.zoho.com/recruit/pricing.html' target='_blank' rel='noopener'>Zoho Recruit pricing page</a> offers a Free Forever plan, a 15-day free trial of Enterprise features, a 45-day money-back guarantee and no forced contracts, a sharp contrast with a negotiated annual agreement. Paid Standard and Enterprise tiers sit above the free plan. Hiring manager licenses come in packs of 10, so count how many managers need access before choosing a tier. It makes sense for very small companies or teams already using other Zoho apps. For more low-cost options, see our <a href='/best-for/best-ats-for-small-business/'>best ATS for small business</a> list.</p>"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Why teams are leaving Lever in 2026",
+        "p": [
+          "Budget visibility is the usual trigger. Lever's pricing page invites buyers to 'Get Your Customized Quote' and says pricing is tailored to hiring needs, so finance cannot forecast a renewal without a sales conversation. The core platform includes AI-powered fraud prevention signals, while Candidate Insights, AI Screening by VONQ and Onboarding are listed as add-ons that can raise the total.",
+          "Ownership is the second trigger. Lever's about page now redirects to <a href='https://www.employinc.com/company' target='_blank' rel='noopener'>Employ Inc.</a>, and <a href='https://www.employinc.com' target='_blank' rel='noopener'>Employ's website</a> presents JazzHR for foundational hiring, Lever for scalable hiring and Jobvite for sophisticated hiring, with all four names listed as Employ trademarks. If you want a different vendor relationship, JazzHR and Jobvite are not exits. JazzHR's <a href='https://www.jazzhr.com/pricing/' target='_blank' rel='noopener'>published plans</a> ($1,000, $3,480 and $5,508 a year) also exclude staffing agencies and organizations with over 250 employees."
+        ]
+      },
+      {
+        "h": "Picking a replacement by company size and budget",
+        "p": [
+          "Start with headcount and how predictable your spend must be, then narrow by features. Use our <a href='/compare/'>comparison pages</a> once you have two finalists."
+        ],
+        "list": [
+          "Up to 100 employees, all-in-one suite, posted price: Ashby Foundations at $400 a month total.",
+          "1 to 20 employees, recruiting and HR together: Workable Standard at $299 a month.",
+          "One to a few recruiters on a tight budget: Manatal from $15 per user per month, billed yearly.",
+          "Start free with no contract: Zoho Recruit Free Forever.",
+          "Larger companies with recruiting operations staff: Greenhouse Plus or Pro, or Ashby Plus and Enterprise.",
+          "Everything included and priced for all users: Teamtailor.",
+          "A fully scoped custom proposal: Pinpoint."
+        ]
+      },
+      {
+        "h": "How to migrate off Lever without losing data",
+        "p": [
+          "Begin the export well before your renewal date. Request candidate profiles, resumes and attachments, notes, feedback, tags and archive reasons, then confirm whether the new vendor imports custom fields directly or needs them mapped to standard fields. Keep an untouched copy of the raw export for compliance and historical reporting.",
+          "Rebuild pipelines instead of cloning them. Stages, archive reasons and feedback forms rarely map one to one between systems, and the move is a good moment to drop stages nobody uses. Recreate interview plans and scorecards, then run a couple of live roles in the new tool before moving every open requisition.",
+          "Last, list every integration connected to Lever today: HRIS, background checks, assessments, scheduling, job boards and sourcing tools. Most will need new credentials or a new connector. Outbound sourcing tools generally sync into whichever ATS you pick, and Noon, which finds candidates across the open web and runs personalized email and SMS outreach, keeps a roundup of <a href='https://www.noon.ai/blog/articles/124-tools-integrate-lever' target='_blank' rel='noopener'>apps that connect with Lever</a> that doubles as an audit checklist for your current stack."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the best alternative to Lever?",
+        "a": "Ashby is the strongest choice for most companies, and its Foundations plan for up to 100 employees lists a $400 monthly total. Greenhouse suits larger organizations that want structured interviews, audit logs and enterprise security and accept quote-based pricing."
+      },
+      {
+        "q": "Is JazzHR a real Lever alternative?",
+        "a": "It can replace Lever's features for small teams, but JazzHR, Lever and Jobvite are all Employ, Inc. products, so switching keeps you with the same company. JazzHR's listed pricing also excludes staffing agencies and organizations with more than 250 employees."
+      },
+      {
+        "q": "How much does Lever cost in 2026?",
+        "a": "Lever does not publish prices. Its pricing page offers a customized quote tailored to hiring needs, and Candidate Insights, AI Screening by VONQ and Onboarding are listed as add-ons."
+      },
+      {
+        "q": "Which Lever alternative is cheapest?",
+        "a": "Zoho Recruit has a Free Forever plan. Among paid tools with public prices, Manatal starts at $15 per user per month on a yearly plan, and Workable Standard is $299 a month for companies with 1 to 20 employees."
+      }
+    ]
   }
 ]
