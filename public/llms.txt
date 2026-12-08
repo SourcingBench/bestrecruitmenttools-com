@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 183 tools rated 1–5; 76 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 183 tools rated 1–5; 77 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -93,6 +93,7 @@
 - [Best Toptal alternatives for hiring vetted freelancers](https://bestrecruitmenttools.com/best-for/toptal-alternatives/): 1. Braintrust, 2. Fiverr, 3. Malt, 4. Contra, 5. Freelancer.com
 - [Best background check companies for employers](https://bestrecruitmenttools.com/best-for/background-check-companies/): 1. Checkr, 2. BackgroundChecks.com, 3. Universal Background Screening, 4. First Advantage, 5. HireRight, 6. Certn, 7. Cisive, 8. Yardstik
 - [Best CoderPad alternatives](https://bestrecruitmenttools.com/best-for/coderpad-alternatives/): 1. HackerRank, 2. CodeSignal, 3. Codility, 4. HackerEarth, 5. Coderbyte, 6. CodeInterview, 7. Karat
+- [Best ATS for small business](https://bestrecruitmenttools.com/best-for/best-ats-for-small-business/): 1. Workable, 2. JazzHR, 3. Manatal, 4. Zoho Recruit, 5. BambooHR, 6. Homebase, 7. Ashby
 
 ## Comparisons
 
