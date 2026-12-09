@@ -1,6 +1,6 @@
 # BestRecruitmentTools.com
 
-> Independent, editor-ranked guide to recruitment tools, organised by use case. 183 tools rated 1–5; 79 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
+> Independent, editor-ranked guide to recruitment tools, organised by use case. 183 tools rated 1–5; 80 use-case rankings; 19 head-to-head comparisons. No vendor pays for placement or position.
 
 ## Top 10 recruitment tools overall
 
@@ -96,6 +96,7 @@
 - [Best ATS for small business](https://bestrecruitmenttools.com/best-for/best-ats-for-small-business/): 1. Workable, 2. JazzHR, 3. Manatal, 4. Zoho Recruit, 5. BambooHR, 6. Homebase, 7. Ashby
 - [Best Lever Alternatives](https://bestrecruitmenttools.com/best-for/lever-alternatives/): 1. Ashby, 2. Greenhouse, 3. Workable, 4. Teamtailor, 5. Pinpoint, 6. Manatal, 7. Zoho Recruit
 - [Best Indeed Alternatives for Employers](https://bestrecruitmenttools.com/best-for/indeed-alternatives-for-employers/): 1. LinkedIn Jobs, 2. Wellfound, 3. Dice, 4. Handshake, 5. Workstream, 6. Fountain, 7. Talroo, 8. Welcome to the Jungle
+- [Best Bullhorn Alternatives](https://bestrecruitmenttools.com/best-for/bullhorn-alternatives/): 1. Loxo, 2. Recruiterflow, 3. Crelate, 4. Recruit CRM, 5. JobAdder, 6. Zoho Recruit, 7. Manatal, 8. Avature
 
 ## Comparisons
 
