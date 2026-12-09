@@ -621,6 +621,16 @@
   },
   {"id": "brt-065", "family": "ranked-use-case", "keyword": "toptal alternatives", "volume": 210, "noon_target": null, "status": "published", "slug": "toptal-alternatives", "date": "2026-12-06"},
   {"id": "brt-066", "family": "ranked-use-case", "keyword": "coderpad alternatives", "volume": 110, "noon_target": null, "status": "published", "slug": "coderpad-alternatives", "date": "2026-12-07"},
-  {"id": "brt-067", "family": "ranked-use-case", "keyword": "lever alternatives", "volume": 40, "noon_target": "/blog/articles/124-tools-integrate-lever", "status": "published", "slug": "lever-alternatives", "date": "2026-12-08"}
+  {"id": "brt-067", "family": "ranked-use-case", "keyword": "lever alternatives", "volume": 40, "noon_target": "/blog/articles/124-tools-integrate-lever", "status": "published", "slug": "lever-alternatives", "date": "2026-12-08"},
+  {"id": "brt-068", "family": "ranked-use-case", "keyword": "bullhorn alternatives", "volume": 40, "noon_target": null, "status": "published", "slug": "bullhorn-alternatives", "date": "2026-12-09"},
+  {"id": "brt-069", "family": "ranked-use-case", "keyword": "checkr alternatives", "volume": 40, "noon_target": null, "status": "queued"},
+  {"id": "brt-070", "family": "ranked-use-case", "keyword": "paycom alternatives", "volume": 30, "noon_target": null, "status": "queued"},
+  {"id": "brt-071", "family": "ranked-use-case", "keyword": "campus recruiting software", "volume": 30, "noon_target": null, "status": "queued"},
+  {"id": "brt-072", "family": "ranked-use-case", "keyword": "ukg alternatives", "volume": 20, "noon_target": null, "status": "queued"},
+  {"id": "brt-073", "family": "ranked-use-case", "keyword": "spark hire alternatives", "volume": 20, "noon_target": null, "status": "queued"},
+  {"id": "brt-074", "family": "ranked-use-case", "keyword": "paycor alternatives", "volume": 20, "noon_target": null, "status": "queued"},
+  {"id": "brt-075", "family": "ranked-use-case", "keyword": "ashby alternatives", "volume": 20, "noon_target": "/blog/articles/131-tools-integrate-ashby", "status": "queued"},
+  {"id": "brt-076", "family": "ranked-use-case", "keyword": "applicant tracking system for startups", "volume": 20, "noon_target": null, "status": "queued"},
+  {"id": "brt-077", "family": "ranked-use-case", "keyword": "taleo alternatives", "volume": 10, "noon_target": null, "status": "queued"}
 ]
 }
